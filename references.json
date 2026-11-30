@@ -1,6 +1,6 @@
 {
  "license": "CC0-1.0",
- "count": 1947,
+ "count": 1953,
  "references": [
   {
    "topic": "ui-patterns",
@@ -9465,6 +9465,54 @@
    "url": "https://www.baseten.co/inference-engineering/",
    "description": "Book on serving models: GPUs, vLLM, quantisation, KV cache.",
    "access": "Free to read online"
+  },
+  {
+   "topic": "online-learning",
+   "section": "AI Engineering",
+   "name": "Hugging Face AI Agents Course",
+   "url": "https://huggingface.co/learn/agents-course",
+   "description": "Hands-on course on how agents work and how to build them with smolagents, LlamaIndex and LangGraph, with a certificate. Found via @nemblagojevic on Instagram.",
+   "access": "Free"
+  },
+  {
+   "topic": "online-learning",
+   "section": "AI Engineering",
+   "name": "Hugging Face MCP Course",
+   "url": "https://huggingface.co/learn/mcp-course",
+   "description": "Model Context Protocol from basics to building and connecting your own MCP servers and clients, with a certificate.",
+   "access": "Free"
+  },
+  {
+   "topic": "online-learning",
+   "section": "AI Engineering",
+   "name": "Building Effective AI Agents (Anthropic)",
+   "url": "https://www.anthropic.com/engineering/building-effective-agents",
+   "description": "Anthropic's guide to agent patterns: workflows vs agents, prompt chaining, routing, orchestrator and evaluator loops, and when to keep it simple.",
+   "access": "Free"
+  },
+  {
+   "topic": "online-learning",
+   "section": "AI Engineering",
+   "name": "Effective Context Engineering for AI Agents (Anthropic)",
+   "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+   "description": "How to curate what goes into an agent's context window: system prompts, tools, examples, memory and compaction.",
+   "access": "Free"
+  },
+  {
+   "topic": "online-learning",
+   "section": "AI Engineering",
+   "name": "Demystifying Evals for AI Agents (Anthropic)",
+   "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+   "description": "Practical intro to evaluating agents: tasks, graders, transcripts and how to build an eval suite.",
+   "access": "Free"
+  },
+  {
+   "topic": "online-learning",
+   "section": "AI Engineering",
+   "name": "Your AI Product Needs Evals (Hamel Husain)",
+   "url": "https://hamel.dev/blog/posts/evals/",
+   "description": "Widely cited essay on why evals and looking at your data drive AI product quality, with a worked case study.",
+   "access": "Free"
   },
   {
    "topic": "online-learning",

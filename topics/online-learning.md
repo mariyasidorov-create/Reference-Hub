@@ -2,7 +2,7 @@
 title: Online Learning
 aliases: [онлайн-обучение, курсы]
 tags: [learning, courses]
-entries: 31
+entries: 37
 ---
 
 # Online Learning
@@ -51,6 +51,12 @@ Related: [Learning](learning.md) · [UX Design Process](ux-process.md) · [Desig
 - [Hugging Face LLM Course](https://huggingface.co/learn/llm-course) - Free course on transformers and LLMs from Hugging Face. *Free.*
 - [AI Engineering (Chip Huyen, O'Reilly)](https://www.oreilly.com/library/view/ai-engineering/9781098166298/) - Building products on foundation models: evals, RAG, agents, fine-tuning. *Paid.*
 - [Inference Engineering (Philip Kiely, Baseten)](https://www.baseten.co/inference-engineering/) - Book on serving models: GPUs, vLLM, quantisation, KV cache. *Free to read online.*
+- [Hugging Face AI Agents Course](https://huggingface.co/learn/agents-course) - Hands-on course on how agents work and how to build them with smolagents, LlamaIndex and LangGraph, with a certificate. Found via @nemblagojevic on Instagram. *Free.*
+- [Hugging Face MCP Course](https://huggingface.co/learn/mcp-course) - Model Context Protocol from basics to building and connecting your own MCP servers and clients, with a certificate. *Free.*
+- [Building Effective AI Agents (Anthropic)](https://www.anthropic.com/engineering/building-effective-agents) - Anthropic's guide to agent patterns: workflows vs agents, prompt chaining, routing, orchestrator and evaluator loops, and when to keep it simple. *Free.*
+- [Effective Context Engineering for AI Agents (Anthropic)](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) - How to curate what goes into an agent's context window: system prompts, tools, examples, memory and compaction. *Free.*
+- [Demystifying Evals for AI Agents (Anthropic)](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) - Practical intro to evaluating agents: tasks, graders, transcripts and how to build an eval suite. *Free.*
+- [Your AI Product Needs Evals (Hamel Husain)](https://hamel.dev/blog/posts/evals/) - Widely cited essay on why evals and looking at your data drive AI product quality, with a worked case study. *Free.*
 
 ## Spanish and Portuguese
 
