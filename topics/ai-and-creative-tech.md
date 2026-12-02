@@ -2,7 +2,7 @@
 title: AI and Creative Technology
 aliases: [AI, ИИ, 3D, креативный код]
 tags: [ai, 3d, creative-coding]
-entries: 54
+entries: 55
 ---
 
 # AI and Creative Technology
@@ -40,6 +40,7 @@ Related: [Design to Code](design-to-code.md) · [Motion and Micro-interactions](
 - [Higgsfield](https://higgsfield.ai/) - AI video and image studio with camera presets. *Freemium.*
 - [Muzli MCP](https://muz.li/blog/muzli-mcp-design-with-ai/) - Connects Claude to Muzli's curated collections for moodboards, palettes and section design from references. *Free with account.*
 - [Genery](https://genery.io/) - Moodboards and cinematic references for creators. *Freemium.*
+- [Edits (Instagram)](https://edits.instagram.com/desktop/) - Instagram's free video editor; the Mac app (Apple silicon) has an Automation server so Claude Code or Codex can cut pauses, add subtitles and assemble reels. *Free.*
 
 ## Artists and Experiments
 

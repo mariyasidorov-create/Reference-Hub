@@ -2,7 +2,7 @@
 title: Images and Moodboards
 aliases: [мудборды, картинки]
 tags: [images, moodboards, branding]
-entries: 17
+entries: 18
 ---
 
 # Images and Moodboards
@@ -34,6 +34,7 @@ Related: [Photo and Image Archives](photo-archives.md) · [Icons, Illustrations 
 - [Grainient](https://grainient.supply) - Gradients, animated gradients and backgrounds. *Freemium.*
 - [Backgrounds Supply](https://backgrounds.supply) - Backgrounds for projects. *Freemium.*
 - [Geometric Shots](https://geometricshots.tumblr.com/) - Archive of geometric photography for visual reference. *Free.*
+- [CARI Aesthetics (Consumer Aesthetics Research Institute)](https://cari.institute/aesthetics) - Catalogue of consumer aesthetics from the 1970s to 2000s (Y2K, Frutiger Aero, Memphis and more) with descriptions, active years, related styles and image galleries; filter by decade. Found via @yakov_bitner on Instagram. *Free, reference only.*
 
 ## Trend Reports
 

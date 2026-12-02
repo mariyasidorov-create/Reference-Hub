@@ -2,7 +2,7 @@
 title: Graphic Design History
 aliases: [история графического дизайна]
 tags: [history, graphic-design, avant-garde, modernism]
-entries: 111
+entries: 113
 ---
 
 # Graphic Design History
@@ -56,6 +56,8 @@ Related: [Typography and Type Foundries](typography.md) · [Right-to-Left Script
 - [Deutsche Digitale Bibliothek](https://www.deutsche-digitale-bibliothek.de/) - Digitised German libraries, archives and museums, including Gebrauchsgraphik and type specimens. *Free.*
 - [Heidelberg historic literature – digitized](https://digi.ub.uni-heidelberg.de/) - Digitised Ver Sacrum, Jugend, Deutsche Kunst und Dekoration and manuscripts. *Free.*
 - [НЭБ — Национальная электронная библиотека (National Electronic Library of Russia)](https://rusneb.ru/) - Russian publications: Niva magazine, type specimens, avant-garde books. *Free, some in reading rooms.*
+- [Annual Report Archive](https://annualreport.gallery) - 3,000+ corporate annual report covers from 1945 to 1991, searchable by decade, industry, color and what is on the cover; has an MCP server. Found via @haonmade on Instagram. *Free.*
+- [Internet Archive: Magazine Rack](https://archive.org/details/magazine_rack) - Thousands of digitised magazines from every decade, browsable and downloadable. *Free.*
 
 ## Medieval Manuscripts and Calligraphy
 

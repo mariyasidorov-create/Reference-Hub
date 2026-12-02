@@ -649,6 +649,12 @@
      "https://geometricshots.tumblr.com/",
      "Archive of geometric photography for visual reference.",
      "Free"
+    ],
+    [
+     "CARI Aesthetics (Consumer Aesthetics Research Institute)",
+     "https://cari.institute/aesthetics",
+     "Catalogue of consumer aesthetics from the 1970s to 2000s (Y2K, Frutiger Aero, Memphis and more) with descriptions, active years, related styles and image galleries; filter by decade. Found via @yakov_bitner on Instagram.",
+     "Free, reference only"
     ]
    ],
    "Trend Reports": [
@@ -1707,6 +1713,12 @@
      "https://evilbuttons.com/",
      "Animated shadcn/ui buttons with Motion: hold, slide, glitch, detonate; install each with one command. Found via @junaid_jamel on Instagram.",
      "Free, open source"
+    ],
+    [
+     "dqnamo Lab",
+     "https://dqnamo.com/kitchen",
+     "Interface studies with copyable React and Motion code: tactile buttons, detent knobs and other physical-feeling controls.",
+     "Free"
     ]
    ],
    "Sections and UI Kits": [
@@ -2091,6 +2103,12 @@
      "https://dp.la",
      "US archives and libraries in one search.",
      "Mixed licences"
+    ],
+    [
+     "GFXWRLD Public Domain Archive Search",
+     "https://gfxwrld.com/public",
+     "One search across public domain images from the Met, Art Institute of Chicago, Cleveland Museum of Art, Smithsonian, Europeana and Wikimedia Commons, with type and print-ready filters. Found via @fuller.moe on Instagram.",
+     "Free, Plus for crop tools"
     ]
    ],
    "Open Access Museums": [
@@ -2349,6 +2367,12 @@
      "https://belowthesurface.amsterdam/en/vondsten",
      "700,000 archaeological finds from Amsterdam's metro dig, photographed object by object.",
      "Free"
+    ],
+    [
+     "ARCHIVE.pdf",
+     "https://archivepdf.net",
+     "Scans of rare fashion lookbooks, catalogues and magazines (Undercover, Comme des Garcons, Raf Simons, Gucci) for editorial layout and photography reference. Found via @haonmade on Instagram.",
+     "Free"
     ]
    ],
    "Stock Video": [
@@ -2363,6 +2387,12 @@
      "https://artgrid.io/",
      "Cinematic stock footage",
      "Paid"
+    ],
+    [
+     "Moving Image Archive",
+     "https://movingimagearchive.com",
+     "Public domain archival footage searchable shot by shot by describing what is in the frame.",
+     "Free, public domain"
     ]
    ],
    "Public Domain": [
@@ -4009,6 +4039,12 @@
      "https://ransomizer.com",
      "Ransom-note style lettering.",
      "Free"
+    ],
+    [
+     "Library of Babel",
+     "https://libraryofbabel.info",
+     "Jonathan Basile's web version of the Borges story: every possible page of text already exists and can be searched.",
+     "Free"
     ]
    ],
    "Radio and Music": [
@@ -4467,6 +4503,18 @@
      "https://rusneb.ru/",
      "Russian publications: Niva magazine, type specimens, avant-garde books.",
      "Free, some in reading rooms"
+    ],
+    [
+     "Annual Report Archive",
+     "https://annualreport.gallery",
+     "3,000+ corporate annual report covers from 1945 to 1991, searchable by decade, industry, color and what is on the cover; has an MCP server. Found via @haonmade on Instagram.",
+     "Free"
+    ],
+    [
+     "Internet Archive: Magazine Rack",
+     "https://archive.org/details/magazine_rack",
+     "Thousands of digitised magazines from every decade, browsable and downloadable.",
+     "Free"
     ]
    ],
    "Medieval Manuscripts and Calligraphy": [
@@ -7487,6 +7535,12 @@
      "https://practicaltypography.com/",
      "Matthew Butterick's free online typography book",
      "Free"
+    ],
+    [
+     "Where to Put the Cow (Anita Griffin)",
+     "https://fredgriffinart.com/GRAPHICDESIGN/WhereToPutTheCow.pdf",
+     "A cartoon guide to composition: balance, contrast, negative space and focal point taught through a cow taking art lessons.",
+     "Free PDF"
     ]
    ],
    "AI Engineering": [
@@ -11293,6 +11347,12 @@
      "https://genery.io/",
      "Moodboards and cinematic references for creators.",
      "Freemium"
+    ],
+    [
+     "Edits (Instagram)",
+     "https://edits.instagram.com/desktop/",
+     "Instagram's free video editor; the Mac app (Apple silicon) has an Automation server so Claude Code or Codex can cut pauses, add subtitles and assemble reels.",
+     "Free"
     ]
    ],
    "Artists and Experiments": [

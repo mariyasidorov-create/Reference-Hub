@@ -2,7 +2,7 @@
 title: Component Libraries
 aliases: [библиотеки компонентов, UI-киты]
 tags: [code, components, react, swiftui]
-entries: 76
+entries: 77
 ---
 
 # Component Libraries
@@ -67,6 +67,7 @@ Related: [Motion and Micro-interactions](motion.md) · [UI Patterns and Real Pro
 - [Animmaster Lib](https://animmasterlib.dev) - 300 Awwwards-style animated components: scroll, WebGL shaders, heroes, sliders. *Paid.*
 - [Particles (Casberry)](https://particles.casberry.in) - WebGL2 3D particle simulator with code export to Vanilla JS, React and Three.js. *Free.*
 - [Evil Buttons](https://evilbuttons.com/) - Animated shadcn/ui buttons with Motion: hold, slide, glitch, detonate; install each with one command. Found via @junaid_jamel on Instagram. *Free, open source.*
+- [dqnamo Lab](https://dqnamo.com/kitchen) - Interface studies with copyable React and Motion code: tactile buttons, detent knobs and other physical-feeling controls. *Free.*
 
 ## Sections and UI Kits
 

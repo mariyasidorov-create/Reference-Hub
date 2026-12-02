@@ -2,7 +2,7 @@
 title: Photo and Image Archives
 aliases: [фотоархивы, стоки, stock]
 tags: [photography, archives, public-domain, museums]
-entries: 68
+entries: 71
 ---
 
 # Photo and Image Archives
@@ -51,6 +51,7 @@ Related: [Graphic Design History](graphic-design-history.md) · [Portugal](portu
 - [Rawpixel Public Domain](https://www.rawpixel.com/public-domain) - Restored vintage illustrations and photos. *Public domain, some need sign-up.*
 - [Europeana](https://www.europeana.eu) - Collections of thousands of European museums and archives. *Filter by licence.*
 - [Digital Public Library of America](https://dp.la) - US archives and libraries in one search. *Mixed licences.*
+- [GFXWRLD Public Domain Archive Search](https://gfxwrld.com/public) - One search across public domain images from the Met, Art Institute of Chicago, Cleveland Museum of Art, Smithsonian, Europeana and Wikimedia Commons, with type and print-ready filters. Found via @fuller.moe on Instagram. *Free, Plus for crop tools.*
 
 ## Open Access Museums
 
@@ -102,11 +103,13 @@ Related: [Graphic Design History](graphic-design-history.md) · [Portugal](portu
 - [Historypin](https://www.historypin.org) - Historical photos pinned to places. *Mixed licences.*
 - [Vintage Everyday](https://www.vintag.es) - Vintage photo collections by theme. *View only.*
 - [Below the Surface (Amsterdam)](https://belowthesurface.amsterdam/en/vondsten) - 700,000 archaeological finds from Amsterdam's metro dig, photographed object by object. *Free.*
+- [ARCHIVE.pdf](https://archivepdf.net) - Scans of rare fashion lookbooks, catalogues and magazines (Undercover, Comme des Garcons, Raf Simons, Gucci) for editorial layout and photography reference. Found via @haonmade on Instagram. *Free.*
 
 ## Stock Video
 
 - [Mixkit](https://mixkit.co/) - Free stock video, music and templates. *Free.*
 - [Artgrid](https://artgrid.io/) - Cinematic stock footage. *Paid.*
+- [Moving Image Archive](https://movingimagearchive.com) - Public domain archival footage searchable shot by shot by describing what is in the frame. *Free, public domain.*
 
 ## Public Domain
 

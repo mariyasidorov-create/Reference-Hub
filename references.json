@@ -1,6 +1,6 @@
 {
  "license": "CC0-1.0",
- "count": 1953,
+ "count": 1963,
  "references": [
   {
    "topic": "ui-patterns",
@@ -849,6 +849,14 @@
    "url": "https://geometricshots.tumblr.com/",
    "description": "Archive of geometric photography for visual reference.",
    "access": "Free"
+  },
+  {
+   "topic": "images-and-moodboards",
+   "section": "Images and Moodboards",
+   "name": "CARI Aesthetics (Consumer Aesthetics Research Institute)",
+   "url": "https://cari.institute/aesthetics",
+   "description": "Catalogue of consumer aesthetics from the 1970s to 2000s (Y2K, Frutiger Aero, Memphis and more) with descriptions, active years, related styles and image galleries; filter by decade. Found via @yakov_bitner on Instagram.",
+   "access": "Free, reference only"
   },
   {
    "topic": "images-and-moodboards",
@@ -2196,6 +2204,14 @@
   },
   {
    "topic": "component-libraries",
+   "section": "Motion and Micro-interactions",
+   "name": "dqnamo Lab",
+   "url": "https://dqnamo.com/kitchen",
+   "description": "Interface studies with copyable React and Motion code: tactile buttons, detent knobs and other physical-feeling controls.",
+   "access": "Free"
+  },
+  {
+   "topic": "component-libraries",
    "section": "Sections and UI Kits",
    "name": "Componentry",
    "url": "https://componentry.dev",
@@ -2692,6 +2708,14 @@
   },
   {
    "topic": "photo-archives",
+   "section": "Search Across Archives",
+   "name": "GFXWRLD Public Domain Archive Search",
+   "url": "https://gfxwrld.com/public",
+   "description": "One search across public domain images from the Met, Art Institute of Chicago, Cleveland Museum of Art, Smithsonian, Europeana and Wikimedia Commons, with type and print-ready filters. Found via @fuller.moe on Instagram.",
+   "access": "Free, Plus for crop tools"
+  },
+  {
+   "topic": "photo-archives",
    "section": "Open Access Museums",
    "name": "Rijksmuseum",
    "url": "https://www.rijksmuseum.nl/en/collection",
@@ -3028,6 +3052,14 @@
   },
   {
    "topic": "photo-archives",
+   "section": "Specialist Archives",
+   "name": "ARCHIVE.pdf",
+   "url": "https://archivepdf.net",
+   "description": "Scans of rare fashion lookbooks, catalogues and magazines (Undercover, Comme des Garcons, Raf Simons, Gucci) for editorial layout and photography reference. Found via @haonmade on Instagram.",
+   "access": "Free"
+  },
+  {
+   "topic": "photo-archives",
    "section": "Stock Video",
    "name": "Mixkit",
    "url": "https://mixkit.co/",
@@ -3041,6 +3073,14 @@
    "url": "https://artgrid.io/",
    "description": "Cinematic stock footage",
    "access": "Paid"
+  },
+  {
+   "topic": "photo-archives",
+   "section": "Stock Video",
+   "name": "Moving Image Archive",
+   "url": "https://movingimagearchive.com",
+   "description": "Public domain archival footage searchable shot by shot by describing what is in the frame.",
+   "access": "Free, public domain"
   },
   {
    "topic": "photo-archives",
@@ -5148,6 +5188,14 @@
   },
   {
    "topic": "off-topic",
+   "section": "Toys and Small Delights",
+   "name": "Library of Babel",
+   "url": "https://libraryofbabel.info",
+   "description": "Jonathan Basile's web version of the Borges story: every possible page of text already exists and can be searched.",
+   "access": "Free"
+  },
+  {
+   "topic": "off-topic",
    "section": "Radio and Music",
    "name": "Radiooooo",
    "url": "https://radiooooo.com",
@@ -5721,6 +5769,22 @@
    "url": "https://rusneb.ru/",
    "description": "Russian publications: Niva magazine, type specimens, avant-garde books.",
    "access": "Free, some in reading rooms"
+  },
+  {
+   "topic": "graphic-design-history",
+   "section": "General Archives and Libraries",
+   "name": "Annual Report Archive",
+   "url": "https://annualreport.gallery",
+   "description": "3,000+ corporate annual report covers from 1945 to 1991, searchable by decade, industry, color and what is on the cover; has an MCP server. Found via @haonmade on Instagram.",
+   "access": "Free"
+  },
+  {
+   "topic": "graphic-design-history",
+   "section": "General Archives and Libraries",
+   "name": "Internet Archive: Magazine Rack",
+   "url": "https://archive.org/details/magazine_rack",
+   "description": "Thousands of digitised magazines from every decade, browsable and downloadable.",
+   "access": "Free"
   },
   {
    "topic": "graphic-design-history",
@@ -9425,6 +9489,14 @@
    "url": "https://practicaltypography.com/",
    "description": "Matthew Butterick's free online typography book",
    "access": "Free"
+  },
+  {
+   "topic": "online-learning",
+   "section": "Books Online",
+   "name": "Where to Put the Cow (Anita Griffin)",
+   "url": "https://fredgriffinart.com/GRAPHICDESIGN/WhereToPutTheCow.pdf",
+   "description": "A cartoon guide to composition: balance, contrast, negative space and focal point taught through a cow taking art lessons.",
+   "access": "Free PDF"
   },
   {
    "topic": "online-learning",
@@ -14257,6 +14329,14 @@
    "url": "https://genery.io/",
    "description": "Moodboards and cinematic references for creators.",
    "access": "Freemium"
+  },
+  {
+   "topic": "ai-and-creative-tech",
+   "section": "Tools",
+   "name": "Edits (Instagram)",
+   "url": "https://edits.instagram.com/desktop/",
+   "description": "Instagram's free video editor; the Mac app (Apple silicon) has an Automation server so Claude Code or Codex can cut pauses, add subtitles and assemble reels.",
+   "access": "Free"
   },
   {
    "topic": "ai-and-creative-tech",

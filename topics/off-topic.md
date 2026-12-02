@@ -2,7 +2,7 @@
 title: Off Topic
 aliases: [оффтоп]
 tags: [off-topic, radio, games]
-entries: 73
+entries: 74
 ---
 
 # Off Topic
@@ -107,6 +107,7 @@ Related: [Learning](learning.md)
 - [Peanutize](https://peanutize.xyz) - Turn yourself into a Peanuts character. *Free.*
 - [DigicamFX](https://digicamfx.com/editor) - Old point-and-shoot camera effect. *Free.*
 - [Ransomizer](https://ransomizer.com) - Ransom-note style lettering. *Free.*
+- [Library of Babel](https://libraryofbabel.info) - Jonathan Basile's web version of the Borges story: every possible page of text already exists and can be searched. *Free.*
 
 ## Radio and Music
 
