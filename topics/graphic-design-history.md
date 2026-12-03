@@ -216,6 +216,6 @@ Related: [Typography and Type Foundries](typography.md) · [Right-to-Left Script
 
 ## Vintage Advertising
 
-- [Ad*Access (Duke University Libraries)](https://repository.duke.edu/dc/adaccess) - Over 7,000 US and Canadian print ads from 1911 to 1955, searchable by brand and category. *Free.*
+- [Ad*Access (Duke University Libraries)](https://repository.duke.edu/dc/adaccess) - Thousands of US and Canadian print ads from 1911 to 1955, searchable by brand and category. *Free.*
 - [The Advertising Archives](https://www.advertisingarchives.co.uk) - British and US print ads and magazine covers, searchable by brand and decade. *View free, licence to use.*
 - [Vintage Ad Browser](https://www.vintageadbrowser.com) - Vintage ads sorted by category and year. *Free.*
