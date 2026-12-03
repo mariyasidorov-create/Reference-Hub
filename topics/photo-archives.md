@@ -2,7 +2,7 @@
 title: Photo and Image Archives
 aliases: [фотоархивы, стоки, stock]
 tags: [photography, archives, public-domain, museums]
-entries: 71
+entries: 72
 ---
 
 # Photo and Image Archives
@@ -104,6 +104,7 @@ Related: [Graphic Design History](graphic-design-history.md) · [Portugal](portu
 - [Vintage Everyday](https://www.vintag.es) - Vintage photo collections by theme. *View only.*
 - [Below the Surface (Amsterdam)](https://belowthesurface.amsterdam/en/vondsten) - 700,000 archaeological finds from Amsterdam's metro dig, photographed object by object. *Free.*
 - [ARCHIVE.pdf](https://archivepdf.net) - Scans of rare fashion lookbooks, catalogues and magazines (Undercover, Comme des Garcons, Raf Simons, Gucci) for editorial layout and photography reference. Found via @haonmade on Instagram. *Free.*
+- [Magnum Photos](https://www.magnumphotos.com) - The Magnum agency's photographers and archives, contact sheets included. *View only.*
 
 ## Stock Video
 

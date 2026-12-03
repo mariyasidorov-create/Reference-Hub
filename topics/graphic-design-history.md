@@ -2,7 +2,7 @@
 title: Graphic Design History
 aliases: [история графического дизайна]
 tags: [history, graphic-design, avant-garde, modernism]
-entries: 113
+entries: 116
 ---
 
 # Graphic Design History
@@ -36,6 +36,7 @@ Related: [Typography and Type Foundries](typography.md) · [Right-to-Left Script
 - [Collage and Personal Archives](#collage-and-personal-archives)
 - [Kazakhstan and Central Asia](#kazakhstan-and-central-asia)
 - [Archives and Libraries](#archives-and-libraries)
+- [Vintage Advertising](#vintage-advertising)
 
 ## General Archives and Libraries
 
@@ -212,3 +213,9 @@ Related: [Typography and Type Foundries](typography.md) · [Right-to-Left Script
 
 - [Monoskop](https://monoskop.org/) - Wiki and library on avant-garde art, media and design. *Free.*
 - [Source Library](https://www.sourcelibrary.org/) - Digital library of historical texts on alchemy, magic and esotericism. *Free.*
+
+## Vintage Advertising
+
+- [Ad*Access (Duke University Libraries)](https://repository.duke.edu/dc/adaccess) - Over 7,000 US and Canadian print ads from 1911 to 1955, searchable by brand and category. *Free.*
+- [The Advertising Archives](https://www.advertisingarchives.co.uk) - British and US print ads and magazine covers, searchable by brand and decade. *View free, licence to use.*
+- [Vintage Ad Browser](https://www.vintageadbrowser.com) - Vintage ads sorted by category and year. *Free.*

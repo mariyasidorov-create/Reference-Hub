@@ -2,7 +2,7 @@
 
 Curated references and learning material for product and graphic designers: interface patterns, galleries, type, motion, design systems, design to code, UX research and writing, product management and metrics, art and graphic design history, archives, museums, design schools and regions.
 
-The list holds 1963 checked links in 50 topic files. Every topic file links to related topics, so the folder also works as an Obsidian vault with a connected graph.
+The list holds 1976 checked links in 50 topic files. Every topic file links to related topics, so the folder also works as an Obsidian vault with a connected graph.
 
 ## Contents
 
@@ -20,7 +20,7 @@ The list holds 1963 checked links in 50 topic files. Every topic file links to r
 - [Branding and Identity](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/branding.md) - Established brand agencies in London, New York, Paris and the Netherlands, case-study press, guidelines archives, brand typefaces and books (56 links).
 - [UI Patterns and Real Products](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/ui-patterns.md) - Libraries of screens, flows and patterns from shipped products (16 links).
 - [Web Galleries](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/web-galleries.md) - Curated galleries of websites, landing pages and single page sections (76 links).
-- [Images and Moodboards](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/images-and-moodboards.md) - Moodboard tools, logo archives, shapes and backgrounds (18 links).
+- [Images and Moodboards](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/images-and-moodboards.md) - Moodboard tools, logo archives, shapes and backgrounds (23 links).
 - [Color](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/color.md) - Palette generators and colour tools (8 links).
 - [Typography and Type Foundries](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/typography.md) - Type in use, free typefaces and independent Cyrillic and Latin foundries (56 links).
 - [Motion and Micro-interactions](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/motion.md) - References for interface motion, delightful details and motion design tools (53 links).
@@ -61,23 +61,23 @@ The list holds 1963 checked links in 50 topic files. Every topic file links to r
 
 - [Art History and Artists](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/art-history.md) - Overviews of art history following Gombrich's The Story of Art, image databases and artists' official resources (60 links).
 - [Ancient Egypt](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/egypt.md) - Museums, primary sources and hieroglyph tools, from Turin's Museo Egizio to free Egyptology PDFs (12 links).
-- [Graphic Design History](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/graphic-design-history.md) - Archives, books and museums for every major movement from medieval manuscripts to Emigre (113 links).
+- [Graphic Design History](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/graphic-design-history.md) - Archives, books and museums for every major movement from medieval manuscripts to Emigre (116 links).
 - [Early Web History](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/web-history.md) - Museums, archives and books on how the web looked from 1991 onwards (13 links).
 - [Right-to-Left Scripts](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/rtl.md) - Arabic, Hebrew and Persian typography, RTL interface layout, calligraphy and museums (34 links).
-- [Photo and Image Archives](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/photo-archives.md) - Stock photography, open access museums, libraries and specialist archives without AI-generated images (71 links).
+- [Photo and Image Archives](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/photo-archives.md) - Stock photography, open access museums, libraries and specialist archives without AI-generated images (72 links).
 
 ## Places and Institutions
 
 - [Portugal](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/portugal.md) - Portuguese design, modernist magazines, azulejos, posters, type, museums, palaces, galleries, publishers and Lisbon Design Week (74 links).
 - [Brazil](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/brazil.md) - Brazilian type foundries, design history archives, museums, architecture, cinema and advertising (32 links).
-- [Architecture](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/architecture.md) - Archives, databases and centres for buildings and architects, starting with Portugal (4 links).
+- [Architecture](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/architecture.md) - Archives, databases and centres for buildings and architects, starting with Portugal (6 links).
 - [Museums, Galleries and Art Media](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/museums-and-galleries.md) - Museums worldwide, including Scotland and Garage, with their online collections and free publications, galleries, art magazines and fairs (80 links).
 - [Regions of the World](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/regions.md) - Museums and archives by region: the Americas, Africa, Oceania, East and Southeast Asia (62 links).
 - [Design Schools](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/design-schools.md) - Art and design schools in Portugal, the rest of Europe and beyond (26 links).
 
 ## Media and Culture
 
-- [Cinema](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/cinema.md) - Title sequences, film typography, frames, posters and film archives (15 links).
+- [Cinema](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/cinema.md) - Title sequences, film typography, frames, posters and film archives (17 links).
 - [Magazines and Newspapers](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/magazines.md) - Design, architecture and culture magazines in print and online (17 links).
 - [Publishers](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/publishers.md) - Art, design and typography publishers worth following (14 links).
 - [Design Awards](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/awards.md) - International and regional design awards whose winner archives work as reference libraries (17 links).

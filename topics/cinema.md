@@ -2,7 +2,7 @@
 title: Cinema
 aliases: [кино, титры]
 tags: [cinema, titles, posters]
-entries: 15
+entries: 17
 ---
 
 # Cinema
@@ -46,3 +46,5 @@ Related: [Motion and Micro-interactions](motion.md) · [Typography and Type Foun
 - [Cinemateca Portuguesa](https://www.cinemateca.pt/) - Portuguese film museum in Lisbon with screenings and library. *Paid.*
 - [The Criterion Collection](https://www.criterion.com/) - Restored classic films with essays and designed covers. *Paid.*
 - [MUBI](https://mubi.com/) - Curated streaming of art-house cinema, with Notebook magazine. *Paid.*
+- [BFI Player](https://player.bfi.org.uk) - British Film Institute streaming: British film and documentary, much of it free. *Free + paid.*
+- [Internet Archive: Moving Image Archive](https://archive.org/details/movies) - Public-domain films, newsreels and footage, free to watch and download. *Free, public domain.*

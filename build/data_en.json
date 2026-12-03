@@ -655,6 +655,18 @@
      "https://cari.institute/aesthetics",
      "Catalogue of consumer aesthetics from the 1970s to 2000s (Y2K, Frutiger Aero, Memphis and more) with descriptions, active years, related styles and image galleries; filter by decade. Found via @yakov_bitner on Instagram.",
      "Free, reference only"
+    ],
+    [
+     "Feed your Claude better taste (Waviboy)",
+     "https://www.waviboy.com/free/dm-reference-library",
+     "Free guide: 10 kinds of reference sources and 4 prompts to turn saved references and an anti-moodboard into a taste file for a Claude Project.",
+     "Free"
+    ],
+    [
+     "Vogue Runway",
+     "https://www.vogue.com/fashion-shows",
+     "Every runway show back to the 1990s by designer and season, for styling, casting and colour.",
+     "Free"
     ]
    ],
    "Trend Reports": [
@@ -675,6 +687,26 @@
      "https://www.kittl.com/blogs/naive-design-trend-stl/",
      "Naive design and the anti-perfection trend of 2026.",
      "Free"
+    ]
+   ],
+   "Materials and Textures": [
+    [
+     "MaterialDistrict",
+     "https://materialdistrict.com",
+     "New and unusual materials with photos and notes, for realistic surfaces.",
+     "Free"
+    ],
+    [
+     "Material ConneXion",
+     "https://www.materialconnexion.com",
+     "Materials library and consultancy used by big brands for packaging and retail.",
+     "Paid membership"
+    ],
+    [
+     "Poliigon",
+     "https://www.poliigon.com",
+     "Close-up texture photos and materials for 3D and image work, some free.",
+     "Free + paid"
     ]
    ]
   },
@@ -2373,6 +2405,12 @@
      "https://archivepdf.net",
      "Scans of rare fashion lookbooks, catalogues and magazines (Undercover, Comme des Garcons, Raf Simons, Gucci) for editorial layout and photography reference. Found via @haonmade on Instagram.",
      "Free"
+    ],
+    [
+     "Magnum Photos",
+     "https://www.magnumphotos.com",
+     "The Magnum agency's photographers and archives, contact sheets included.",
+     "View only"
     ]
    ],
    "Stock Video": [
@@ -5120,6 +5158,26 @@
      "Digital library of historical texts on alchemy, magic and esotericism",
      "Free"
     ]
+   ],
+   "Vintage Advertising": [
+    [
+     "Ad*Access (Duke University Libraries)",
+     "https://repository.duke.edu/dc/adaccess",
+     "Over 7,000 US and Canadian print ads from 1911 to 1955, searchable by brand and category.",
+     "Free"
+    ],
+    [
+     "The Advertising Archives",
+     "https://www.advertisingarchives.co.uk",
+     "British and US print ads and magazine covers, searchable by brand and decade.",
+     "View free, licence to use"
+    ],
+    [
+     "Vintage Ad Browser",
+     "https://www.vintageadbrowser.com",
+     "Vintage ads sorted by category and year.",
+     "Free"
+    ]
    ]
   },
   "rtl": {
@@ -5365,6 +5423,20 @@
      "https://www.archdaily.com/country/portugal",
      "Contemporary Portuguese architecture projects.",
      "Free"
+    ]
+   ],
+   "International": [
+    [
+     "ArchDaily",
+     "https://www.archdaily.com",
+     "Every new building with full photo sets and drawings.",
+     "Free"
+    ],
+    [
+     "Divisare",
+     "https://divisare.com",
+     "Architecture photographed like an art book, curated projects and photographers.",
+     "Free + paid"
     ]
    ]
   },
@@ -7223,6 +7295,18 @@
      "https://mubi.com/",
      "Curated streaming of art-house cinema, with Notebook magazine",
      "Paid"
+    ],
+    [
+     "BFI Player",
+     "https://player.bfi.org.uk",
+     "British Film Institute streaming: British film and documentary, much of it free.",
+     "Free + paid"
+    ],
+    [
+     "Internet Archive: Moving Image Archive",
+     "https://archive.org/details/movies",
+     "Public-domain films, newsreels and footage, free to watch and download.",
+     "Free, public domain"
     ]
    ]
   },
