@@ -2,7 +2,7 @@
 title: Tools
 aliases: [инструменты]
 tags: [tools, mockups, branding]
-entries: 49
+entries: 50
 ---
 
 # Tools
@@ -37,6 +37,7 @@ Related: [Icons, Illustrations and Graphics](icons-and-graphics.md) · [Motion a
 - [The Brand Identity Store: Decks and templates](https://the-brandidentity.com/store/decks) - Client onboarding, competitor analysis and strategy presentation templates for branding projects. *Paid.*
 - [Framer Shaders](https://www.framer.com/updates/shaders) - Framer's built-in shaders: gradients, particles and image effects without code. *Free + paid.*
 - [SOOT](https://www.soot.com/) - Visual file organiser that lays your files out as an explorable canvas. *Free + paid.*
+- [Shipframe](https://getshipframe.com) - App Store and Google Play screenshot generator: pick a theme, drop in screenshots, export every required size. *Free to try, $19 once.*
 
 ## Branding, Photo, AI and Video
 

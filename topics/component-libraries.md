@@ -2,7 +2,7 @@
 title: Component Libraries
 aliases: [библиотеки компонентов, UI-киты]
 tags: [code, components, react, swiftui]
-entries: 77
+entries: 80
 ---
 
 # Component Libraries
@@ -97,6 +97,9 @@ Related: [Motion and Micro-interactions](motion.md) · [UI Patterns and Real Pro
 - [Juicylads (Framer template)](https://www.framer.com/marketplace/templates/juicylads/) - Character-driven portfolio template for illustrators, animators and motion studios. *Free.*
 - [AIXOR (Framer template)](https://www.framer.com/marketplace/templates/aixor/) - Creative and AI agency site template with a glassy 3D hero. *Free.*
 - [Hurma](https://hurma.dev) - Library of web design and motion templates (WebGL heroes, landing pages, galleries, scroll effects), each with a Claude Code prompt, source code and a live demo. *Free + paid.*
+- [Oversight Supply: Website Templates](https://supply.madebyoversight.com/) - Website templates by Oversight Studio you can open in Webflow or Framer, download as HTML/CSS, or copy into Claude. *Free + paid.*
+- [Oversight Supply: Interactive Sections](https://supply.madebyoversight.com/sections) - Interactive web sections to paste into a site in seconds. *Free + paid.*
+- [Oversight Supply: React Components](https://supply.madebyoversight.com/components) - Library of React components from Oversight Studio. *Free + paid.*
 
 ## Where to Find New Libraries
 

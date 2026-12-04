@@ -1,6 +1,6 @@
 {
  "license": "CC0-1.0",
- "count": 1976,
+ "count": 1980,
  "references": [
   {
    "topic": "ui-patterns",
@@ -2460,6 +2460,30 @@
   },
   {
    "topic": "component-libraries",
+   "section": "Sections and UI Kits",
+   "name": "Oversight Supply: Website Templates",
+   "url": "https://supply.madebyoversight.com/",
+   "description": "Website templates by Oversight Studio you can open in Webflow or Framer, download as HTML/CSS, or copy into Claude.",
+   "access": "Free + paid"
+  },
+  {
+   "topic": "component-libraries",
+   "section": "Sections and UI Kits",
+   "name": "Oversight Supply: Interactive Sections",
+   "url": "https://supply.madebyoversight.com/sections",
+   "description": "Interactive web sections to paste into a site in seconds.",
+   "access": "Free + paid"
+  },
+  {
+   "topic": "component-libraries",
+   "section": "Sections and UI Kits",
+   "name": "Oversight Supply: React Components",
+   "url": "https://supply.madebyoversight.com/components",
+   "description": "Library of React components from Oversight Studio.",
+   "access": "Free + paid"
+  },
+  {
+   "topic": "component-libraries",
    "section": "Where to Find New Libraries",
    "name": "21st.dev",
    "url": "https://21st.dev/community/libraries/s/motion",
@@ -4465,6 +4489,14 @@
    "url": "https://www.soot.com/",
    "description": "Visual file organiser that lays your files out as an explorable canvas.",
    "access": "Free + paid"
+  },
+  {
+   "topic": "tools",
+   "section": "Inspiration and Mockups",
+   "name": "Shipframe",
+   "url": "https://getshipframe.com",
+   "description": "App Store and Google Play screenshot generator: pick a theme, drop in screenshots, export every required size.",
+   "access": "Free to try, $19 once"
   },
   {
    "topic": "tools",
