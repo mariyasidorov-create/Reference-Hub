@@ -2,7 +2,7 @@
 title: Motion and Micro-interactions
 aliases: [моушн, анимация, animation]
 tags: [motion, micro-interactions]
-entries: 53
+entries: 56
 ---
 
 # Motion and Micro-interactions
@@ -64,6 +64,9 @@ Related: [Component Libraries](component-libraries.md) · [Cinema](cinema.md)
 - [Motion Canvas](https://motioncanvas.io) - TypeScript library plus real-time editor for programmed vector animations and animated explainers synced to voiceover. *Open source.*
 - [Manim Community](https://www.manim.community) - Python engine for precise explanatory math and diagram animations, the one behind 3Blue1Brown style videos. *Open source.*
 - [Lottie (Airbnb)](https://airbnb.io/lottie/) - Docs for the original Lottie players that render After Effects animations natively on web, iOS and Android. *Open source.*
+- [HyperFrames (HeyGen)](https://github.com/heygen-com/hyperframes) - Open-source framework and free Studio app for video written as HTML and rendered to MP4, made to be driven by Claude Code or Codex. Found via @arthur_mature on Instagram. *Free, open source.*
+- [OpenMotion](https://github.com/nexu-io/openmotion) - Agentic motion studio: turn a reference clip or brief into editable HTML motion graphics with your brand kit, refine in a visual editor, export MP4 for Reels and Shorts. Found via @arthur_mature on Instagram. *Open source (AI models need own accounts).*
+- [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) - Agentic video production system: give a coding agent a topic and it researches, scripts, sources assets and renders the video through 12 pipelines. Found via @arthur_mature on Instagram. *Open source (AGPL).*
 
 ## More Motion
 

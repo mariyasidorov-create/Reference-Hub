@@ -2,7 +2,7 @@
 title: Claude Skills and Awesome Lists
 aliases: [скиллы, awesome-списки]
 tags: [ai, skills, github]
-entries: 48
+entries: 50
 ---
 
 # Claude Skills and Awesome Lists
@@ -50,6 +50,8 @@ Related: [Component Libraries](component-libraries.md) · [Tools](tools.md)
 - [Diagram Design](https://github.com/cathrynlavery/diagram-design) - Skill that draws 52 types of editorial diagrams as HTML and SVG, matched to your brand. Site: diagramdesign.dev. *Free, open source.*
 - [claude-video (/watch)](https://github.com/bradautomates/claude-video) - Skill that lets Claude watch a video: downloads it, pulls timestamped frames and a transcript. Works in Claude Code and Codex, not in Chat or Cowork. *Free, open source.*
 - [Remotion Agent Skills](https://www.remotion.dev/docs/ai/skills) - Official skills that teach Claude Code and other agents to build videos in React with Remotion. Remotion needs a company license for larger teams. *Free + paid.*
+- [/animate (cth9191)](https://github.com/cth9191/animate) - Claude Code skill that makes short procedural canvas animations rendered to MP4, with story, look and storyboard check-ins, 7 built-in styles or one matched to your references. Found via @arthur_mature on Instagram. *Free, open source.*
+- [video-use (Browser Use)](https://github.com/browser-use/video-use) - Skill that lets Claude Code or Codex edit your raw footage: cuts filler and stumbles from a transcript, adds captions and graphics, renders the final cut. Found via @arthur_mature on Instagram. *Free, open source.*
 
 ## Design Lists on GitHub
 

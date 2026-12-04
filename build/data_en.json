@@ -1345,6 +1345,24 @@
      "https://airbnb.io/lottie/",
      "Docs for the original Lottie players that render After Effects animations natively on web, iOS and Android.",
      "Open source"
+    ],
+    [
+     "HyperFrames (HeyGen)",
+     "https://github.com/heygen-com/hyperframes",
+     "Open-source framework and free Studio app for video written as HTML and rendered to MP4, made to be driven by Claude Code or Codex. Found via @arthur_mature on Instagram.",
+     "Free, open source"
+    ],
+    [
+     "OpenMotion",
+     "https://github.com/nexu-io/openmotion",
+     "Agentic motion studio: turn a reference clip or brief into editable HTML motion graphics with your brand kit, refine in a visual editor, export MP4 for Reels and Shorts. Found via @arthur_mature on Instagram.",
+     "Open source (AI models need own accounts)"
+    ],
+    [
+     "OpenMontage",
+     "https://github.com/OpenMontageInc/OpenMontage",
+     "Agentic video production system: give a coding agent a topic and it researches, scripts, sources assets and renders the video through 12 pipelines. Found via @arthur_mature on Instagram.",
+     "Open source (AGPL)"
     ]
    ],
    "More Motion": [
@@ -3111,6 +3129,18 @@
      "https://www.remotion.dev/docs/ai/skills",
      "Official skills that teach Claude Code and other agents to build videos in React with Remotion. Remotion needs a company license for larger teams.",
      "Free + paid"
+    ],
+    [
+     "/animate (cth9191)",
+     "https://github.com/cth9191/animate",
+     "Claude Code skill that makes short procedural canvas animations rendered to MP4, with story, look and storyboard check-ins, 7 built-in styles or one matched to your references. Found via @arthur_mature on Instagram.",
+     "Free, open source"
+    ],
+    [
+     "video-use (Browser Use)",
+     "https://github.com/browser-use/video-use",
+     "Skill that lets Claude Code or Codex edit your raw footage: cuts filler and stumbles from a transcript, adds captions and graphics, renders the final cut. Found via @arthur_mature on Instagram.",
+     "Free, open source"
     ]
    ],
    "Design Lists on GitHub": [

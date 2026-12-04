@@ -1,6 +1,6 @@
 {
  "license": "CC0-1.0",
- "count": 1980,
+ "count": 1985,
  "references": [
   {
    "topic": "ui-patterns",
@@ -1737,6 +1737,30 @@
    "url": "https://airbnb.io/lottie/",
    "description": "Docs for the original Lottie players that render After Effects animations natively on web, iOS and Android.",
    "access": "Open source"
+  },
+  {
+   "topic": "motion",
+   "section": "Motion Tools",
+   "name": "HyperFrames (HeyGen)",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "description": "Open-source framework and free Studio app for video written as HTML and rendered to MP4, made to be driven by Claude Code or Codex. Found via @arthur_mature on Instagram.",
+   "access": "Free, open source"
+  },
+  {
+   "topic": "motion",
+   "section": "Motion Tools",
+   "name": "OpenMotion",
+   "url": "https://github.com/nexu-io/openmotion",
+   "description": "Agentic motion studio: turn a reference clip or brief into editable HTML motion graphics with your brand kit, refine in a visual editor, export MP4 for Reels and Shorts. Found via @arthur_mature on Instagram.",
+   "access": "Open source (AI models need own accounts)"
+  },
+  {
+   "topic": "motion",
+   "section": "Motion Tools",
+   "name": "OpenMontage",
+   "url": "https://github.com/OpenMontageInc/OpenMontage",
+   "description": "Agentic video production system: give a coding agent a topic and it researches, scripts, sources assets and renders the video through 12 pipelines. Found via @arthur_mature on Instagram.",
+   "access": "Open source (AGPL)"
   },
   {
    "topic": "motion",
@@ -3993,6 +4017,22 @@
    "url": "https://www.remotion.dev/docs/ai/skills",
    "description": "Official skills that teach Claude Code and other agents to build videos in React with Remotion. Remotion needs a company license for larger teams.",
    "access": "Free + paid"
+  },
+  {
+   "topic": "awesome-lists",
+   "section": "Claude Skills",
+   "name": "/animate (cth9191)",
+   "url": "https://github.com/cth9191/animate",
+   "description": "Claude Code skill that makes short procedural canvas animations rendered to MP4, with story, look and storyboard check-ins, 7 built-in styles or one matched to your references. Found via @arthur_mature on Instagram.",
+   "access": "Free, open source"
+  },
+  {
+   "topic": "awesome-lists",
+   "section": "Claude Skills",
+   "name": "video-use (Browser Use)",
+   "url": "https://github.com/browser-use/video-use",
+   "description": "Skill that lets Claude Code or Codex edit your raw footage: cuts filler and stumbles from a transcript, adds captions and graphics, renders the final cut. Found via @arthur_mature on Instagram.",
+   "access": "Free, open source"
   },
   {
    "topic": "awesome-lists",
