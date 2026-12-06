@@ -1,6 +1,6 @@
 {
  "license": "CC0-1.0",
- "count": 1985,
+ "count": 1986,
  "references": [
   {
    "topic": "ui-patterns",
@@ -737,6 +737,14 @@
    "url": "https://ustwo.com/",
    "description": "Digital product studio.",
    "access": "Free"
+  },
+  {
+   "topic": "web-galleries",
+   "section": "Standout Portfolio Sites",
+   "name": "Eunjeong Yoo",
+   "url": "https://eunjeongyoo.com/",
+   "description": "Portfolio of a 3D artist and art director based in Tokyo and Seoul; featured on [Site of Sites](https://www.siteofsites.co/websites/eunjeong-yoo).",
+   "access": "View only"
   },
   {
    "topic": "images-and-moodboards",

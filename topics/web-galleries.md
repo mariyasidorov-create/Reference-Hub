@@ -2,7 +2,7 @@
 title: Web Galleries
 aliases: [галереи сайтов, веб-референсы]
 tags: [web, inspiration, layout]
-entries: 76
+entries: 77
 ---
 
 # Web Galleries
@@ -17,6 +17,7 @@ Related: [UI Patterns and Real Products](ui-patterns.md) · [Early Web History](
 
 - [Web Galleries](#web-galleries)
 - [More Galleries](#more-galleries)
+- [Standout Portfolio Sites](#standout-portfolio-sites)
 
 ## Web Galleries
 
@@ -99,3 +100,7 @@ Related: [UI Patterns and Real Products](ui-patterns.md) · [Early Web History](
 - [Books of Design — Alphonse Mucha (Designstripe)](https://booksofdesign.designstripe.com/artists/alphonse-mucha) - Interactive book on Mucha. *Free.*
 - [Ragged Edge — Papier Rebrand](https://raggededge.com/partnerships/papier) - Branding case study. *Free.*
 - [ustwo](https://ustwo.com/) - Digital product studio. *Free.*
+
+## Standout Portfolio Sites
+
+- [Eunjeong Yoo](https://eunjeongyoo.com/) - Portfolio of a 3D artist and art director based in Tokyo and Seoul; featured on [Site of Sites](https://www.siteofsites.co/websites/eunjeong-yoo). *View only.*
