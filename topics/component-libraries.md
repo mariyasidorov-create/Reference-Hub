@@ -2,7 +2,7 @@
 title: Component Libraries
 aliases: [библиотеки компонентов, UI-киты]
 tags: [code, components, react, swiftui]
-entries: 80
+entries: 81
 ---
 
 # Component Libraries
@@ -100,6 +100,7 @@ Related: [Motion and Micro-interactions](motion.md) · [UI Patterns and Real Pro
 - [Oversight Supply: Website Templates](https://supply.madebyoversight.com/) - Website templates by Oversight Studio you can open in Webflow or Framer, download as HTML/CSS, or copy into Claude. *Free + paid.*
 - [Oversight Supply: Interactive Sections](https://supply.madebyoversight.com/sections) - Interactive web sections to paste into a site in seconds. *Free + paid.*
 - [Oversight Supply: React Components](https://supply.madebyoversight.com/components) - Library of React components from Oversight Studio. *Free + paid.*
+- [Atomize PRO 3.4: Preview](https://www.figma.com/design/3L7b4B8y0BQ8YgeP3ppp0Y/Atomize-PRO-3.4---Preview) - Figma design system by Akash Tyagi: 1500+ components, Figma Variables, dark mode and example screens. View-only preview of the Pro kit; the free Plus version and the paid Pro are on atomizedesign.com. *Free preview, Pro $79 one-time.*
 
 ## Where to Find New Libraries
 

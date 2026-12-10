@@ -1,6 +1,6 @@
 {
  "license": "CC0-1.0",
- "count": 1987,
+ "count": 1988,
  "references": [
   {
    "topic": "ui-patterns",
@@ -2521,6 +2521,14 @@
    "url": "https://supply.madebyoversight.com/components",
    "description": "Library of React components from Oversight Studio.",
    "access": "Free + paid"
+  },
+  {
+   "topic": "component-libraries",
+   "section": "Sections and UI Kits",
+   "name": "Atomize PRO 3.4: Preview",
+   "url": "https://www.figma.com/design/3L7b4B8y0BQ8YgeP3ppp0Y/Atomize-PRO-3.4---Preview",
+   "description": "Figma design system by Akash Tyagi: 1500+ components, Figma Variables, dark mode and example screens. View-only preview of the Pro kit; the free Plus version and the paid Pro are on atomizedesign.com.",
+   "access": "Free preview, Pro $79 one-time"
   },
   {
    "topic": "component-libraries",
