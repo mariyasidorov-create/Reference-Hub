@@ -1,6 +1,6 @@
 {
  "license": "CC0-1.0",
- "count": 1988,
+ "count": 1989,
  "references": [
   {
    "topic": "ui-patterns",
@@ -12857,6 +12857,14 @@
    "url": "https://superdesign.dev/",
    "description": "Design agent and skill for Claude Code and Cursor: explores UI variations inside your repo; also in the official Claude plugin marketplace.",
    "access": "Freemium"
+  },
+  {
+   "topic": "design-to-code",
+   "section": "Agents and Code",
+   "name": "Orkas",
+   "url": "https://orkas.ai/use/ui-design/?source=gh_reftocode",
+   "description": "Desktop AI workspace whose design agent turns a brief or screenshot into an editable HTML interface with responsive states and handoff notes.",
+   "access": "Free + paid"
   },
   {
    "topic": "design-to-code",

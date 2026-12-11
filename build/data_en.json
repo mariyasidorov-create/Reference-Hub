@@ -10139,6 +10139,12 @@
      "https://superdesign.dev/",
      "Design agent and skill for Claude Code and Cursor: explores UI variations inside your repo; also in the official Claude plugin marketplace.",
      "Freemium"
+    ],
+    [
+     "Orkas",
+     "https://orkas.ai/use/ui-design/?source=gh_reftocode",
+     "Desktop AI workspace whose design agent turns a brief or screenshot into an editable HTML interface with responsive states and handoff notes.",
+     "Free + paid"
     ]
    ],
    "Vibe Coding and App Builders": [
