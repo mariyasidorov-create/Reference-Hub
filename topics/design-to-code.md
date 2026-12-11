@@ -2,7 +2,7 @@
 title: Design to Code
 aliases: [дизайн в код, Figma MCP, вайбкодинг]
 tags: [figma, code, ai, mcp]
-entries: 75
+entries: 76
 ---
 
 # Design to Code
@@ -68,6 +68,7 @@ Related: [Design Systems](design-systems.md) · [Component Libraries](component-
 - [CodeSandbox](https://codesandbox.io/) - Online editor for coding and sharing front-end prototypes. *Freemium.*
 - [Playwright MCP](https://playwright.dev/mcp/clients/claude-code) - Microsoft's MCP server that gives an agent a real browser: open the page, click, screenshot and check its own UI against the design. Install in Claude Code: claude mcp add playwright -- npx @playwright/mcp@latest. *Free, open source.*
 - [Superdesign](https://superdesign.dev/) - Design agent and skill for Claude Code and Cursor: explores UI variations inside your repo; also in the official Claude plugin marketplace. *Freemium.*
+- [Orkas](https://orkas.ai/use/ui-design/?source=gh_reftocode) - Desktop AI workspace whose design agent turns a brief or screenshot into an editable HTML interface with responsive states and handoff notes. *Free + paid.*
 
 ## Vibe Coding and App Builders
 
