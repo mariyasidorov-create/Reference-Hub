@@ -1,0 +1,14 @@
+{
+  "name": "masha-reference-hub",
+  "displayName": "Masha's Reference Hub",
+  "version": "1.0.0",
+  "description": "Find checked design references for any brief: web and mobile galleries, real product screens, type foundries, motion, component libraries, design systems, UX research, art and graphic design history, museums, archives and schools. Every answer is a direct link with a line on why it fits.",
+  "author": {
+    "name": "Masha Sidorova",
+    "url": "https://qua-design.com"
+  },
+  "homepage": "https://github.com/mariyasidorov-create/Reference-Hub",
+  "repository": "https://github.com/mariyasidorov-create/Reference-Hub",
+  "license": "CC0-1.0",
+  "keywords": ["design", "references", "inspiration", "ui", "ux", "typography", "design-systems", "graphic-design-history"]
+}

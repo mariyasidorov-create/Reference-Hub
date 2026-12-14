@@ -10,4 +10,8 @@ python3 build/sync_references.py
 npx -y awesome-lint README.md
 ```
 
-`render.py` regenerates `README.md`, `all-resources.md`, `knowledge-map.md` and `topics/*.md`. Hand-written files (`guides/`, `contributing.md`, `.github/`) are not touched.
+`render.py` regenerates `README.md`, `all-resources.md`, `knowledge-map.md`, `topics/*.md` and the Claude plugin's reference files in `plugin/masha-reference-hub/skills/masha-reference-hub/references/`. Hand-written files (`guides/`, `contributing.md`, `.github/`) are not touched.
+
+## Claude plugin
+
+`plugin/masha-reference-hub/` is the plugin submitted to the Claude directory, and `.claude-plugin/marketplace.json` lists it for Claude Code. When links change, raise `version` in `plugin/masha-reference-hub/.claude-plugin/plugin.json` so the directory ships a new version. Check it with `claude plugin validate ./plugin/masha-reference-hub`.

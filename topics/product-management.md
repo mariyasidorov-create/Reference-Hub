@@ -58,7 +58,7 @@ Related: [Metrics and Growth](metrics-and-growth.md) · [Research and Testing To
 - [Mixpanel Guide to Product Metrics](https://mixpanel.com/blog/product-metrics/) - Focus metric, level 1 and level 2 metrics. *Free.*
 - [KPI Trees (Petra Wille)](https://www.petra-wille.com/blog/kpi-trees-how-to-bridge-the-gap-between-customer-behavior-product-metrics-and-company-goals) - From company goals to product metrics to customer behaviour. *Free.*
 - [The Three True-North Metrics (Itamar Gilad)](https://itamargilad.com/the-three-true-north-metrics-that-your-product-and-business-need/) - North Star, top business metric, top value metric. *Free.*
-- [How to choose the right UX metrics (Google Ventures, HEART)](https://library.gv.com/how-to-choose-the-right-ux-metrics-for-your-product-5f46359ab5be) - HEART framework and goals-signals-metrics. *Free.*
+- [Measuring the User Experience on a Large Scale (Google, HEART)](https://research.google/pubs/measuring-the-user-experience-on-a-large-scale-user-centered-metrics-for-web-applications/) - The original Google paper behind the HEART framework and goals-signals-metrics. *Free.*
 - [Lean Analytics (Croll, Yoskovitz)](https://leananalyticsbook.com/) - One Metric That Matters and the stages of a startup. *Book.*
 
 ## Analytics and Experiments

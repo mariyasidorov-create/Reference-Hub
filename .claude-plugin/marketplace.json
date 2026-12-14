@@ -1,0 +1,15 @@
+{
+  "name": "masha-sidorova",
+  "description": "Claude plugins by Masha Sidorova, product designer.",
+  "owner": {
+    "name": "Masha Sidorova",
+    "url": "https://qua-design.com"
+  },
+  "plugins": [
+    {
+      "name": "masha-reference-hub",
+      "source": "./plugin/masha-reference-hub",
+      "description": "Checked design references for any brief, with direct links and a line on why each fits."
+    }
+  ]
+}

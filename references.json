@@ -1,6 +1,6 @@
 {
  "license": "CC0-1.0",
- "count": 1988,
+ "count": 1980,
  "references": [
   {
    "topic": "ui-patterns",
@@ -624,14 +624,6 @@
    "name": "Studio Rana",
    "url": "https://www.studio-rana.com/index.html",
    "description": "Design studio site.",
-   "access": "Free"
-  },
-  {
-   "topic": "web-galleries",
-   "section": "More Galleries",
-   "name": "Le Fruit Studio — Artcurial",
-   "url": "https://lefruitstudio.fr/works/artcurial-monaco-2022",
-   "description": "Auction-house campaign site.",
    "access": "Free"
   },
   {
@@ -5501,9 +5493,9 @@
   {
    "topic": "learning",
    "section": "Books Worth Owning",
-   "name": "Meggs' History of Graphic Design (Philip B. Meggs, Alston W. Purvis)",
-   "url": "https://www.wiley.com/en-us/Meggs%27+History+of+Graphic+Design%2C+7th+Edition-p-9781119893868",
-   "description": "The standard history of graphic design; the skeleton of the history topic",
+   "name": "Meggs' History of Graphic Design (Philip B. Meggs, Alston W. Purvis, Sandra Maxa, Mark Sanders)",
+   "url": "https://www.wiley-vch.de/en/areas-interest/art-culture/meggs-39-history-of-graphic-design-978-1-119-74329-3",
+   "description": "The standard history of graphic design, 7th edition (2025); the skeleton of the history topic",
    "access": "Book to buy or borrow"
   },
   {
@@ -6625,14 +6617,6 @@
    "url": "https://www.pentagram.com/about/paula-scher",
    "description": "Paula Scher's work and projects.",
    "access": "Free"
-  },
-  {
-   "topic": "graphic-design-history",
-   "section": "Collage and Personal Archives",
-   "name": "Paula Scher — BBC Maestro Course",
-   "url": "https://www.bbcmaestro.com/courses/paula-scher",
-   "description": "Scher's video course on graphic design.",
-   "access": "Paid"
   },
   {
    "topic": "graphic-design-history",
@@ -10869,14 +10853,6 @@
   {
    "topic": "design-systems",
    "section": "Directories, Hubs and Newsletters",
-   "name": "designsystems.io",
-   "url": "https://www.designsystems.io/",
-   "description": "Directory of public design systems.",
-   "access": "Free"
-  },
-  {
-   "topic": "design-systems",
-   "section": "Directories, Hubs and Newsletters",
    "name": "Design Systems Repo",
    "url": "https://designsystemsrepo.com/",
    "description": "Large index of design systems, articles, books and tools.",
@@ -11216,14 +11192,6 @@
    "name": "Greenstone — 6 meses de construção de um design system [Greenstone: 6 months building a design system]",
    "url": "https://brasil.uxdesign.cc/greenstone-6-meses-de-constru%C3%A7%C3%A3o-de-um-design-system-durante-a-pandemia-9b9df674c502",
    "description": "Case study in Portuguese of a system built during the pandemic.",
-   "access": "Free"
-  },
-  {
-   "topic": "design-systems",
-   "section": "Team Case Studies",
-   "name": "Building Design Systems at Farfetch",
-   "url": "https://www.farfetchtechblog.com/en/blog/post/building-design-systems-at-farfetch/",
-   "description": "Luxury e-commerce design-system story.",
    "access": "Free"
   },
   {
@@ -12429,14 +12397,6 @@
   {
    "topic": "design-systems",
    "section": "Metrics, ROI and Maturity",
-   "name": "Benefits of a Design System",
-   "url": "https://www.emicice.ro/benefits-of-a-design-system",
-   "description": "Benefits overview.",
-   "access": "Free"
-  },
-  {
-   "topic": "design-systems",
-   "section": "Metrics, ROI and Maturity",
    "name": "What Is the Value of a Design System? (zeroheight)",
    "url": "https://zeroheight.com/blog/what-is-the-value-of-a-design-system/",
    "description": "Value framing.",
@@ -12529,14 +12489,6 @@
    "url": "https://github.com/rafaelmatosdasilva/rms-design-system-engine",
    "description": "Open-source engine for Claude Code that brings design system health into one place: audits Figma library rules, lints code, measures Figma to code parity, tests accessibility, writes component specs and builds a live control center",
    "access": "Free, open source (MIT)"
-  },
-  {
-   "topic": "design-systems",
-   "section": "Surveys and Reports",
-   "name": "Design Systems & Ops Report v2 (Meiuca)",
-   "url": "https://report.meiuca.co/",
-   "description": "Brazilian industry report on systems and DesignOps.",
-   "access": "Free"
   },
   {
    "topic": "design-systems",
@@ -14805,22 +14757,6 @@
   {
    "topic": "ai-and-creative-tech",
    "section": "Playful Vibe-Coded Web Apps",
-   "name": "MixtapeForYou",
-   "url": "https://mixtape-for-you.replit.app/",
-   "description": "Build a cassette-style digital mixtape with songs and notes for someone you love. Built by Iryna Lupan (@iryna_lupan). Made with Replit.",
-   "access": "Free"
-  },
-  {
-   "topic": "ai-and-creative-tech",
-   "section": "Playful Vibe-Coded Web Apps",
-   "name": "Admit Two",
-   "url": "https://admit-two.replit.app/",
-   "description": "Create a ticket-style invitation that carries a recorded voice message. Built by Iryna Lupan (@iryna_lupan). Made with Replit.",
-   "access": "Free"
-  },
-  {
-   "topic": "ai-and-creative-tech",
-   "section": "Playful Vibe-Coded Web Apps",
    "name": "Cyanotype (Higgsfield Apps)",
    "url": "https://higgsfield.ai/supercomputer/apps/64f00b74-13df-4dd7-9622-a330d507abee/view",
    "description": "Turn any photo into a blue cyanotype print. Built by Iryna Lupan (@iryna_lupan). Made with Higgsfield Apps.",
@@ -15261,9 +15197,9 @@
   {
    "topic": "product-management",
    "section": "Metrics and North Star",
-   "name": "How to choose the right UX metrics (Google Ventures, HEART)",
-   "url": "https://library.gv.com/how-to-choose-the-right-ux-metrics-for-your-product-5f46359ab5be",
-   "description": "HEART framework and goals-signals-metrics.",
+   "name": "Measuring the User Experience on a Large Scale (Google, HEART)",
+   "url": "https://research.google/pubs/measuring-the-user-experience-on-a-large-scale-user-centered-metrics-for-web-applications/",
+   "description": "The original Google paper behind the HEART framework and goals-signals-metrics",
    "access": "Free"
   },
   {

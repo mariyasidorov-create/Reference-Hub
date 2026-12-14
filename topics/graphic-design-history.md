@@ -2,7 +2,7 @@
 title: Graphic Design History
 aliases: [история графического дизайна]
 tags: [history, graphic-design, avant-garde, modernism]
-entries: 116
+entries: 115
 ---
 
 # Graphic Design History
@@ -200,7 +200,6 @@ Related: [Typography and Type Foundries](typography.md) · [Right-to-Left Script
 - [Alan Fletcher Archive](https://www.alanfletcherarchive.com/) - Archive of Alan Fletcher. *Free.*
 - [Alan Fletcher — The Art of Looking Sideways](https://openlibrary.org/works/OL2423867W) - Notebook of visual thinking. Book page on Open Library (editions, library loans); publisher: phaidon.com. *Book.*
 - [Paula Scher (Pentagram)](https://www.pentagram.com/about/paula-scher) - Paula Scher's work and projects. *Free.*
-- [Paula Scher — BBC Maestro Course](https://www.bbcmaestro.com/courses/paula-scher) - Scher's video course on graphic design. *Paid.*
 - [Paula Scher — Make It Bigger](https://openlibrary.org/works/OL4120980W) - Scher's book about her practice. Book page on Open Library (editions, library loans); publisher: papress.com. *Book.*
 - [Archivio Accardi Sanfilippo](https://www.archivioaccardisanfilippo.it/) - Archive of Carla Accardi. *Free.*
 

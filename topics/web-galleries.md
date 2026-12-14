@@ -2,7 +2,7 @@
 title: Web Galleries
 aliases: [галереи сайтов, веб-референсы]
 tags: [web, inspiration, layout]
-entries: 78
+entries: 77
 ---
 
 # Web Galleries
@@ -86,7 +86,6 @@ Related: [UI Patterns and Real Products](ui-patterns.md) · [Early Web History](
 - [Not Another](https://www.na.studio/) - Creative and Webflow agency. *Free.*
 - [Locomotive](https://locomotive.ca/en) - Montreal agency known for smooth-scroll sites. *Free.*
 - [Studio Rana](https://www.studio-rana.com/index.html) - Design studio site. *Free.*
-- [Le Fruit Studio — Artcurial](https://lefruitstudio.fr/works/artcurial-monaco-2022) - Auction-house campaign site. *Free.*
 - [Refokus](https://www.timetorefokus.com/) - Webflow agency. *Free.*
 - [Tobias van Schneider](https://vanschneider.com/) - Designer and creative director. *Free.*
 - [Collage Crafting](https://collagecrafting.com/en) - Product design boutique. *Free.*

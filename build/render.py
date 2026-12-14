@@ -95,6 +95,8 @@ R = ['# Awesome Design References [![Awesome](https://awesome.re/badge.svg)](htt
  f'The list holds {total} checked links in {len(T)} topic files. Every topic file links to related topics, so the folder also works as an Obsidian vault with a connected graph.', '',
  '## Contents', '']
 for g,_ in GROUPS: R.append(f'- [{g}](#{g.lower().replace(" ","-")})')
+R.append('- [Guides](#guides)')
+R.append('- [Claude Plugin](#claude-plugin)')
 R.append('')
 for g, slugs in GROUPS:
     R += [f'## {g}', '']
@@ -103,6 +105,11 @@ for g, slugs in GROUPS:
         n = sum(len(v) for v in data.get(s,{}).values())
         R.append(f'- [{t}](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/{s}.md) - {d[:-1]} ({n} links).')
     R.append('')
+R += ['## Guides', '',
+ '- [Figma Summer School: Designer to Builder](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/guides/designer-to-builder.md) - Map of the three live sessions by Riccardo Erra that take one component from Figma to merged code, with what each material teaches.',
+ '- [Human-AI Interaction and Agent UX](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/guides/human-ai-interaction.md) - Reading list from Nielsen Norman Group, the Interaction Design Foundation and O\'Reilly on designing AI agents people can trust.', '',
+ '## Claude Plugin', '',
+ 'The [masha-reference-hub](plugin/masha-reference-hub) plugin gives Claude every link in this list as a skill, so it can pick references by topic, give a direct link and say why each one fits. It works offline from files bundled in the plugin.', '']
 R += ['## Contributing', '', 'Suggest a link with the [Suggest a resource form](https://github.com/mariyasidorov-create/Reference-Hub/issues/new?template=suggest-resource.yml), no file editing needed, or open a pull request following the [contribution guidelines](contributing.md).', '',
  '## Footnotes', '', 'This repository is the single home for what used to be two separate collections: the Reference Hub (visual references, galleries, component libraries) and the Knowledge Hub (learning: books, courses, educators, research). Both now live here as topics. See [all resources](all-resources.md) for a single list of every name, and the [knowledge map](knowledge-map.md) for how topics connect. Every entry is also in [references.json](references.json) for scripts and AI agents. Sources include Denis Masharov\'s Facebook albums on graphic design history, Erken Kagarov\'s writing, and posts by Vitaly Friedman.', '']
 open(f'{REPO}/README.md','w').write('\n'.join(R))
@@ -129,3 +136,31 @@ for g,slugs in GROUPS:
 A+=['[Back to the index](README.md)','']
 open(f'{REPO}/all-resources.md','w').write('\n'.join(A))
 print('total', total)
+
+# Reference files for the Claude plugin (plugin/masha-reference-hub), one per topic plus an index.
+import glob
+PREF = f'{REPO}/plugin/masha-reference-hub/skills/masha-reference-hub/references'
+os.makedirs(PREF, exist_ok=True)
+for f in glob.glob(f'{PREF}/*.md'): os.remove(f)
+I = ['# Topic index', '',
+     'One line per topic file in this folder: file, title, what it covers, number of links, and other names people use for it (English and Russian).', '']
+for g, slugs in GROUPS:
+    I += [f'## {g}', '']
+    for s in slugs:
+        t, d, _, _ = T[s]
+        items = data.get(s, {})
+        n = sum(len(v) for v in items.values())
+        al = ', '.join(ALIASES.get(s, []))
+        I.append(f'- `{s}.md`: {t}. {d} {n} links.' + (f' Also: {al}.' if al else ''))
+        P = [f'# {t}', '', d, '']
+        for sec, it in items.items():
+            P += [f'## {sec}', '']
+            for nm, u, ds, a in it:
+                ds = ds.strip()
+                if ds and ds[-1] not in '.!?': ds += '.'
+                P.append(f'- [{nm}]({u}) - {ds} Access: {a}.')
+            P.append('')
+        open(f'{PREF}/{s}.md', 'w').write('\n'.join(P))
+    I.append('')
+open(f'{PREF}/index.md', 'w').write('\n'.join(I))
+print('plugin refs', len(T))

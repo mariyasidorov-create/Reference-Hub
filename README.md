@@ -2,7 +2,7 @@
 
 Curated references and learning material for product and graphic designers: interface patterns, galleries, type, motion, design systems, design to code, UX research and writing, product management and metrics, art and graphic design history, archives, museums, design schools and regions.
 
-The list holds 1988 checked links in 50 topic files. Every topic file links to related topics, so the folder also works as an Obsidian vault with a connected graph.
+The list holds 1980 checked links in 50 topic files. Every topic file links to related topics, so the folder also works as an Obsidian vault with a connected graph.
 
 ## Contents
 
@@ -14,12 +14,14 @@ The list holds 1988 checked links in 50 topic files. Every topic file links to r
 - [Places and Institutions](#places-and-institutions)
 - [Media and Culture](#media-and-culture)
 - [Learning](#learning)
+- [Guides](#guides)
+- [Claude Plugin](#claude-plugin)
 
 ## Visual References
 
 - [Branding and Identity](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/branding.md) - Established brand agencies in London, New York, Paris and the Netherlands, case-study press, guidelines archives, brand typefaces and books (56 links).
 - [UI Patterns and Real Products](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/ui-patterns.md) - Libraries of screens, flows and patterns from shipped products (16 links).
-- [Web Galleries](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/web-galleries.md) - Curated galleries of websites, landing pages and single page sections (78 links).
+- [Web Galleries](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/web-galleries.md) - Curated galleries of websites, landing pages and single page sections (77 links).
 - [Images and Moodboards](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/images-and-moodboards.md) - Moodboard tools, logo archives, shapes and backgrounds (23 links).
 - [Color](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/color.md) - Palette generators and colour tools (8 links).
 - [Typography and Type Foundries](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/typography.md) - Type in use, free typefaces and independent Cyrillic and Latin foundries (56 links).
@@ -28,12 +30,12 @@ The list holds 1988 checked links in 50 topic files. Every topic file links to r
 
 ## Code and Tools
 
-- [Design Systems](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/design-systems.md) - Corporate design systems, their motion guidelines, official Figma kits and tools for documenting systems (277 links).
+- [Design Systems](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/design-systems.md) - Corporate design systems, their motion guidelines, official Figma kits and tools for documenting systems (273 links).
 - [Component Libraries](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/component-libraries.md) - Copy-paste component libraries for React, Tailwind, shadcn and SwiftUI (81 links).
 - [Design to Code](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/design-to-code.md) - Figma Summer School Designer to Builder materials, Figma's official files, MCP and agent tools (75 links).
 - [Developer Handoff](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/handoff.md) - Tools for handing designs to engineering (22 links).
 - [Tools](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/tools.md) - Mockups, inspiration and tools for branding, photo, AI and video (50 links).
-- [AI and Creative Technology](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/ai-and-creative-tech.md) - AI tools, generative art, 3D and creative coding (55 links).
+- [AI and Creative Technology](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/ai-and-creative-tech.md) - AI tools, generative art, 3D and creative coding (53 links).
 - [Claude Skills and Awesome Lists](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/awesome-lists.md) - Skills for AI agents and other curated design lists on GitHub (50 links).
 
 ## UX
@@ -61,7 +63,7 @@ The list holds 1988 checked links in 50 topic files. Every topic file links to r
 
 - [Art History and Artists](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/art-history.md) - Overviews of art history following Gombrich's The Story of Art, image databases and artists' official resources (60 links).
 - [Ancient Egypt](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/egypt.md) - Museums, primary sources and hieroglyph tools, from Turin's Museo Egizio to free Egyptology PDFs (12 links).
-- [Graphic Design History](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/graphic-design-history.md) - Archives, books and museums for every major movement from medieval manuscripts to Emigre (116 links).
+- [Graphic Design History](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/graphic-design-history.md) - Archives, books and museums for every major movement from medieval manuscripts to Emigre (115 links).
 - [Early Web History](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/web-history.md) - Museums, archives and books on how the web looked from 1991 onwards (13 links).
 - [Right-to-Left Scripts](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/rtl.md) - Arabic, Hebrew and Persian typography, RTL interface layout, calligraphy and museums (34 links).
 - [Photo and Image Archives](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/photo-archives.md) - Stock photography, open access museums, libraries and specialist archives without AI-generated images (72 links).
@@ -88,6 +90,15 @@ The list holds 1988 checked links in 50 topic files. Every topic file links to r
 - [Online Learning](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/online-learning.md) - Courses and free online books on design, UX and art (38 links).
 - [English for Designers](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/english-for-designers.md) - Pronunciation, writing and speaking in English at work (3 links).
 - [Off Topic](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/off-topic.md) - Learning, utilities, games, radio and small delights for when you are not designing (74 links).
+
+## Guides
+
+- [Figma Summer School: Designer to Builder](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/guides/designer-to-builder.md) - Map of the three live sessions by Riccardo Erra that take one component from Figma to merged code, with what each material teaches.
+- [Human-AI Interaction and Agent UX](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/guides/human-ai-interaction.md) - Reading list from Nielsen Norman Group, the Interaction Design Foundation and O'Reilly on designing AI agents people can trust.
+
+## Claude Plugin
+
+The [masha-reference-hub](plugin/masha-reference-hub) plugin gives Claude every link in this list as a skill, so it can pick references by topic, give a direct link and say why each one fits. It works offline from files bundled in the plugin.
 
 ## Contributing
 

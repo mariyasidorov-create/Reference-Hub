@@ -2,7 +2,7 @@
 title: Design Systems
 aliases: [дизайн-системы, киты Figma]
 tags: [design-systems, motion, figma]
-entries: 277
+entries: 273
 ---
 
 # Design Systems
@@ -115,7 +115,6 @@ Related: [Component Libraries](component-libraries.md) · [Design to Code](desig
 
 - [DXD — Design Systems (Ruben Ferreira Duarte)](https://dxd.pt/design-systems/) - Portuguese curated library of design-system reading: books, team case studies, tokens, governance, metrics, ROI, AI readiness. Source for this section. *Free.*
 - [Design Systems News](http://news.design.systems/) - Community link feed of design-system articles and releases. *Free.*
-- [designsystems.io](https://www.designsystems.io/) - Directory of public design systems. *Free.*
 - [Design Systems Repo](https://designsystemsrepo.com/) - Large index of design systems, articles, books and tools. *Free.*
 - [Hey Design Systems](https://heydesign.systems/) - Curated design-system resources and examples. *Free.*
 - [The Design System Guide (Romina Kavcic)](https://thedesignsystem.guide/) - Step-by-step guide, templates and newsletter on building, measuring and selling a design system. *Freemium.*
@@ -168,7 +167,6 @@ Related: [Component Libraries](component-libraries.md) · [Design to Code](desig
 - [Saving 300k Hours with REA's Design System](https://www.rea-group.com/about-us/news-and-insights/blog/the-value-of-reas-design-system/) - REA Group on the measured value of its system. *Free.*
 - [Creating a Flexible Design Token Taxonomy for Intuit](https://medium.com/@NateBaldwin/creating-a-flexible-design-token-taxonomy-for-intuits-design-system-81c8ff55c59b) - Token taxonomy design at Intuit. *Free.*
 - [Greenstone — 6 meses de construção de um design system [Greenstone: 6 months building a design system]](https://brasil.uxdesign.cc/greenstone-6-meses-de-constru%C3%A7%C3%A3o-de-um-design-system-durante-a-pandemia-9b9df674c502) - Case study in Portuguese of a system built during the pandemic. *Free.*
-- [Building Design Systems at Farfetch](https://www.farfetchtechblog.com/en/blog/post/building-design-systems-at-farfetch/) - Luxury e-commerce design-system story. *Free.*
 - [How We Built Our Multi-Platform Design System at Booking.com](https://booking.design/how-we-built-our-multi-platform-design-system-at-booking-com-d7b895399d40) - Booking.com's Bui system across web and apps. *Free.*
 - [Designing Systems at Gusto](https://medium.com/gusto-design/design-systems-at-gusto-462d653824b) - Gusto design team on its system. *Free.*
 - [RMS Design System (Nagarro)](https://www.nagarro.com/success-stories/building-scalable-modern-design-system-rms) - Agency case study of a scalable enterprise system. *Free.*
@@ -337,7 +335,6 @@ Related: [Component Libraries](component-libraries.md) · [Design to Code](desig
 - [A Design System Business Case](https://medium.com/@matejkaninsky/a-design-system-business-case-business-benefits-the-ultimate-guide-cc2e09715ab) - Building the business case. *Free.*
 - [Design System ROI Calculator (Knapsack)](https://www.knapsack.cloud/calculator) - Estimate system ROI. *Free.*
 - [One Formula to Rule Them All: the ROI of a Design System](https://uxdesign.cc/one-formula-to-rule-them-all-the-roi-of-a-design-system-d3722ccefa14) - ROI formula. *Free.*
-- [Benefits of a Design System](https://www.emicice.ro/benefits-of-a-design-system) - Benefits overview. *Free.*
 - [What Is the Value of a Design System? (zeroheight)](https://zeroheight.com/blog/what-is-the-value-of-a-design-system/) - Value framing. *Free.*
 - [ROI of Design Systems](https://bootcamp.uxdesign.cc/roi-of-design-systems-5791fe75849a) - ROI explainer. *Free.*
 - [A Guide for Calculating Design System Costs](https://thedesignsystem.guide/blog/a-guide-for-calculating-design-system-costs) - Cost model. *Free.*
@@ -356,7 +353,6 @@ Related: [Component Libraries](component-libraries.md) · [Design to Code](desig
 
 ## Surveys and Reports
 
-- [Design Systems & Ops Report v2 (Meiuca)](https://report.meiuca.co/) - Brazilian industry report on systems and DesignOps. *Free.*
 - [Sparkbox Design Systems Survey 2022](https://designsystemsurvey.seesparkbox.com/2022/) - Annual survey (earlier editions 2018–2021 on the same site). *Free.*
 - [The State of Design Systems in 2020](https://uxdesign.cc/the-state-of-design-systems-in-2020-d8f580c54b39) - Industry overview. *Free.*
 - [Design Systems Salary (Marta Conde)](https://martaconde.notion.site/Design-Systems-Salary-2233d7f0081280b49572eb4b853403a1) - Crowd-sourced design-system salary data. *Free.*

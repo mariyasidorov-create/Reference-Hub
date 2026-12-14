@@ -479,12 +479,6 @@
      "Free"
     ],
     [
-     "Le Fruit Studio — Artcurial",
-     "https://lefruitstudio.fr/works/artcurial-monaco-2022",
-     "Auction-house campaign site.",
-     "Free"
-    ],
-    [
      "Refokus",
      "https://www.timetorefokus.com/",
      "Webflow agency.",
@@ -4291,9 +4285,9 @@
    ],
    "Books Worth Owning": [
     [
-     "Meggs' History of Graphic Design (Philip B. Meggs, Alston W. Purvis)",
-     "https://www.wiley.com/en-us/Meggs%27+History+of+Graphic+Design%2C+7th+Edition-p-9781119893868",
-     "The standard history of graphic design; the skeleton of the history topic",
+     "Meggs' History of Graphic Design (Philip B. Meggs, Alston W. Purvis, Sandra Maxa, Mark Sanders)",
+     "https://www.wiley-vch.de/en/areas-interest/art-culture/meggs-39-history-of-graphic-design-978-1-119-74329-3",
+     "The standard history of graphic design, 7th edition (2025); the skeleton of the history topic",
      "Book to buy or borrow"
     ],
     [
@@ -5185,12 +5179,6 @@
      "https://www.pentagram.com/about/paula-scher",
      "Paula Scher's work and projects.",
      "Free"
-    ],
-    [
-     "Paula Scher — BBC Maestro Course",
-     "https://www.bbcmaestro.com/courses/paula-scher",
-     "Scher's video course on graphic design.",
-     "Paid"
     ],
     [
      "Paula Scher — Make It Bigger",
@@ -8617,12 +8605,6 @@
      "Free"
     ],
     [
-     "designsystems.io",
-     "https://www.designsystems.io/",
-     "Directory of public design systems.",
-     "Free"
-    ],
-    [
      "Design Systems Repo",
      "https://designsystemsrepo.com/",
      "Large index of design systems, articles, books and tools.",
@@ -8884,12 +8866,6 @@
      "Greenstone — 6 meses de construção de um design system [Greenstone: 6 months building a design system]",
      "https://brasil.uxdesign.cc/greenstone-6-meses-de-constru%C3%A7%C3%A3o-de-um-design-system-durante-a-pandemia-9b9df674c502",
      "Case study in Portuguese of a system built during the pandemic.",
-     "Free"
-    ],
-    [
-     "Building Design Systems at Farfetch",
-     "https://www.farfetchtechblog.com/en/blog/post/building-design-systems-at-farfetch/",
-     "Luxury e-commerce design-system story.",
      "Free"
     ],
     [
@@ -9805,12 +9781,6 @@
      "Free"
     ],
     [
-     "Benefits of a Design System",
-     "https://www.emicice.ro/benefits-of-a-design-system",
-     "Benefits overview.",
-     "Free"
-    ],
-    [
      "What Is the Value of a Design System? (zeroheight)",
      "https://zeroheight.com/blog/what-is-the-value-of-a-design-system/",
      "Value framing.",
@@ -9886,12 +9856,6 @@
     ]
    ],
    "Surveys and Reports": [
-    [
-     "Design Systems & Ops Report v2 (Meiuca)",
-     "https://report.meiuca.co/",
-     "Brazilian industry report on systems and DesignOps.",
-     "Free"
-    ],
     [
      "Sparkbox Design Systems Survey 2022",
      "https://designsystemsurvey.seesparkbox.com/2022/",
@@ -11719,18 +11683,6 @@
      "Free"
     ],
     [
-     "MixtapeForYou",
-     "https://mixtape-for-you.replit.app/",
-     "Build a cassette-style digital mixtape with songs and notes for someone you love. Built by Iryna Lupan (@iryna_lupan). Made with Replit.",
-     "Free"
-    ],
-    [
-     "Admit Two",
-     "https://admit-two.replit.app/",
-     "Create a ticket-style invitation that carries a recorded voice message. Built by Iryna Lupan (@iryna_lupan). Made with Replit.",
-     "Free"
-    ],
-    [
      "Cyanotype (Higgsfield Apps)",
      "https://higgsfield.ai/supercomputer/apps/64f00b74-13df-4dd7-9622-a330d507abee/view",
      "Turn any photo into a blue cyanotype print. Built by Iryna Lupan (@iryna_lupan). Made with Higgsfield Apps.",
@@ -12093,9 +12045,9 @@
      "Free"
     ],
     [
-     "How to choose the right UX metrics (Google Ventures, HEART)",
-     "https://library.gv.com/how-to-choose-the-right-ux-metrics-for-your-product-5f46359ab5be",
-     "HEART framework and goals-signals-metrics.",
+     "Measuring the User Experience on a Large Scale (Google, HEART)",
+     "https://research.google/pubs/measuring-the-user-experience-on-a-large-scale-user-centered-metrics-for-web-applications/",
+     "The original Google paper behind the HEART framework and goals-signals-metrics",
      "Free"
     ],
     [

@@ -1,4 +1,4 @@
-# Figma Summer School: Designer to Builder — what's inside
+# Figma Summer School, Designer to Builder: what's inside
 
 A map of everything Figma developer advocate Riccardo Erra published for the **Designer to Builder** series (summer 2026): three one-hour live sessions that take one component from a Figma file to reviewed, merged code that is linked back to Figma with Code Connect. This page lists the materials and what each one teaches, so you can pick the right one instead of rewatching three hours.
 
