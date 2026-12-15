@@ -1937,6 +1937,36 @@
      "Free + paid"
     ],
     [
+     "Jiro",
+     "https://jiro.build/",
+     "Design prompt library for vibe coding: browse real website designs, copy the prompt and source code, paste into your AI tool.",
+     "Free + lifetime plan"
+    ],
+    [
+     "header.design",
+     "https://header.design/",
+     "Animated 3D, WebGL and scroll-driven hero sections, each with its prompt and full source code for Claude Code, Cursor or Lovable.",
+     "Free + lifetime plan"
+    ],
+    [
+     "Scrolltide",
+     "https://scrolltide.co/",
+     "Library of scroll-driven website templates and AI prompts for sites that move.",
+     "Paid, lifetime plan"
+    ],
+    [
+     "Scrolltide: Components",
+     "https://scrolltide.co/components",
+     "Ready-made UI blocks to drop into a layout.",
+     "Paid, lifetime plan"
+    ],
+    [
+     "Scrolltide: Shaders",
+     "https://scrolltide.co/shaders",
+     "Animated shader backgrounds for hero sections, as code, video or stills.",
+     "Paid, lifetime plan"
+    ],
+    [
      "Oversight Supply: Website Templates",
      "https://supply.madebyoversight.com/",
      "Website templates by Oversight Studio you can open in Webflow or Framer, download as HTML/CSS, or copy into Claude.",
@@ -1953,6 +1983,36 @@
      "https://supply.madebyoversight.com/components",
      "Library of React components from Oversight Studio.",
      "Free + paid"
+    ],
+    [
+     "Tepida (Oversight Studio)",
+     "https://www.framer.com/marketplace/templates/tepida/",
+     "Free website template for Framer by Oversight Studio, made without AI-generic styling: wellness and spa.",
+     "Free"
+    ],
+    [
+     "Openbrief (Oversight Studio)",
+     "https://www.framer.com/marketplace/templates/openbrief/",
+     "Free website template for Framer by Oversight Studio, made without AI-generic styling: consulting and advisory.",
+     "Free"
+    ],
+    [
+     "Serenya (Oversight Studio)",
+     "https://www.framer.com/marketplace/templates/serenya/",
+     "Free website template for Framer by Oversight Studio, made without AI-generic styling: wellness and coaching.",
+     "Free"
+    ],
+    [
+     "Campione (Oversight Studio)",
+     "https://www.framer.com/marketplace/templates/campione/",
+     "Free website template for Framer by Oversight Studio, made without AI-generic styling: creative photography.",
+     "Free"
+    ],
+    [
+     "Ateliers (Oversight Studio)",
+     "https://www.framer.com/marketplace/templates/ateliers/",
+     "Free website template for Framer by Oversight Studio, made without AI-generic styling: furniture and interiors.",
+     "Free"
     ],
     [
      "Atomize PRO 3.4: Preview",
@@ -3154,6 +3214,24 @@
      "video-use (Browser Use)",
      "https://github.com/browser-use/video-use",
      "Skill that lets Claude Code or Codex edit your raw footage: cuts filler and stumbles from a transcript, adds captions and graphics, renders the final cut. Found via @arthur_mature on Instagram.",
+     "Free, open source"
+    ],
+    [
+     "Vercel Agent Skills",
+     "https://github.com/vercel-labs/agent-skills",
+     "Vercel's official collection of agent skills, including web design guidelines and React performance.",
+     "Free, open source"
+    ],
+    [
+     "Appllama Skills",
+     "https://github.com/Appllama/appllama-skills",
+     "Agent skills that turn patterns from top-grossing apps into native-quality mobile screens.",
+     "Free, open source"
+    ],
+    [
+     "Expo Skills",
+     "https://github.com/expo/skills",
+     "Agent skills for building with Expo and Expo Application Services, from the Expo team.",
      "Free, open source"
     ]
    ],
@@ -10177,6 +10255,24 @@
      "https://runable.com/",
      "AI agent that builds and hosts small websites and apps from a prompt.",
      "Free + paid"
+    ],
+    [
+     "Outclass",
+     "https://outclass.design/",
+     "AI app designer: describe a mobile app and get every screen designed, editable and ready to copy to Figma as real layers.",
+     "Freemium"
+    ],
+    [
+     "Google AI Studio",
+     "https://aistudio.google.com/",
+     "Google's playground for Gemini models: prototype, build and share apps from a prompt.",
+     "Free"
+    ],
+    [
+     "Claude Code",
+     "https://claude.com/product/claude-code",
+     "Anthropic's agentic coding tool that turns a prompt into a working site or app in your terminal, IDE or browser.",
+     "Paid, with a Claude plan"
     ]
    ],
    "Backend for Designers": [
@@ -10338,6 +10434,12 @@
      "GitLab",
      "https://about.gitlab.com/",
      "Git hosting and CI, GitHub's main alternative; common in larger companies.",
+     "Freemium"
+    ],
+    [
+     "ThinkUI",
+     "https://thinkui.xyz/",
+     "MCP server that gives your coding agent real interface references: screens, flows, components, fonts and animated icons.",
      "Freemium"
     ]
    ]

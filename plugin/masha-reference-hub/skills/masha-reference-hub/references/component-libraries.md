@@ -77,9 +77,19 @@ Copy-paste component libraries for React, Tailwind, shadcn and SwiftUI.
 - [Juicylads (Framer template)](https://www.framer.com/marketplace/templates/juicylads/) - Character-driven portfolio template for illustrators, animators and motion studios. Access: Free.
 - [AIXOR (Framer template)](https://www.framer.com/marketplace/templates/aixor/) - Creative and AI agency site template with a glassy 3D hero. Access: Free.
 - [Hurma](https://hurma.dev) - Library of web design and motion templates (WebGL heroes, landing pages, galleries, scroll effects), each with a Claude Code prompt, source code and a live demo. Access: Free + paid.
+- [Jiro](https://jiro.build/) - Design prompt library for vibe coding: browse real website designs, copy the prompt and source code, paste into your AI tool. Access: Free + lifetime plan.
+- [header.design](https://header.design/) - Animated 3D, WebGL and scroll-driven hero sections, each with its prompt and full source code for Claude Code, Cursor or Lovable. Access: Free + lifetime plan.
+- [Scrolltide](https://scrolltide.co/) - Library of scroll-driven website templates and AI prompts for sites that move. Access: Paid, lifetime plan.
+- [Scrolltide: Components](https://scrolltide.co/components) - Ready-made UI blocks to drop into a layout. Access: Paid, lifetime plan.
+- [Scrolltide: Shaders](https://scrolltide.co/shaders) - Animated shader backgrounds for hero sections, as code, video or stills. Access: Paid, lifetime plan.
 - [Oversight Supply: Website Templates](https://supply.madebyoversight.com/) - Website templates by Oversight Studio you can open in Webflow or Framer, download as HTML/CSS, or copy into Claude. Access: Free + paid.
 - [Oversight Supply: Interactive Sections](https://supply.madebyoversight.com/sections) - Interactive web sections to paste into a site in seconds. Access: Free + paid.
 - [Oversight Supply: React Components](https://supply.madebyoversight.com/components) - Library of React components from Oversight Studio. Access: Free + paid.
+- [Tepida (Oversight Studio)](https://www.framer.com/marketplace/templates/tepida/) - Free website template for Framer by Oversight Studio, made without AI-generic styling: wellness and spa. Access: Free.
+- [Openbrief (Oversight Studio)](https://www.framer.com/marketplace/templates/openbrief/) - Free website template for Framer by Oversight Studio, made without AI-generic styling: consulting and advisory. Access: Free.
+- [Serenya (Oversight Studio)](https://www.framer.com/marketplace/templates/serenya/) - Free website template for Framer by Oversight Studio, made without AI-generic styling: wellness and coaching. Access: Free.
+- [Campione (Oversight Studio)](https://www.framer.com/marketplace/templates/campione/) - Free website template for Framer by Oversight Studio, made without AI-generic styling: creative photography. Access: Free.
+- [Ateliers (Oversight Studio)](https://www.framer.com/marketplace/templates/ateliers/) - Free website template for Framer by Oversight Studio, made without AI-generic styling: furniture and interiors. Access: Free.
 - [Atomize PRO 3.4: Preview](https://www.figma.com/design/3L7b4B8y0BQ8YgeP3ppp0Y/Atomize-PRO-3.4---Preview) - Figma design system by Akash Tyagi: 1500+ components, Figma Variables, dark mode and example screens. View-only preview of the Pro kit; the free Plus version and the paid Pro are on atomizedesign.com. Access: Free preview, Pro $79 one-time.
 
 ## Where to Find New Libraries

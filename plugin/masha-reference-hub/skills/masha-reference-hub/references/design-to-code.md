@@ -62,6 +62,9 @@ Figma Summer School Designer to Builder materials, Figma's official files, MCP a
 - [html.to.design](https://html.to.design/) - Import any website into Figma as editable layers. Access: Free + paid.
 - [Cursor](https://cursor.com/) - AI code editor with built-in agents, including cloud agents that keep working when your laptop is closed. Access: Free + paid.
 - [Runable](https://runable.com/) - AI agent that builds and hosts small websites and apps from a prompt. Access: Free + paid.
+- [Outclass](https://outclass.design/) - AI app designer: describe a mobile app and get every screen designed, editable and ready to copy to Figma as real layers. Access: Freemium.
+- [Google AI Studio](https://aistudio.google.com/) - Google's playground for Gemini models: prototype, build and share apps from a prompt. Access: Free.
+- [Claude Code](https://claude.com/product/claude-code) - Anthropic's agentic coding tool that turns a prompt into a working site or app in your terminal, IDE or browser. Access: Paid, with a Claude plan.
 
 ## Backend for Designers
 
@@ -97,3 +100,4 @@ Figma Summer School Designer to Builder materials, Figma's official files, MCP a
 - [ESLint](https://eslint.org/) - Linter: rules the agent cannot skip. Has a built-in MCP server. Access: Free, open source.
 - [ESLint MCP](https://eslint.org/docs/head/use/mcp) - Official guide to running ESLint as an MCP server for coding agents. Access: Free, open source.
 - [GitLab](https://about.gitlab.com/) - Git hosting and CI, GitHub's main alternative; common in larger companies. Access: Freemium.
+- [ThinkUI](https://thinkui.xyz/) - MCP server that gives your coding agent real interface references: screens, flows, components, fonts and animated icons. Access: Freemium.

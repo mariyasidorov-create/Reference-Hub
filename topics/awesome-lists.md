@@ -2,7 +2,7 @@
 title: Claude Skills and Awesome Lists
 aliases: [скиллы, awesome-списки]
 tags: [ai, skills, github]
-entries: 50
+entries: 53
 ---
 
 # Claude Skills and Awesome Lists
@@ -52,6 +52,9 @@ Related: [Component Libraries](component-libraries.md) · [Tools](tools.md)
 - [Remotion Agent Skills](https://www.remotion.dev/docs/ai/skills) - Official skills that teach Claude Code and other agents to build videos in React with Remotion. Remotion needs a company license for larger teams. *Free + paid.*
 - [/animate (cth9191)](https://github.com/cth9191/animate) - Claude Code skill that makes short procedural canvas animations rendered to MP4, with story, look and storyboard check-ins, 7 built-in styles or one matched to your references. Found via @arthur_mature on Instagram. *Free, open source.*
 - [video-use (Browser Use)](https://github.com/browser-use/video-use) - Skill that lets Claude Code or Codex edit your raw footage: cuts filler and stumbles from a transcript, adds captions and graphics, renders the final cut. Found via @arthur_mature on Instagram. *Free, open source.*
+- [Vercel Agent Skills](https://github.com/vercel-labs/agent-skills) - Vercel's official collection of agent skills, including web design guidelines and React performance. *Free, open source.*
+- [Appllama Skills](https://github.com/Appllama/appllama-skills) - Agent skills that turn patterns from top-grossing apps into native-quality mobile screens. *Free, open source.*
+- [Expo Skills](https://github.com/expo/skills) - Agent skills for building with Expo and Expo Application Services, from the Expo team. *Free, open source.*
 
 ## Design Lists on GitHub
 
