@@ -2,7 +2,7 @@
 
 Curated references and learning material for product and graphic designers: interface patterns, galleries, type, motion, design systems, design to code, UX research and writing, product management and metrics, art and graphic design history, archives, museums, design schools and regions.
 
-The list holds 1999 checked links in 50 topic files. Every topic file links to related topics, so the folder also works as an Obsidian vault with a connected graph.
+The list holds 2037 checked links in 50 topic files. Every topic file links to related topics, so the folder also works as an Obsidian vault with a connected graph.
 
 ## Contents
 
@@ -26,11 +26,11 @@ The list holds 1999 checked links in 50 topic files. Every topic file links to r
 - [Color](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/color.md) - Palette generators and colour tools (8 links).
 - [Typography and Type Foundries](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/typography.md) - Type in use, free typefaces and independent Cyrillic and Latin foundries (56 links).
 - [Motion and Micro-interactions](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/motion.md) - References for interface motion, delightful details and motion design tools (56 links).
-- [Icons, Illustrations and Graphics](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/icons-and-graphics.md) - Icon sets, illustration generators and graphic effects (29 links).
+- [Icons, Illustrations and Graphics](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/icons-and-graphics.md) - Icon sets, illustration generators and graphic effects (30 links).
 
 ## Code and Tools
 
-- [Design Systems](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/design-systems.md) - Corporate design systems, their motion guidelines, official Figma kits and tools for documenting systems (274 links).
+- [Design Systems](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/design-systems.md) - Corporate design systems, their motion guidelines, official Figma kits and tools for documenting systems (277 links).
 - [Component Libraries](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/component-libraries.md) - Copy-paste component libraries for React, Tailwind, shadcn and SwiftUI (91 links).
 - [Design to Code](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/design-to-code.md) - Figma Summer School Designer to Builder materials, Figma's official files, MCP and agent tools (80 links).
 - [Developer Handoff](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/handoff.md) - Tools for handing designs to engineering (22 links).
@@ -46,7 +46,7 @@ The list holds 1999 checked links in 50 topic files. Every topic file links to r
 - [Metrics and Growth](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/metrics-and-growth.md) - Growth books, product metrics and analytics tools (5 links).
 - [Product Management](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/product-management.md) - Strategy, metrics, unit economics, finance and delivery, structured after The Product Map (43 links).
 - [Benchmarks and Competitors](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/benchmarks.md) - Market data and industry players for competitive analysis (6 links).
-- [UX Curators and Vitaly Friedman](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/ux-curators.md) - People who publish carefully curated UX material, and Vitaly Friedman's resources sorted by topic (48 links).
+- [UX Curators and Vitaly Friedman](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/ux-curators.md) - People who publish carefully curated UX material, and Vitaly Friedman's resources sorted by topic (79 links).
 
 ## Interface Topics
 
@@ -54,7 +54,7 @@ The list holds 1999 checked links in 50 topic files. Every topic file links to r
 - [Tables and Dashboards](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/tables-and-dashboards.md) - Data table and dashboard design (4 links).
 - [Data Visualization](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/data-visualization.md) - Chart inspiration, history and guidelines (8 links).
 - [Mobile Design](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/mobile-design.md) - Platform guidelines and mobile UI galleries (12 links).
-- [Accessibility and Inclusive Design](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/accessibility.md) - WCAG guides, accessible patterns and Figma plugins (24 links).
+- [Accessibility and Inclusive Design](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/accessibility.md) - WCAG guides, accessible patterns and Figma plugins (26 links).
 - [E-commerce](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/ecommerce.md) - Research, patterns and history of online shopping (20 links).
 - [Email Design](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/email-design.md) - Email inspiration and newsletter tools (11 links).
 - [Writing and UX Writing](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/writing.md) - Content style guides and writing for interfaces (14 links).
@@ -87,7 +87,7 @@ The list holds 1999 checked links in 50 topic files. Every topic file links to r
 ## Learning
 
 - [Learning](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/learning.md) - YouTube channels and books worth owning (44 links).
-- [Online Learning](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/online-learning.md) - Courses and free online books on design, UX and art (38 links).
+- [Online Learning](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/online-learning.md) - Courses and free online books on design, UX and art (39 links).
 - [English for Designers](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/english-for-designers.md) - Pronunciation, writing and speaking in English at work (3 links).
 - [Off Topic](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/off-topic.md) - Learning, utilities, games, radio and small delights for when you are not designing (74 links).
 

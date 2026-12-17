@@ -1,6 +1,6 @@
 {
  "license": "CC0-1.0",
- "count": 1999,
+ "count": 2037,
  "references": [
   {
    "topic": "ui-patterns",
@@ -4531,6 +4531,14 @@
    "access": "Paid"
   },
   {
+   "topic": "icons-and-graphics",
+   "section": "Logos",
+   "name": "symbools: Trademarks & Symbols Vol. 2",
+   "url": "https://www.symbools.com",
+   "description": "All 1,504 marks from Yasaburo Kuwayama's 1973 book, with designer and company. Free SVG and PNG for noncommercial use.",
+   "access": "Free, noncommercial"
+  },
+  {
    "topic": "tools",
    "section": "Inspiration and Mockups",
    "name": "Web Design Museum",
@@ -7348,6 +7356,38 @@
   },
   {
    "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: Research",
+   "name": "The Eight Pillars Of User Research (ResearchOps Community)",
+   "url": "https://medium.com/researchops-community/the-eight-pillars-of-user-research-1bcd2820d75a",
+   "description": "ResearchOps framework of the eight areas a research practice rests on, from environment and scope to people and knowledge.",
+   "access": "Free"
+  },
+  {
+   "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: Research",
+   "name": "How To Measure UX Research Impact (UXinsight)",
+   "url": "https://uxinsight.org/how-to-measure-ux-research-impact-a-multi-level-framework/",
+   "description": "Updated framework for defining and measuring research impact on outcomes, the organisation and the research practice.",
+   "access": "Free"
+  },
+  {
+   "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: Research",
+   "name": "Research Practice (Gregg Bernstein)",
+   "url": "https://gregg.io/book/",
+   "description": "Book of perspectives from UX researchers in a changing field. Free to download, or in print at cost.",
+   "access": "Free"
+  },
+  {
+   "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: Research",
+   "name": "Research Practice Bookmarks (Gregg Bernstein)",
+   "url": "https://greggcorp.notion.site/Research-Practice-Bookmarks-6e6ffb6c8cc0484b8dc4b0485e584afd",
+   "description": "Notion collection of UX research articles, tools and references.",
+   "access": "Free"
+  },
+  {
+   "topic": "ux-curators",
    "section": "Vitaly Friedman, Sorted by Topic: AI Product Behaviour",
    "name": "Agentic Experience Design",
    "url": "https://www.agentexperiences.com",
@@ -7364,6 +7404,46 @@
   },
   {
    "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: AI Product Behaviour",
+   "name": "Agentiquette",
+   "url": "https://www.agentiquette.dev",
+   "description": "Friendly designer guide to AI and agents: models, harness, orchestrators and how to work with them.",
+   "access": "Free"
+  },
+  {
+   "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: AI Product Behaviour",
+   "name": "affectUI",
+   "url": "https://www.affectui.com",
+   "description": "Agent-ready React components, screens and blocks for AI products and SaaS, one file each with no dependencies.",
+   "access": "Freemium"
+  },
+  {
+   "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: AI Product Behaviour",
+   "name": "Evals Lab",
+   "url": "https://evals-lab.com/",
+   "description": "Learn AI evals by building one: scope, golden dataset, rubric and an LLM judge. No account needed.",
+   "access": "Free"
+  },
+  {
+   "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: AI Product Behaviour",
+   "name": "The Practical 'Human In The Loop' Framework (Tey Bannerman)",
+   "url": "https://teybannerman.com/ai/2025/08/25/human-in-the-loop-framework.html",
+   "description": "Framework for deciding where people review, approve or steer AI decisions.",
+   "access": "Free"
+  },
+  {
+   "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: AI Product Behaviour",
+   "name": "Sentient Design (Rosenfeld Media)",
+   "url": "https://rosenfeldmedia.com/books/sentient-design/",
+   "description": "Book by Josh Clark and Veronika Kindred on designing AI-mediated experiences.",
+   "access": "Paid"
+  },
+  {
+   "topic": "ux-curators",
    "section": "Vitaly Friedman, Sorted by Topic: Components",
    "name": "NN/g — Contextual Menus",
    "url": "https://www.nngroup.com/articles/contextual-menus/",
@@ -7372,10 +7452,58 @@
   },
   {
    "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: Components",
+   "name": "OK Cancel or Cancel OK? (João Conceição)",
+   "url": "https://medium.com/design-bootcamp/buttons-placement-order-ccb1a566bd71",
+   "description": "Guidelines on the order and placement of primary and secondary buttons in dialogs and forms.",
+   "access": "Free"
+  },
+  {
+   "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: Components",
+   "name": "Cards vs. Lists vs. Tables vs. Data Grids (Oracle Redwood)",
+   "url": "https://redwood.oracle.com/?pageId=CORE65754EBA7C424CAD818A44400E8F089B&shell=guideline",
+   "description": "Oracle Redwood design system guideline on choosing between cards, lists, tables and data grids.",
+   "access": "Free"
+  },
+  {
+   "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: Components",
+   "name": "Sakuga VFX",
+   "url": "https://sakuga-vfx.vercel.app/gallery/",
+   "description": "Comic-style effects UI kit with sound and interaction.",
+   "access": "Free"
+  },
+  {
+   "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: Components",
+   "name": "ui-feed",
+   "url": "https://ui-feed.dev",
+   "description": "Feed of live interface components and interactions to scroll through and try.",
+   "access": "Free"
+  },
+  {
+   "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: Components",
+   "name": "Choosing Onboarding Methods and Components (Figma)",
+   "url": "https://www.figma.com/community/file/1154730991789332817/choosing-onboarding-methods-and-components",
+   "description": "Onboarding UX guides and decision trees in a Figma Community file.",
+   "access": "Free"
+  },
+  {
+   "topic": "ux-curators",
    "section": "Vitaly Friedman, Sorted by Topic: Layout",
    "name": "Chris Butler — The Rhythm of Your Screen",
    "url": "https://www.chrbutler.com/the-rhythm-of-your-screen",
    "description": "The fold exists, but rhythm and attention matter more.",
+   "access": "Free"
+  },
+  {
+   "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: Layout",
+   "name": "Designing For Clarity: Restructuring Intercom's Information Architecture",
+   "url": "https://www.intercom.com/blog/designing-for-clarity-restructuring-intercoms-information-architecture",
+   "description": "Case study on simplifying a complex product navigation and making room for AI.",
    "access": "Free"
   },
   {
@@ -7404,6 +7532,14 @@
   },
   {
    "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: Typography",
+   "name": "Katagami",
+   "url": "https://katagami.kevinliu.studio/",
+   "description": "Free open-source variable type family in five members: Sans, Round, Text, Serif and Mono, with italics.",
+   "access": "Free, open source"
+  },
+  {
+   "topic": "ux-curators",
    "section": "Vitaly Friedman, Sorted by Topic: Data Visualisation",
    "name": "Open Visualization Academy",
    "url": "https://openvisualizationacademy.org",
@@ -7416,6 +7552,38 @@
    "name": "FT Visual Vocabulary",
    "url": "https://github.com/Financial-Times/chart-doctor/tree/main/visual-vocabulary",
    "description": "Which chart to use for which task, by the Financial Times.",
+   "access": "Free"
+  },
+  {
+   "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: Data Visualisation",
+   "name": "Where We Live, and Where We Don't",
+   "url": "https://wherewelive.bogachev.fr",
+   "description": "3D globe showing that people live on 16% of the world land, and why the rest is empty.",
+   "access": "Free"
+  },
+  {
+   "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: Data Visualisation",
+   "name": "Studies in Counting (Holographik)",
+   "url": "https://studiesincounting.com/",
+   "description": "Thirteen drawings that move by arithmetic on one grid and one clock.",
+   "access": "Free"
+  },
+  {
+   "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: Data Visualisation",
+   "name": "Data Visualization Cheat Sheet (Miro)",
+   "url": "https://miro.com/app/board/uXjVMn3WomE=/",
+   "description": "Miro board mapping chart types to what they show best.",
+   "access": "Free"
+  },
+  {
+   "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: Data Visualisation",
+   "name": "Spider-Map (carto.mx)",
+   "url": "https://carto.mx/webmap/spoke/",
+   "description": "Spider map design for the nearest transit stations from any point.",
    "access": "Free"
   },
   {
@@ -7444,6 +7612,14 @@
   },
   {
    "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: UX Writing",
+   "name": "Information Patterns and Narrative Structures in Content (Lauren Pope)",
+   "url": "https://lapope.com/2024/11/16/information-patterns-and-narrative-structures-in-content/",
+   "description": "Ten patterns to structure content for understanding and impact, with a matrix to choose one.",
+   "access": "Free"
+  },
+  {
+   "topic": "ux-curators",
    "section": "Vitaly Friedman, Sorted by Topic: Privacy and Digital Etiquette",
    "name": "IF — Data Patterns Catalogue",
    "url": "https://catalogue.projectsbyif.com/",
@@ -7468,10 +7644,74 @@
   },
   {
    "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: DesignOps and Teamwork",
+   "name": "A UX Effort Framework For Better Capacity Planning",
+   "url": "https://uxdesign.cc/a-ux-effort-framework-for-better-ux-capacity-planning-ce482a071d19",
+   "description": "How to estimate and prioritise UX work by research and design effort, light to heavy.",
+   "access": "Free"
+  },
+  {
+   "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: DesignOps and Teamwork",
+   "name": "The DesignOps Starter Kit",
+   "url": "https://medium.com/@soysaucechin/the-designops-starter-kit-10-essentials-for-starting-a-designops-practice-cbb6e20b4b80",
+   "description": "Ten essentials for starting a DesignOps practice.",
+   "access": "Free"
+  },
+  {
+   "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: DesignOps and Teamwork",
+   "name": "Design Skills Matrix (Figma)",
+   "url": "https://www.figma.com/community/file/1142203484282738794/design-skills-matrix",
+   "description": "UX skills self-assessment matrix in a Figma Community file.",
+   "access": "Free"
+  },
+  {
+   "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: DesignOps and Teamwork",
+   "name": "What We Want From Work (Hard Problems)",
+   "url": "https://www.hardproblems.com/survey/2026",
+   "description": "Survey for designers, researchers, writers and product people on how they feel about their careers.",
+   "access": "Free"
+  },
+  {
+   "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: DesignOps and Teamwork",
+   "name": "Design Wellbeing Index",
+   "url": "https://designwellbeingindex.com",
+   "description": "Independent annual study of the emotional and economic reality of design work, with 2026 findings from 3,055 designers.",
+   "access": "Free"
+  },
+  {
+   "topic": "ux-curators",
    "section": "Vitaly Friedman, Sorted by Topic: Strategy",
    "name": "The Strategic Product Designer",
    "url": "https://durran.notion.site/The-Strategic-Product-Designer-1749449aeae2801aad83c1451430e070",
    "description": "Books, articles and courses on UX strategy and business, by Daniel Andor.",
+   "access": "Free"
+  },
+  {
+   "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: Strategy",
+   "name": "The Elements Of Product Design (Jamie Mill)",
+   "url": "https://jamiemill.com/blog/2021-07-10-elements-of-product-design/",
+   "description": "A look at product design as layers, from strategy to detail.",
+   "access": "Free"
+  },
+  {
+   "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: Strategy",
+   "name": "The End Of Navel Gazing (Intercom)",
+   "url": "https://www.intercom.com/blog/the-end-of-navel-gazing",
+   "description": "How most companies actually see UX, and why designers should not assume they sit at the centre.",
+   "access": "Free"
+  },
+  {
+   "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: Strategy",
+   "name": "TARS: A Product Metric Game-Changer",
+   "url": "https://uxdesign.cc/tars-a-product-metric-game-changer-c523f260306a",
+   "description": "How to measure the impact of product features with target audience, adoption, retention and satisfaction.",
    "access": "Free"
   },
   {
@@ -7492,10 +7732,26 @@
   },
   {
    "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: AI Skills for Design",
+   "name": "Pocket City (April Zhu)",
+   "url": "https://april-zhu.com/pocketcity",
+   "description": "Free AI skill that turns a city into a hand-drawn miniature to explore by season.",
+   "access": "Free"
+  },
+  {
+   "topic": "ux-curators",
    "section": "Vitaly Friedman, Sorted by Topic: Events",
    "name": "Smashing AI Conf 2027",
    "url": "https://smashingconf.com/ai-2027-conference",
    "description": "Online conference on AI-ready design systems, research and trust patterns, 1 December.",
+   "access": "Free"
+  },
+  {
+   "topic": "ux-curators",
+   "section": "Vitaly Friedman, Sorted by Topic: Events",
+   "name": "The State of AI UX For 2027",
+   "url": "https://maven.com/p/0f7450/the-state-of-ai-ux-for-2027",
+   "description": "Vitaly Friedman's free live session on new AI workflows, patterns and user expectations, 7 January 2027.",
    "access": "Free"
   },
   {
@@ -9788,6 +10044,14 @@
   },
   {
    "topic": "online-learning",
+   "section": "Books Online",
+   "name": "Eleken Free UX Books",
+   "url": "https://www.eleken.co/books",
+   "description": "Free ebooks on UI and UX design and SaaS product design.",
+   "access": "Free"
+  },
+  {
+   "topic": "online-learning",
    "section": "AI Engineering",
    "name": "Retrieval Augmented Generation (DeepLearning.AI)",
    "url": "https://www.deeplearning.ai/courses/retrieval-augmented-generation",
@@ -10728,6 +10992,14 @@
    "name": "Spotify Design",
    "url": "https://spotify.design/",
    "description": "Spotify's design team blog and tools",
+   "access": "Free"
+  },
+  {
+   "topic": "design-systems",
+   "section": "Tools, Books and Directories",
+   "name": "FigmaLint",
+   "url": "https://www.figma.com/community/plugin/1521241390290871981/figmalint",
+   "description": "Free Figma plugin for auditing tokens, components and accessibility.",
    "access": "Free"
   },
   {
@@ -12604,6 +12876,22 @@
   },
   {
    "topic": "design-systems",
+   "section": "AI Readiness and Agents",
+   "name": "Design System Tactics",
+   "url": "https://www.designsystemtactics.com/tactics",
+   "description": "Actionable tactics for every stage of a design system, from alignment workshops and governance to tokens and AI.",
+   "access": "Free"
+  },
+  {
+   "topic": "design-systems",
+   "section": "AI Readiness and Agents",
+   "name": "Building An AI-Ready Design System Library (Christine Vallaure)",
+   "url": "https://christinevallaure.substack.com/p/building-an-ai-ready-design-system",
+   "description": "Hands-on guide to a design system that starts in code and syncs to Figma with MCP.",
+   "access": "Free"
+  },
+  {
+   "topic": "design-systems",
    "section": "Surveys and Reports",
    "name": "Sparkbox Design Systems Survey 2022",
    "url": "https://designsystemsurvey.seesparkbox.com/2022/",
@@ -14088,6 +14376,22 @@
    "name": "Практики доступности интерфейсов — МТС [MTS interface accessibility practices]",
    "url": "https://a11y.mts.ru/",
    "description": "Russian telecom's public accessibility guide.",
+   "access": "Free"
+  },
+  {
+   "topic": "accessibility",
+   "section": "Guidelines",
+   "name": "WCAG in Plain English (AAArdvark)",
+   "url": "https://aaardvarkaccessibility.com/wcag-plain-english/",
+   "description": "Plain-language guide to every WCAG success criterion.",
+   "access": "Free"
+  },
+  {
+   "topic": "accessibility",
+   "section": "Guidelines",
+   "name": "Accessibility For Everyone (Laura Kalbag)",
+   "url": "https://accessibilityforeveryone.site/",
+   "description": "The A Book Apart book, free to read online.",
    "access": "Free"
   },
   {

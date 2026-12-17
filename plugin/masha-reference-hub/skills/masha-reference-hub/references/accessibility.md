@@ -11,6 +11,8 @@ WCAG guides, accessible patterns and Figma plugins.
 - [IxDF: Accessibility](https://ixdf.org/literature/topics/accessibility) - Articles on accessible design. Access: Free.
 - [APCA (Myndex)](http://www.myndex.com/APCA/) - Original APCA contrast calculator by its author. Access: Free.
 - [Практики доступности интерфейсов — МТС [MTS interface accessibility practices]](https://a11y.mts.ru/) - Russian telecom's public accessibility guide. Access: Free.
+- [WCAG in Plain English (AAArdvark)](https://aaardvarkaccessibility.com/wcag-plain-english/) - Plain-language guide to every WCAG success criterion. Access: Free.
+- [Accessibility For Everyone (Laura Kalbag)](https://accessibilityforeveryone.site/) - The A Book Apart book, free to read online. Access: Free.
 
 ## Figma Plugins
 

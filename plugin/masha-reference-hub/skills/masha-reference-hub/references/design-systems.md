@@ -47,6 +47,7 @@ Corporate design systems, their motion guidelines, official Figma kits and tools
 - [Untitled UI](https://www.untitledui.com/) - Large Figma UI kit and design system. Access: Freemium.
 - [IxDF: Design Systems](https://ixdf.org/literature/topics/design-systems) - Articles on design systems. Access: Free.
 - [Spotify Design](https://spotify.design/) - Spotify's design team blog and tools. Access: Free.
+- [FigmaLint](https://www.figma.com/community/plugin/1521241390290871981/figmalint) - Free Figma plugin for auditing tokens, components and accessibility. Access: Free.
 
 ## Official Figma Kits
 
@@ -320,6 +321,8 @@ Corporate design systems, their motion guidelines, official Figma kits and tools
 - [Agent Readiness Checker (zeroheight)](https://zeroheight.com/arc/) - Check whether your system's docs work for AI agents. Access: Free.
 - [RMS Design System Engine (Rafael Matos da Silva)](https://github.com/rafaelmatosdasilva/rms-design-system-engine) - Open-source engine for Claude Code that brings design system health into one place: audits Figma library rules, lints code, measures Figma to code parity, tests accessibility, writes component specs and builds a live control center. Access: Free, open source (MIT).
 - [BELLA (Elleta McDaniel)](https://elleta.design/design-system) - Open design system that runs its author's site, with how it is made, who decides, where AI helps and the gate that stops drift from shipping. Builds on TJ Pitre's context-based design systems. Recommended by Vitaly Friedman. Access: Free.
+- [Design System Tactics](https://www.designsystemtactics.com/tactics) - Actionable tactics for every stage of a design system, from alignment workshops and governance to tokens and AI. Access: Free.
+- [Building An AI-Ready Design System Library (Christine Vallaure)](https://christinevallaure.substack.com/p/building-an-ai-ready-design-system) - Hands-on guide to a design system that starts in code and syncs to Figma with MCP. Access: Free.
 
 ## Surveys and Reports
 

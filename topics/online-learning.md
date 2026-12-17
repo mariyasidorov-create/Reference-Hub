@@ -2,7 +2,7 @@
 title: Online Learning
 aliases: [онлайн-обучение, курсы]
 tags: [learning, courses]
-entries: 38
+entries: 39
 ---
 
 # Online Learning
@@ -44,6 +44,7 @@ Related: [Learning](learning.md) · [UX Design Process](ux-process.md) · [Desig
 
 - [Practical Typography](https://practicaltypography.com/) - Matthew Butterick's free online typography book. *Free.*
 - [Where to Put the Cow (Anita Griffin)](https://fredgriffinart.com/GRAPHICDESIGN/WhereToPutTheCow.pdf) - A cartoon guide to composition: balance, contrast, negative space and focal point taught through a cow taking art lessons. *Free PDF.*
+- [Eleken Free UX Books](https://www.eleken.co/books) - Free ebooks on UI and UX design and SaaS product design. *Free.*
 
 ## AI Engineering
 

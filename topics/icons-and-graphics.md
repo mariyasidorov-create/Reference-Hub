@@ -2,7 +2,7 @@
 title: Icons, Illustrations and Graphics
 aliases: [иконки, иллюстрации, icons]
 tags: [icons, illustration]
-entries: 29
+entries: 30
 ---
 
 # Icons, Illustrations and Graphics
@@ -56,3 +56,4 @@ Related: [Images and Moodboards](images-and-moodboards.md) · [Tools](tools.md)
 ## Logos
 
 - [LogoLounge](https://www.logolounge.com/) - Logo trend reports and searchable logo database. *Paid.*
+- [symbools: Trademarks & Symbols Vol. 2](https://www.symbools.com) - All 1,504 marks from Yasaburo Kuwayama's 1973 book, with designer and company. Free SVG and PNG for noncommercial use. *Free, noncommercial.*

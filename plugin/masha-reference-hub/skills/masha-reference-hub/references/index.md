@@ -11,11 +11,11 @@ One line per topic file in this folder: file, title, what it covers, number of l
 - `color.md`: Color. Palette generators and colour tools. 8 links. Also: цвет, палитры.
 - `typography.md`: Typography and Type Foundries. Type in use, free typefaces and independent Cyrillic and Latin foundries. 56 links. Also: типографика, шрифты, fonts.
 - `motion.md`: Motion and Micro-interactions. References for interface motion, delightful details and motion design tools. 56 links. Also: моушн, анимация, animation.
-- `icons-and-graphics.md`: Icons, Illustrations and Graphics. Icon sets, illustration generators and graphic effects. 29 links. Also: иконки, иллюстрации, icons.
+- `icons-and-graphics.md`: Icons, Illustrations and Graphics. Icon sets, illustration generators and graphic effects. 30 links. Also: иконки, иллюстрации, icons.
 
 ## Code and Tools
 
-- `design-systems.md`: Design Systems. Corporate design systems, their motion guidelines, official Figma kits and tools for documenting systems. 274 links. Also: дизайн-системы, киты Figma.
+- `design-systems.md`: Design Systems. Corporate design systems, their motion guidelines, official Figma kits and tools for documenting systems. 277 links. Also: дизайн-системы, киты Figma.
 - `component-libraries.md`: Component Libraries. Copy-paste component libraries for React, Tailwind, shadcn and SwiftUI. 91 links. Also: библиотеки компонентов, UI-киты.
 - `design-to-code.md`: Design to Code. Figma Summer School Designer to Builder materials, Figma's official files, MCP and agent tools. 80 links. Also: дизайн в код, Figma MCP, вайбкодинг.
 - `handoff.md`: Developer Handoff. Tools for handing designs to engineering. 22 links. Also: хендофф, передача в разработку, dev handoff.
@@ -31,7 +31,7 @@ One line per topic file in this folder: file, title, what it covers, number of l
 - `metrics-and-growth.md`: Metrics and Growth. Growth books, product metrics and analytics tools. 5 links. Also: метрики, рост, growth.
 - `product-management.md`: Product Management. Strategy, metrics, unit economics, finance and delivery, structured after The Product Map. 43 links. Also: product management, продакт-менеджмент, управление продуктом, юнит-экономика, unit economics, метрики, управление проектами, project management, OKR.
 - `benchmarks.md`: Benchmarks and Competitors. Market data and industry players for competitive analysis. 6 links. Also: бенчмарк, конкуренты, competitors.
-- `ux-curators.md`: UX Curators and Vitaly Friedman. People who publish carefully curated UX material, and Vitaly Friedman's resources sorted by topic. 48 links. Also: кураторы, LinkedIn.
+- `ux-curators.md`: UX Curators and Vitaly Friedman. People who publish carefully curated UX material, and Vitaly Friedman's resources sorted by topic. 79 links. Also: кураторы, LinkedIn.
 
 ## Interface Topics
 
@@ -39,7 +39,7 @@ One line per topic file in this folder: file, title, what it covers, number of l
 - `tables-and-dashboards.md`: Tables and Dashboards. Data table and dashboard design. 4 links. Also: таблицы, дашборды, data tables.
 - `data-visualization.md`: Data Visualization. Chart inspiration, history and guidelines. 8 links. Also: визуализация данных, графики, dataviz.
 - `mobile-design.md`: Mobile Design. Platform guidelines and mobile UI galleries. 12 links. Also: мобильный дизайн, iOS, Android.
-- `accessibility.md`: Accessibility and Inclusive Design. WCAG guides, accessible patterns and Figma plugins. 24 links. Also: доступность, инклюзивность, a11y, WCAG.
+- `accessibility.md`: Accessibility and Inclusive Design. WCAG guides, accessible patterns and Figma plugins. 26 links. Also: доступность, инклюзивность, a11y, WCAG.
 - `ecommerce.md`: E-commerce. Research, patterns and history of online shopping. 20 links. Also: e-commerce, магазины, интернет-магазины, электронная коммерция, ритейл.
 - `email-design.md`: Email Design. Email inspiration and newsletter tools. 11 links. Also: письма, email, рассылки, newsletters.
 - `writing.md`: Writing and UX Writing. Content style guides and writing for interfaces. 14 links. Also: тексты, UX-writing, микрокопи, microcopy.
@@ -72,6 +72,6 @@ One line per topic file in this folder: file, title, what it covers, number of l
 ## Learning
 
 - `learning.md`: Learning. YouTube channels and books worth owning. 44 links. Also: обучение, книги, books.
-- `online-learning.md`: Online Learning. Courses and free online books on design, UX and art. 38 links. Also: онлайн-обучение, курсы.
+- `online-learning.md`: Online Learning. Courses and free online books on design, UX and art. 39 links. Also: онлайн-обучение, курсы.
 - `english-for-designers.md`: English for Designers. Pronunciation, writing and speaking in English at work. 3 links. Also: английский.
 - `off-topic.md`: Off Topic. Learning, utilities, games, radio and small delights for when you are not designing. 74 links. Also: оффтоп.

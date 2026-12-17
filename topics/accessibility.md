@@ -2,7 +2,7 @@
 title: Accessibility and Inclusive Design
 aliases: [доступность, инклюзивность, a11y, WCAG]
 tags: [accessibility, inclusive-design, wcag]
-entries: 24
+entries: 26
 ---
 
 # Accessibility and Inclusive Design
@@ -29,6 +29,8 @@ Related: [Forms](forms.md) · [Design Systems](design-systems.md) · [Mobile Des
 - [IxDF: Accessibility](https://ixdf.org/literature/topics/accessibility) - Articles on accessible design. *Free.*
 - [APCA (Myndex)](http://www.myndex.com/APCA/) - Original APCA contrast calculator by its author. *Free.*
 - [Практики доступности интерфейсов — МТС [MTS interface accessibility practices]](https://a11y.mts.ru/) - Russian telecom's public accessibility guide. *Free.*
+- [WCAG in Plain English (AAArdvark)](https://aaardvarkaccessibility.com/wcag-plain-english/) - Plain-language guide to every WCAG success criterion. *Free.*
+- [Accessibility For Everyone (Laura Kalbag)](https://accessibilityforeveryone.site/) - The A Book Apart book, free to read online. *Free.*
 
 ## Figma Plugins
 

@@ -3525,6 +3525,12 @@
      "https://www.logolounge.com/",
      "Logo trend reports and searchable logo database",
      "Paid"
+    ],
+    [
+     "symbools: Trademarks & Symbols Vol. 2",
+     "https://www.symbools.com",
+     "All 1,504 marks from Yasaburo Kuwayama's 1973 book, with designer and company. Free SVG and PNG for noncommercial use.",
+     "Free, noncommercial"
     ]
    ]
   },
@@ -5765,6 +5771,30 @@
      "https://www.theresearchopsreview.com/p/how-to-ai-uxr-a-map",
      "Map of AI in UX research with maturity levels and practices, by Kate Towsey; free PDF.",
      "Free"
+    ],
+    [
+     "The Eight Pillars Of User Research (ResearchOps Community)",
+     "https://medium.com/researchops-community/the-eight-pillars-of-user-research-1bcd2820d75a",
+     "ResearchOps framework of the eight areas a research practice rests on, from environment and scope to people and knowledge.",
+     "Free"
+    ],
+    [
+     "How To Measure UX Research Impact (UXinsight)",
+     "https://uxinsight.org/how-to-measure-ux-research-impact-a-multi-level-framework/",
+     "Updated framework for defining and measuring research impact on outcomes, the organisation and the research practice.",
+     "Free"
+    ],
+    [
+     "Research Practice (Gregg Bernstein)",
+     "https://gregg.io/book/",
+     "Book of perspectives from UX researchers in a changing field. Free to download, or in print at cost.",
+     "Free"
+    ],
+    [
+     "Research Practice Bookmarks (Gregg Bernstein)",
+     "https://greggcorp.notion.site/Research-Practice-Bookmarks-6e6ffb6c8cc0484b8dc4b0485e584afd",
+     "Notion collection of UX research articles, tools and references.",
+     "Free"
     ]
    ],
    "Vitaly Friedman, Sorted by Topic: AI Product Behaviour": [
@@ -5779,6 +5809,36 @@
      "https://emilycampbell.co/writing/layers-of-ai-experience",
      "Model of the six layers that shape an AI product experience.",
      "Free"
+    ],
+    [
+     "Agentiquette",
+     "https://www.agentiquette.dev",
+     "Friendly designer guide to AI and agents: models, harness, orchestrators and how to work with them.",
+     "Free"
+    ],
+    [
+     "affectUI",
+     "https://www.affectui.com",
+     "Agent-ready React components, screens and blocks for AI products and SaaS, one file each with no dependencies.",
+     "Freemium"
+    ],
+    [
+     "Evals Lab",
+     "https://evals-lab.com/",
+     "Learn AI evals by building one: scope, golden dataset, rubric and an LLM judge. No account needed.",
+     "Free"
+    ],
+    [
+     "The Practical 'Human In The Loop' Framework (Tey Bannerman)",
+     "https://teybannerman.com/ai/2025/08/25/human-in-the-loop-framework.html",
+     "Framework for deciding where people review, approve or steer AI decisions.",
+     "Free"
+    ],
+    [
+     "Sentient Design (Rosenfeld Media)",
+     "https://rosenfeldmedia.com/books/sentient-design/",
+     "Book by Josh Clark and Veronika Kindred on designing AI-mediated experiences.",
+     "Paid"
     ]
    ],
    "Vitaly Friedman, Sorted by Topic: Components": [
@@ -5787,6 +5847,36 @@
      "https://www.nngroup.com/articles/contextual-menus/",
      "Context menus without deep nesting or gear icons.",
      "Free"
+    ],
+    [
+     "OK Cancel or Cancel OK? (João Conceição)",
+     "https://medium.com/design-bootcamp/buttons-placement-order-ccb1a566bd71",
+     "Guidelines on the order and placement of primary and secondary buttons in dialogs and forms.",
+     "Free"
+    ],
+    [
+     "Cards vs. Lists vs. Tables vs. Data Grids (Oracle Redwood)",
+     "https://redwood.oracle.com/?pageId=CORE65754EBA7C424CAD818A44400E8F089B&shell=guideline",
+     "Oracle Redwood design system guideline on choosing between cards, lists, tables and data grids.",
+     "Free"
+    ],
+    [
+     "Sakuga VFX",
+     "https://sakuga-vfx.vercel.app/gallery/",
+     "Comic-style effects UI kit with sound and interaction.",
+     "Free"
+    ],
+    [
+     "ui-feed",
+     "https://ui-feed.dev",
+     "Feed of live interface components and interactions to scroll through and try.",
+     "Free"
+    ],
+    [
+     "Choosing Onboarding Methods and Components (Figma)",
+     "https://www.figma.com/community/file/1154730991789332817/choosing-onboarding-methods-and-components",
+     "Onboarding UX guides and decision trees in a Figma Community file.",
+     "Free"
     ]
    ],
    "Vitaly Friedman, Sorted by Topic: Layout": [
@@ -5794,6 +5884,12 @@
      "Chris Butler — The Rhythm of Your Screen",
      "https://www.chrbutler.com/the-rhythm-of-your-screen",
      "The fold exists, but rhythm and attention matter more.",
+     "Free"
+    ],
+    [
+     "Designing For Clarity: Restructuring Intercom's Information Architecture",
+     "https://www.intercom.com/blog/designing-for-clarity-restructuring-intercoms-information-architecture",
+     "Case study on simplifying a complex product navigation and making room for AI.",
      "Free"
     ]
    ],
@@ -5815,6 +5911,12 @@
      "https://thegoodlineheight.com",
      "Line-height calculator.",
      "Free"
+    ],
+    [
+     "Katagami",
+     "https://katagami.kevinliu.studio/",
+     "Free open-source variable type family in five members: Sans, Round, Text, Serif and Mono, with italics.",
+     "Free, open source"
     ]
    ],
    "Vitaly Friedman, Sorted by Topic: Data Visualisation": [
@@ -5828,6 +5930,30 @@
      "FT Visual Vocabulary",
      "https://github.com/Financial-Times/chart-doctor/tree/main/visual-vocabulary",
      "Which chart to use for which task, by the Financial Times.",
+     "Free"
+    ],
+    [
+     "Where We Live, and Where We Don't",
+     "https://wherewelive.bogachev.fr",
+     "3D globe showing that people live on 16% of the world land, and why the rest is empty.",
+     "Free"
+    ],
+    [
+     "Studies in Counting (Holographik)",
+     "https://studiesincounting.com/",
+     "Thirteen drawings that move by arithmetic on one grid and one clock.",
+     "Free"
+    ],
+    [
+     "Data Visualization Cheat Sheet (Miro)",
+     "https://miro.com/app/board/uXjVMn3WomE=/",
+     "Miro board mapping chart types to what they show best.",
+     "Free"
+    ],
+    [
+     "Spider-Map (carto.mx)",
+     "https://carto.mx/webmap/spoke/",
+     "Spider map design for the nearest transit stations from any point.",
      "Free"
     ]
    ],
@@ -5848,6 +5974,12 @@
      "Nick DiLallo — What I've Learned Writing For Billions of Users",
      "https://uxdesign.cc/what-ive-learned-writing-for-billions-of-users-f4db0c1aa9cb",
      "Write for one person, across dozens of languages.",
+     "Free"
+    ],
+    [
+     "Information Patterns and Narrative Structures in Content (Lauren Pope)",
+     "https://lapope.com/2024/11/16/information-patterns-and-narrative-structures-in-content/",
+     "Ten patterns to structure content for understanding and impact, with a matrix to choose one.",
      "Free"
     ]
    ],
@@ -5871,6 +6003,36 @@
      "https://www.nngroup.com/articles/design-operations-101/",
      "Basics of DesignOps: people, process, tools.",
      "Free"
+    ],
+    [
+     "A UX Effort Framework For Better Capacity Planning",
+     "https://uxdesign.cc/a-ux-effort-framework-for-better-ux-capacity-planning-ce482a071d19",
+     "How to estimate and prioritise UX work by research and design effort, light to heavy.",
+     "Free"
+    ],
+    [
+     "The DesignOps Starter Kit",
+     "https://medium.com/@soysaucechin/the-designops-starter-kit-10-essentials-for-starting-a-designops-practice-cbb6e20b4b80",
+     "Ten essentials for starting a DesignOps practice.",
+     "Free"
+    ],
+    [
+     "Design Skills Matrix (Figma)",
+     "https://www.figma.com/community/file/1142203484282738794/design-skills-matrix",
+     "UX skills self-assessment matrix in a Figma Community file.",
+     "Free"
+    ],
+    [
+     "What We Want From Work (Hard Problems)",
+     "https://www.hardproblems.com/survey/2026",
+     "Survey for designers, researchers, writers and product people on how they feel about their careers.",
+     "Free"
+    ],
+    [
+     "Design Wellbeing Index",
+     "https://designwellbeingindex.com",
+     "Independent annual study of the emotional and economic reality of design work, with 2026 findings from 3,055 designers.",
+     "Free"
     ]
    ],
    "Vitaly Friedman, Sorted by Topic: Strategy": [
@@ -5878,6 +6040,24 @@
      "The Strategic Product Designer",
      "https://durran.notion.site/The-Strategic-Product-Designer-1749449aeae2801aad83c1451430e070",
      "Books, articles and courses on UX strategy and business, by Daniel Andor.",
+     "Free"
+    ],
+    [
+     "The Elements Of Product Design (Jamie Mill)",
+     "https://jamiemill.com/blog/2021-07-10-elements-of-product-design/",
+     "A look at product design as layers, from strategy to detail.",
+     "Free"
+    ],
+    [
+     "The End Of Navel Gazing (Intercom)",
+     "https://www.intercom.com/blog/the-end-of-navel-gazing",
+     "How most companies actually see UX, and why designers should not assume they sit at the centre.",
+     "Free"
+    ],
+    [
+     "TARS: A Product Metric Game-Changer",
+     "https://uxdesign.cc/tars-a-product-metric-game-changer-c523f260306a",
+     "How to measure the impact of product features with target audience, adoption, retention and satisfaction.",
      "Free"
     ]
    ],
@@ -5893,6 +6073,12 @@
      "https://goodpractices.design/",
      "Design engineering practices for AI agents.",
      "Free"
+    ],
+    [
+     "Pocket City (April Zhu)",
+     "https://april-zhu.com/pocketcity",
+     "Free AI skill that turns a city into a hand-drawn miniature to explore by season.",
+     "Free"
     ]
    ],
    "Vitaly Friedman, Sorted by Topic: Events": [
@@ -5900,6 +6086,12 @@
      "Smashing AI Conf 2027",
      "https://smashingconf.com/ai-2027-conference",
      "Online conference on AI-ready design systems, research and trust patterns, 1 December.",
+     "Free"
+    ],
+    [
+     "The State of AI UX For 2027",
+     "https://maven.com/p/0f7450/the-state-of-ai-ux-for-2027",
+     "Vitaly Friedman's free live session on new AI workflows, patterns and user expectations, 7 January 2027.",
      "Free"
     ]
    ],
@@ -7765,6 +7957,12 @@
      "https://fredgriffinart.com/GRAPHICDESIGN/WhereToPutTheCow.pdf",
      "A cartoon guide to composition: balance, contrast, negative space and focal point taught through a cow taking art lessons.",
      "Free PDF"
+    ],
+    [
+     "Eleken Free UX Books",
+     "https://www.eleken.co/books",
+     "Free ebooks on UI and UX design and SaaS product design.",
+     "Free"
     ]
    ],
    "AI Engineering": [
@@ -8506,6 +8704,12 @@
      "Spotify Design",
      "https://spotify.design/",
      "Spotify's design team blog and tools",
+     "Free"
+    ],
+    [
+     "FigmaLint",
+     "https://www.figma.com/community/plugin/1521241390290871981/figmalint",
+     "Free Figma plugin for auditing tokens, components and accessibility.",
      "Free"
     ]
    ],
@@ -9937,6 +10141,18 @@
      "https://elleta.design/design-system",
      "Open design system that runs its author's site, with how it is made, who decides, where AI helps and the gate that stops drift from shipping. Builds on TJ Pitre's context-based design systems. Recommended by Vitaly Friedman.",
      "Free"
+    ],
+    [
+     "Design System Tactics",
+     "https://www.designsystemtactics.com/tactics",
+     "Actionable tactics for every stage of a design system, from alignment workshops and governance to tokens and AI.",
+     "Free"
+    ],
+    [
+     "Building An AI-Ready Design System Library (Christine Vallaure)",
+     "https://christinevallaure.substack.com/p/building-an-ai-ready-design-system",
+     "Hands-on guide to a design system that starts in code and syncs to Figma with MCP.",
+     "Free"
     ]
    ],
    "Surveys and Reports": [
@@ -11146,6 +11362,18 @@
      "Практики доступности интерфейсов — МТС [MTS interface accessibility practices]",
      "https://a11y.mts.ru/",
      "Russian telecom's public accessibility guide.",
+     "Free"
+    ],
+    [
+     "WCAG in Plain English (AAArdvark)",
+     "https://aaardvarkaccessibility.com/wcag-plain-english/",
+     "Plain-language guide to every WCAG success criterion.",
+     "Free"
+    ],
+    [
+     "Accessibility For Everyone (Laura Kalbag)",
+     "https://accessibilityforeveryone.site/",
+     "The A Book Apart book, free to read online.",
      "Free"
     ]
    ],
