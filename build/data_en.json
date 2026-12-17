@@ -9931,6 +9931,12 @@
      "https://github.com/rafaelmatosdasilva/rms-design-system-engine",
      "Open-source engine for Claude Code that brings design system health into one place: audits Figma library rules, lints code, measures Figma to code parity, tests accessibility, writes component specs and builds a live control center",
      "Free, open source (MIT)"
+    ],
+    [
+     "BELLA (Elleta McDaniel)",
+     "https://elleta.design/design-system",
+     "Open design system that runs its author's site, with how it is made, who decides, where AI helps and the gate that stops drift from shipping. Builds on TJ Pitre's context-based design systems. Recommended by Vitaly Friedman.",
+     "Free"
     ]
    ],
    "Surveys and Reports": [
@@ -10181,6 +10187,12 @@
      "https://superdesign.dev/",
      "Design agent and skill for Claude Code and Cursor: explores UI variations inside your repo; also in the official Claude plugin marketplace.",
      "Freemium"
+    ],
+    [
+     "UI Journey Review (Mona Biasia)",
+     "https://ui-journey.bymona.dev/",
+     "Ask your coding agent to show what it built as one pan-and-zoom user flow canvas: real light and dark screenshots, actions, decisions, errors and collapsible branches. No dependencies, no remote requests. Shared by Vitaly Friedman.",
+     "Free"
     ]
    ],
    "Vibe Coding and App Builders": [

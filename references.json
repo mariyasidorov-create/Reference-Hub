@@ -1,6 +1,6 @@
 {
  "license": "CC0-1.0",
- "count": 1997,
+ "count": 1999,
  "references": [
   {
    "topic": "ui-patterns",
@@ -12596,6 +12596,14 @@
   },
   {
    "topic": "design-systems",
+   "section": "AI Readiness and Agents",
+   "name": "BELLA (Elleta McDaniel)",
+   "url": "https://elleta.design/design-system",
+   "description": "Open design system that runs its author's site, with how it is made, who decides, where AI helps and the gate that stops drift from shipping. Builds on TJ Pitre's context-based design systems. Recommended by Vitaly Friedman.",
+   "access": "Free"
+  },
+  {
+   "topic": "design-systems",
    "section": "Surveys and Reports",
    "name": "Sparkbox Design Systems Survey 2022",
    "url": "https://designsystemsurvey.seesparkbox.com/2022/",
@@ -12913,6 +12921,14 @@
    "url": "https://superdesign.dev/",
    "description": "Design agent and skill for Claude Code and Cursor: explores UI variations inside your repo; also in the official Claude plugin marketplace.",
    "access": "Freemium"
+  },
+  {
+   "topic": "design-to-code",
+   "section": "Agents and Code",
+   "name": "UI Journey Review (Mona Biasia)",
+   "url": "https://ui-journey.bymona.dev/",
+   "description": "Ask your coding agent to show what it built as one pan-and-zoom user flow canvas: real light and dark screenshots, actions, decisions, errors and collapsible branches. No dependencies, no remote requests. Shared by Vitaly Friedman.",
+   "access": "Free"
   },
   {
    "topic": "design-to-code",
