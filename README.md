@@ -2,7 +2,7 @@
 
 Curated references and learning material for product and graphic designers: interface patterns, galleries, type, motion, design systems, design to code, UX research and writing, product management and metrics, art and graphic design history, archives, museums, design schools and regions.
 
-The list holds 2041 checked links in 50 topic files. Every topic file links to related topics, so the folder also works as an Obsidian vault with a connected graph.
+The list holds 2042 checked links in 50 topic files. Every topic file links to related topics, so the folder also works as an Obsidian vault with a connected graph.
 
 ## Contents
 
@@ -79,7 +79,7 @@ The list holds 2041 checked links in 50 topic files. Every topic file links to r
 
 ## Media and Culture
 
-- [Cinema](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/cinema.md) - Title sequences, film typography, frames, posters and film archives (17 links).
+- [Cinema](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/cinema.md) - Title sequences, film typography, frames, posters and film archives (18 links).
 - [Magazines and Newspapers](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/magazines.md) - Design, architecture and culture magazines in print and online (17 links).
 - [Publishers](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/publishers.md) - Art, design and typography publishers worth following (14 links).
 - [Design Awards](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/awards.md) - International and regional design awards whose winner archives work as reference libraries (17 links).

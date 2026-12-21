@@ -2,7 +2,7 @@
 title: Cinema
 aliases: [кино, титры]
 tags: [cinema, titles, posters]
-entries: 17
+entries: 18
 ---
 
 # Cinema
@@ -48,3 +48,4 @@ Related: [Motion and Micro-interactions](motion.md) · [Typography and Type Foun
 - [MUBI](https://mubi.com/) - Curated streaming of art-house cinema, with Notebook magazine. *Paid.*
 - [BFI Player](https://player.bfi.org.uk) - British Film Institute streaming: British film and documentary, much of it free. *Free + paid.*
 - [Internet Archive: Moving Image Archive](https://archive.org/details/movies) - Public-domain films, newsreels and footage, free to watch and download. *Free, public domain.*
+- [Archive Watch](https://archivewatch.org/) - Streaming-style front end for the Internet Archive's public domain films: features, silent cinema, classic TV, newsreels and animation, free with no account. *Free, public domain.*

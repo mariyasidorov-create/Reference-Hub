@@ -1,6 +1,6 @@
 {
  "license": "CC0-1.0",
- "count": 2041,
+ "count": 2042,
  "references": [
   {
    "topic": "ui-patterns",
@@ -9672,6 +9672,14 @@
    "name": "Internet Archive: Moving Image Archive",
    "url": "https://archive.org/details/movies",
    "description": "Public-domain films, newsreels and footage, free to watch and download.",
+   "access": "Free, public domain"
+  },
+  {
+   "topic": "cinema",
+   "section": "Archives and Institutions",
+   "name": "Archive Watch",
+   "url": "https://archivewatch.org/",
+   "description": "Streaming-style front end for the Internet Archive's public domain films: features, silent cinema, classic TV, newsreels and animation, free with no account.",
    "access": "Free, public domain"
   },
   {

@@ -64,7 +64,7 @@ One line per topic file in this folder: file, title, what it covers, number of l
 
 ## Media and Culture
 
-- `cinema.md`: Cinema. Title sequences, film typography, frames, posters and film archives. 17 links. Also: кино, титры.
+- `cinema.md`: Cinema. Title sequences, film typography, frames, posters and film archives. 18 links. Also: кино, титры.
 - `magazines.md`: Magazines and Newspapers. Design, architecture and culture magazines in print and online. 17 links. Also: журналы, газеты.
 - `publishers.md`: Publishers. Art, design and typography publishers worth following. 14 links. Also: издательства.
 - `awards.md`: Design Awards. International and regional design awards whose winner archives work as reference libraries. 17 links. Also: премии, награды.
