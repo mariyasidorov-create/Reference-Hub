@@ -31,6 +31,8 @@ Stock photography, open access museums, libraries and specialist archives withou
 - [Europeana](https://www.europeana.eu) - Collections of thousands of European museums and archives. Access: Filter by licence.
 - [Digital Public Library of America](https://dp.la) - US archives and libraries in one search. Access: Mixed licences.
 - [GFXWRLD Public Domain Archive Search](https://gfxwrld.com/public) - One search across public domain images from the Met, Art Institute of Chicago, Cleveland Museum of Art, Smithsonian, Europeana and Wikimedia Commons, with type and print-ready filters. Found via @fuller.moe on Instagram. Access: Free, Plus for crop tools.
+- [Museo](https://museo.app/) - Visual search engine for free images from some of the best museums in the world. Access: Free.
+- [Public Work by Cosmos](https://public.work/) - Visual search engine for public domain content: 100,000+ copyright-free images from The Met and other collections. Access: Free.
 
 ## Open Access Museums
 

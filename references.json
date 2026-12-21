@@ -1,6 +1,6 @@
 {
  "license": "CC0-1.0",
- "count": 2037,
+ "count": 2041,
  "references": [
   {
    "topic": "ui-patterns",
@@ -2897,6 +2897,22 @@
    "url": "https://gfxwrld.com/public",
    "description": "One search across public domain images from the Met, Art Institute of Chicago, Cleveland Museum of Art, Smithsonian, Europeana and Wikimedia Commons, with type and print-ready filters. Found via @fuller.moe on Instagram.",
    "access": "Free, Plus for crop tools"
+  },
+  {
+   "topic": "photo-archives",
+   "section": "Search Across Archives",
+   "name": "Museo",
+   "url": "https://museo.app/",
+   "description": "Visual search engine for free images from some of the best museums in the world.",
+   "access": "Free"
+  },
+  {
+   "topic": "photo-archives",
+   "section": "Search Across Archives",
+   "name": "Public Work by Cosmos",
+   "url": "https://public.work/",
+   "description": "Visual search engine for public domain content: 100,000+ copyright-free images from The Met and other collections.",
+   "access": "Free"
   },
   {
    "topic": "photo-archives",
@@ -6137,6 +6153,22 @@
    "url": "https://fontsinuse.com/tags/1309/uandlc",
    "description": "ITC's magazine art-directed by Herb Lubalin, 1973–1999; Monotype released the PDFs for free.",
    "access": "Free"
+  },
+  {
+   "topic": "graphic-design-history",
+   "section": "Type, Specimens and Printing",
+   "name": "Illuminated Initial Letters & Ancient and Modern Alphabets (Internet Archive)",
+   "url": "https://archive.org/details/illuminatediniti00unse",
+   "description": "Scanned public domain book of illuminated initials and historic alphabets.",
+   "access": "Free, public domain"
+  },
+  {
+   "topic": "graphic-design-history",
+   "section": "Type, Specimens and Printing",
+   "name": "The Book of Ornamental Alphabets, Ancient and Modern (F. Delamotte, 1859)",
+   "url": "https://archive.org/details/bookornamentala00delagoog",
+   "description": "Freeman Delamotte's Victorian sourcebook of ornamental alphabets and initials, scanned on the Internet Archive.",
+   "access": "Free, public domain"
   },
   {
    "topic": "graphic-design-history",

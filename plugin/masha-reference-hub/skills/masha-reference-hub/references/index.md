@@ -48,10 +48,10 @@ One line per topic file in this folder: file, title, what it covers, number of l
 
 - `art-history.md`: Art History and Artists. Overviews of art history following Gombrich's The Story of Art, image databases and artists' official resources. 60 links. Also: история искусства, художники, Гомбрих.
 - `egypt.md`: Ancient Egypt. Museums, primary sources and hieroglyph tools, from Turin's Museo Egizio to free Egyptology PDFs. 12 links. Also: Египет.
-- `graphic-design-history.md`: Graphic Design History. Archives, books and museums for every major movement from medieval manuscripts to Emigre. 115 links. Also: история графического дизайна.
+- `graphic-design-history.md`: Graphic Design History. Archives, books and museums for every major movement from medieval manuscripts to Emigre. 117 links. Also: история графического дизайна.
 - `web-history.md`: Early Web History. Museums, archives and books on how the web looked from 1991 onwards. 13 links. Also: история веба.
 - `rtl.md`: Right-to-Left Scripts. Arabic, Hebrew and Persian typography, RTL interface layout, calligraphy and museums. 34 links. Also: справа налево, арабский, иврит.
-- `photo-archives.md`: Photo and Image Archives. Stock photography, open access museums, libraries and specialist archives without AI-generated images. 72 links. Also: фотоархивы, стоки, stock.
+- `photo-archives.md`: Photo and Image Archives. Stock photography, open access museums, libraries and specialist archives without AI-generated images. 74 links. Also: фотоархивы, стоки, stock.
 
 ## Places and Institutions
 

@@ -2,7 +2,7 @@
 title: Photo and Image Archives
 aliases: [фотоархивы, стоки, stock]
 tags: [photography, archives, public-domain, museums]
-entries: 72
+entries: 74
 ---
 
 # Photo and Image Archives
@@ -52,6 +52,8 @@ Related: [Graphic Design History](graphic-design-history.md) · [Portugal](portu
 - [Europeana](https://www.europeana.eu) - Collections of thousands of European museums and archives. *Filter by licence.*
 - [Digital Public Library of America](https://dp.la) - US archives and libraries in one search. *Mixed licences.*
 - [GFXWRLD Public Domain Archive Search](https://gfxwrld.com/public) - One search across public domain images from the Met, Art Institute of Chicago, Cleveland Museum of Art, Smithsonian, Europeana and Wikimedia Commons, with type and print-ready filters. Found via @fuller.moe on Instagram. *Free, Plus for crop tools.*
+- [Museo](https://museo.app/) - Visual search engine for free images from some of the best museums in the world. *Free.*
+- [Public Work by Cosmos](https://public.work/) - Visual search engine for public domain content: 100,000+ copyright-free images from The Met and other collections. *Free.*
 
 ## Open Access Museums
 

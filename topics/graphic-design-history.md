@@ -2,7 +2,7 @@
 title: Graphic Design History
 aliases: [история графического дизайна]
 tags: [history, graphic-design, avant-garde, modernism]
-entries: 115
+entries: 117
 ---
 
 # Graphic Design History
@@ -78,6 +78,8 @@ Related: [Typography and Type Foundries](typography.md) · [Right-to-Left Script
 - [Hamilton Wood Type & Printing Museum](https://woodtype.org/) - Wood type and 19th-century American printing. *Free.*
 - [Cees W. de Jong — Type: A Visual History of Typefaces & Graphic Styles](https://openlibrary.org/works/OL17586585W) - Two volumes of type specimens from 1628 to 1938. Book page on Open Library (editions, library loans); publisher: taschen.com. *Book.*
 - [U&lc Back Issues](https://fontsinuse.com/tags/1309/uandlc) - ITC's magazine art-directed by Herb Lubalin, 1973–1999; Monotype released the PDFs for free. *Free.*
+- [Illuminated Initial Letters & Ancient and Modern Alphabets (Internet Archive)](https://archive.org/details/illuminatediniti00unse) - Scanned public domain book of illuminated initials and historic alphabets. *Free, public domain.*
+- [The Book of Ornamental Alphabets, Ancient and Modern (F. Delamotte, 1859)](https://archive.org/details/bookornamentala00delagoog) - Freeman Delamotte's Victorian sourcebook of ornamental alphabets and initials, scanned on the Internet Archive. *Free, public domain.*
 
 ## Victorian Era and Arts and Crafts
 
