@@ -17,7 +17,7 @@ One line per topic file in this folder: file, title, what it covers, number of l
 
 - `design-systems.md`: Design Systems. Corporate design systems, their motion guidelines, official Figma kits and tools for documenting systems. 277 links. Also: дизайн-системы, киты Figma.
 - `component-libraries.md`: Component Libraries. Copy-paste component libraries for React, Tailwind, shadcn and SwiftUI. 91 links. Also: библиотеки компонентов, UI-киты.
-- `design-to-code.md`: Design to Code. Figma Summer School Designer to Builder materials, Figma's official files, MCP and agent tools. 80 links. Also: дизайн в код, Figma MCP, вайбкодинг.
+- `design-to-code.md`: Design to Code. Figma Summer School Designer to Builder materials, Figma's official files, MCP and agent tools. 81 links. Also: дизайн в код, Figma MCP, вайбкодинг.
 - `handoff.md`: Developer Handoff. Tools for handing designs to engineering. 22 links. Also: хендофф, передача в разработку, dev handoff.
 - `tools.md`: Tools. Mockups, inspiration and tools for branding, photo, AI and video. 50 links. Also: инструменты.
 - `ai-and-creative-tech.md`: AI and Creative Technology. AI tools, generative art, 3D and creative coding. 53 links. Also: AI, ИИ, 3D, креативный код.

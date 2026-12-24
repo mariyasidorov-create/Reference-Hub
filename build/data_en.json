@@ -10439,6 +10439,12 @@
      "https://ui-journey.bymona.dev/",
      "Ask your coding agent to show what it built as one pan-and-zoom user flow canvas: real light and dark screenshots, actions, decisions, errors and collapsible branches. No dependencies, no remote requests. Shared by Vitaly Friedman.",
      "Free"
+    ],
+    [
+     "21st",
+     "https://21st.dev/",
+     "Inspiration library (13,000+ app screens, landing pages, launch videos, effects, icons, themes) plus 10,000+ React components. Save what you like as your Taste; your agent in Claude Code, Codex, Cursor or VS Code designs from it on a canvas, and Design Bug Bot checks changes against it.",
+     "Free tier"
     ]
    ],
    "Vibe Coding and App Builders": [

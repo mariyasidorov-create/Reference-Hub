@@ -48,6 +48,7 @@ Figma Summer School Designer to Builder materials, Figma's official files, MCP a
 - [Playwright MCP](https://playwright.dev/mcp/clients/claude-code) - Microsoft's MCP server that gives an agent a real browser: open the page, click, screenshot and check its own UI against the design. Install in Claude Code: claude mcp add playwright -- npx @playwright/mcp@latest. Access: Free, open source.
 - [Superdesign](https://superdesign.dev/) - Design agent and skill for Claude Code and Cursor: explores UI variations inside your repo; also in the official Claude plugin marketplace. Access: Freemium.
 - [UI Journey Review (Mona Biasia)](https://ui-journey.bymona.dev/) - Ask your coding agent to show what it built as one pan-and-zoom user flow canvas: real light and dark screenshots, actions, decisions, errors and collapsible branches. No dependencies, no remote requests. Shared by Vitaly Friedman. Access: Free.
+- [21st](https://21st.dev/) - Inspiration library (13,000+ app screens, landing pages, launch videos, effects, icons, themes) plus 10,000+ React components. Save what you like as your Taste; your agent in Claude Code, Codex, Cursor or VS Code designs from it on a canvas, and Design Bug Bot checks changes against it. Access: Free tier.
 
 ## Vibe Coding and App Builders
 
