@@ -31,7 +31,6 @@ Museums and archives by region: the Americas, Africa, Oceania, East and Southeas
 ## East Asia
 
 - [The Palace Museum (故宫博物院)](https://en.dpm.org.cn/) - Forbidden City collection with a digital catalogue. Access: Paid.
-- [National Palace Museum (國立故宮博物院)](https://www.npm.gov.tw/en/) - Taipei collection of Chinese imperial art, with open data images. Access: Paid.
 - [Chinese Text Project](https://ctext.org/) - Pre-modern Chinese texts from the oracle bones onwards, with translations. Access: Free.
 - [International Dunhuang Programme](https://idp.bl.uk/) - Manuscripts and paintings from the Silk Road. Access: Free.
 - [National Museum of Korea](https://www.museum.go.kr/site/eng/home) - Korean art and archaeology in Seoul. Access: Free.
@@ -71,7 +70,7 @@ Museums and archives by region: the Americas, Africa, Oceania, East and Southeas
 ## South Asia: Graphic Design
 
 - [NID — National Institute of Design (Ahmedabad)](https://www.nid.edu/) - India's leading design school since 1961, with archive and publications. Access: Paid (Paid tuition).
-- [Ek Type](https://ektype.in/) - Indian foundry for multi-script Indic typefaces, many open source. Access: Freemium (Free + paid).
+- [Ek Type](https://ektype.in/) - Indian foundry for multi- Indic typefaces, many open source. Access: Freemium (Free + paid).
 - [Indian Type Foundry](https://www.indiantypefoundry.com/) - Indian foundry behind Fontshare, Latin and Indic families. Access: Freemium (Free + paid).
 - [MAP — Museum of Art & Photography (Bengaluru)](https://map-india.org/) - Indian art, photography, popular and print culture, with an online collection. Access: Visit (Free online, paid entry).
 - [Indian Memory Project](https://www.indianmemoryproject.com/) - Visual and oral archive of the Indian subcontinent through family photographs. Access: Free.
@@ -85,11 +84,11 @@ Museums and archives by region: the Americas, Africa, Oceania, East and Southeas
 - [Typojanchi (Seoul International Typography Biennale)](https://www.typojanchi.org/) - Typography biennale with archive of past editions. Access: Free.
 - [Taiwan Design Research Institute](https://www.tdri.org.tw/) - Taiwan's national design institute, exhibitions and research. Access: Free.
 - [justfont](https://justfont.com/) - Taiwanese foundry and writing on Chinese typography. Access: Freemium (Free + paid).
-- [Thomas S. Mullaney — The Chinese Typewriter: A History](https://openlibrary.org/works/OL19723940W) - How Chinese script met mechanical writing. Book page on Open Library; publisher: MIT Press. Access: Book.
+- [Thomas S. Mullaney — The Chinese Typewriter: A History](https://openlibrary.org/works/OL19723940W) - Book page on Open Library; publisher: MIT Press. Access: Book.
 
 ## Global Histories
 
 - [Jens Müller — The History of Graphic Design](https://openlibrary.org/works/OL19740098W) - Two-volume visual history, 1890 to today. Book page on Open Library; publisher: Taschen. Access: Book.
 - [Stephen J. Eskilson — Graphic Design: A New History](https://openlibrary.org/works/OL7914510W) - Survey of graphic design history in its social context. Book page on Open Library; publisher: Yale University Press. Access: Book.
-- [Google Fonts Knowledge: The world's writing systems](https://fonts.google.com/knowledge/introducing_type/the_worlds_writing_systems) - Primer on scripts beyond Latin. Access: Free.
-- [Typotheque](https://www.typotheque.com/) - Foundry and research on non-Latin scripts and multilingual type. Access: Freemium (Free + paid).
+- [Google Fonts Knowledge: The world's writing systems](https://fonts.google.com/knowledge/introducing_type/the_worlds_writing_systems) - Primer on beyond Latin. Access: Free.
+- [Typotheque](https://www.typotheque.com/) - Foundry and research on non-Latin and multilingual type. Access: Freemium (Free + paid).

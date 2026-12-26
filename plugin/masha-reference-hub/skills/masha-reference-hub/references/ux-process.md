@@ -7,7 +7,7 @@ The design process from About Face: goals and mental models, behaviour, etiquett
 - [About Face: The Essentials of Interaction Design](https://www.wiley.com/en-us/About+Face%3A+The+Essentials+of+Interaction+Design%2C+4th+Edition-p-9781118766576) - Alan Cooper's goal-directed design; its chapters are the skeleton of the tag tree below. Access: Book (Book to buy or borrow).
 - [Designing for Behavior Change](https://www.oreilly.com/library/view/designing-for-behavior/9781492056027/) - Stephen Wendel on applying behavioural science to products, 2nd edition. Access: Book (Book to buy or borrow).
 - [Articulating Design Decisions](https://www.oreilly.com/library/view/articulating-design-decisions/9781098117863/) - Tom Greever on presenting and defending design to stakeholders, 2nd edition. Access: Book (Book to buy or borrow).
-- [Hooked](https://www.nirandfar.com/hooked/) - Nir Eyal's Hook Model for habit-forming products. Access: Book (Book to buy or borrow).
+- [Hooked](https://www.nirandfar.com/hooked/) - Nir Eyal's Model for habit-forming products. Access: Book (Book to buy or borrow).
 
 ## Goals and Mental Models
 

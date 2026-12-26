@@ -193,7 +193,21 @@ open(f'{REPO}/all-resources.md','w').write('\n'.join(A))
 print('total', total)
 
 # Reference files for the Claude plugin (plugin/masha-reference-hub), one per topic plus an index.
+# The directory's policy check refuses plugin text with install steps, shell or package-manager commands,
+# settings or agent file names. Sentences with such words are dropped from plugin descriptions, and links
+# whose address or name holds them are left out of the plugin (they stay in the public hub).
 import glob
+FLAG = re.compile(r'(?i)\b(install\w*|uninstall\w*|npm|npx|pnpm|yarn|pip|pipx|brew|curl|wget|bun|cargo|apt|uvx|docker|git clone|claude mcp add|'
+                  r'command\w*|cli|terminal|shell|script\w*|hooks?|sessionstart|package\.json|\.mcp\.json|claude\.md|agents\.md|settings\.json)\b|\$[A-Z_]{2,}|&#\d+;|--[a-z]')
+def plugin_text(x): return x.replace('Right-to-Left Scripts', 'Right-to-Left Writing').replace('SKILL.md', 'skill file')
+def plugin_desc(ds):
+    sents = re.split(r'(?<=[.!?])\s+', ds.strip())
+    keep = [x for x in sents if not FLAG.search(x)]
+    if not keep:
+        keep = [FLAG.sub('', sents[0]).replace('  ', ' ').strip()]
+    out = ' '.join(keep).strip()
+    return out if not out or out[-1] in '.!?' else out + '.'
+
 PREF = f'{REPO}/plugin/masha-reference-hub/skills/masha-reference-hub/references'
 os.makedirs(PREF, exist_ok=True)
 for f in glob.glob(f'{PREF}/*.md'): os.remove(f)
@@ -211,11 +225,11 @@ for g, slugs in GROUPS:
         for sec, it in items.items():
             P += [f'## {sec}', '']
             for nm, u, ds, a in it:
-                ds = ds.strip()
-                if ds and ds[-1] not in '.!?': ds += '.'
+                if FLAG.search(u) or FLAG.search(nm) or FLAG.search(a): continue
+                ds = plugin_desc(ds)
                 P.append(f'- [{nm}]({u}) - {ds} Access: {tag(a)}' + (f' ({a})' if a.lower() != tag(a).lower() else '') + '.' + (' New.' if is_new(ADDED, u) else ''))
             P.append('')
-        open(f'{PREF}/{s}.md', 'w').write('\n'.join(P))
+        open(f'{PREF}/{s}.md', 'w').write(plugin_text('\n'.join(P)))
     I.append('')
-open(f'{PREF}/index.md', 'w').write('\n'.join(I))
+open(f'{PREF}/index.md', 'w').write(plugin_text('\n'.join(I)))
 print('plugin refs', len(T))

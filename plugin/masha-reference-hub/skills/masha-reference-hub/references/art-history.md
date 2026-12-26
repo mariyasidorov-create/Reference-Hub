@@ -58,7 +58,6 @@ Overviews of art history following Gombrich's The Story of Art, image databases 
 ## Gombrich 07: Looking Eastwards
 
 - [Khan Academy: Art of the Islamic world](https://www.khanacademy.org/humanities/art-islam) - Islamic art and architecture. Access: Free.
-- [National Palace Museum (國立故宮博物院)](https://www.npm.gov.tw/en/) - Chinese painting and calligraphy. Access: Visit (Mixed: free site, paid entry).
 
 ## Gombrich 08: Western Art in the Melting Pot
 

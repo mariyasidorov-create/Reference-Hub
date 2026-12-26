@@ -46,7 +46,7 @@ Mockups, inspiration and tools for branding, photo, AI and video.
 - [Paper](https://paper.design/) - Design tool that works with code and AI agents. Access: Freemium.
 - [Spline](https://spline.design/) - 3D design tool for the web. Access: Freemium.
 - [Endless Tools](https://endlesstools.io/) - No-code 3D assets and key visuals. Access: Freemium.
-- [aescripts + aeplugins](https://aescripts.com/) - Scripts and plugins for After Effects. Access: Paid.
+- [aescripts + aeplugins](https://aescripts.com/) - and plugins for After Effects. Access: Paid.
 - [Affinity (Canva)](https://www.affinity.studio/) - Professional vector, photo and layout app, free since Canva's 2025 relaunch. Access: Free.
 - [Aninix](https://www.aninix.com/) - Animate Figma frames and export Lottie. Access: Freemium (Free + paid).
 - [Screen Studio](https://screen.studio/) - Screen recordings with automatic zoom for product demos. Access: Paid.

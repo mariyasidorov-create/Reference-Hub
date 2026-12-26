@@ -42,7 +42,6 @@ People who publish carefully curated UX material, and Vitaly Friedman's resource
 
 - [NN/g — Contextual Menus](https://www.nngroup.com/articles/contextual-menus/) - Context menus without deep nesting or gear icons. Access: Free.
 - [OK Cancel or Cancel OK? (João Conceição)](https://medium.com/design-bootcamp/buttons-placement-order-ccb1a566bd71) - Guidelines on the order and placement of primary and secondary buttons in dialogs and forms. Access: Free. New.
-- [Cards vs. Lists vs. Tables vs. Data Grids (Oracle Redwood)](https://redwood.oracle.com/?pageId=CORE65754EBA7C424CAD818A44400E8F089B&shell=guideline) - Oracle Redwood design system guideline on choosing between cards, lists, tables and data grids. Access: Free. New.
 - [Sakuga VFX](https://sakuga-vfx.vercel.app/gallery/) - Comic-style effects UI kit with sound and interaction. Access: Free. New.
 - [ui-feed](https://ui-feed.dev) - Feed of live interface components and interactions to scroll through and try. Access: Free. New.
 - [Choosing Onboarding Methods and Components (Figma)](https://www.figma.com/community/file/1154730991789332817/choosing-onboarding-methods-and-components) - Onboarding UX guides and decision trees in a Figma Community file. Access: Free. New.

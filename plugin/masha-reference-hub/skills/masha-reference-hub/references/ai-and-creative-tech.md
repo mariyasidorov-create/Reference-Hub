@@ -25,7 +25,7 @@ AI tools, generative art, 3D and creative coding.
 
 ## Artists and Experiments
 
-- [Refik Anadol](https://refikanadol.com/) - Data-driven AI art installations. Access: Free.
+- [Refik Anadol](https://refikanadol.com/) - Data-driven AI art. Access: Free.
 - [Sougwen Chung (愫君)](https://sougwen.com/) - Artist drawing in collaboration with robots. Access: Free.
 - [Experiments with Google](https://experiments.withgoogle.com/) - Creative coding and AI experiments. Access: Free.
 - [Gather (DAO)](https://gather.be-of-dao.com/) - Browser toy that turns up to four photos into interactive depth-mapped particle clouds: drift, swarm, scan, trails. Access: Free.

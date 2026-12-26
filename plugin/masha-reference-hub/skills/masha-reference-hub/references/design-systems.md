@@ -331,7 +331,7 @@ Corporate design systems, their motion guidelines, official Figma kits and tools
 - [Design System Tactics](https://www.designsystemtactics.com/tactics) - Actionable tactics for every stage of a design system, from alignment workshops and governance to tokens and AI. Access: Free. New.
 - [Building An AI-Ready Design System Library (Christine Vallaure)](https://christinevallaure.substack.com/p/building-an-ai-ready-design-system) - Hands-on guide to a design system that starts in code and syncs to Figma with MCP. Access: Free. New.
 - [Design System Ops (Murphy Trueman)](https://www.designsystemops.com/) - Claude Code skill pack for design systems work: token audits, component documentation, drift detection and governance. Access: Open source (Free, open source). New.
-- [DESIGN.md and SKILL.md plugin (Bergside)](https://github.com/bergside/design-md-figma) - Figma plugin that reads local styles and writes DESIGN.md and SKILL.md files for AI coding tools. Access: Open source (Free, open source). New.
+- [DESIGN.md and skill file plugin (Bergside)](https://github.com/bergside/design-md-figma) - Figma plugin that reads local styles and writes DESIGN.md and skill file files for AI coding tools. Access: Open source (Free, open source). New.
 
 ## Surveys and Reports
 

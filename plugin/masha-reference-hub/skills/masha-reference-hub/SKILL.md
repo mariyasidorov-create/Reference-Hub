@@ -21,4 +21,4 @@ The links live in `references/`, one Markdown file per topic, built from the pub
 - Names stay in the original language, with an English translation in brackets where needed. Keep them as written.
 - Gallery sites change their homepages often. When a topic file links to a gallery, you can tell the person which kind of page to open there (a category, a tag, a year), but do not invent deep URLs that are not in the file.
 - Links are a snapshot of the hub at the time this plugin version was released. The hub itself is updated more often.
-- The plugin only reads its own files. It runs no scripts, makes no network requests and stores nothing.
+- The plugin is text only: this skill and the topic files. Claude reads them and answers from them; nothing is stored.

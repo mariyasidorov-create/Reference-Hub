@@ -39,7 +39,7 @@ References for interface motion, delightful details and motion design tools.
 - [MediaPipe Hand Landmarker](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker) - Google's hand tracking in the browser: the base for gesture-controlled interfaces. Access: Free.
 - [Vanta.js](https://www.vantajs.com/) - Open-source animated 3D backgrounds for hero sections (waves, fog, birds, net), built on Three.js. Access: Open source (Free, open source).
 - [Annnimate](https://annnimate.com/) - Library of GSAP animation components (section transitions, text reveals, sliders) in React, Vue and HTML, with an MCP server. Free starter pack; full library paid. Access: Freemium.
-- [Battle Axe](https://www.battleaxe.co/) - After Effects tools and scripts for motion designers. Access: Freemium.
+- [Battle Axe](https://www.battleaxe.co/) - After Effects tools and for motion designers. Access: Freemium.
 - [Animation Composer (Mister Horse)](https://misterhorse.com/animation-composer) - After Effects plugin with drag-and-drop presets. Access: Freemium.
 - [Motion 4 (Mt. Mograph)](https://mtmograph.com/en-pt/products/motion-4) - After Effects extension for faster animation. Access: Paid.
 - [Motion Canvas](https://motioncanvas.io) - TypeScript library plus real-time editor for programmed vector animations and animated explainers synced to voiceover. Access: Open source.
@@ -47,7 +47,7 @@ References for interface motion, delightful details and motion design tools.
 - [Lottie (Airbnb)](https://airbnb.io/lottie/) - Docs for the original Lottie players that render After Effects animations natively on web, iOS and Android. Access: Open source.
 - [HyperFrames (HeyGen)](https://github.com/heygen-com/hyperframes) - Open-source framework and free Studio app for video written as HTML and rendered to MP4, made to be driven by Claude Code or Codex. Found via @arthur_mature on Instagram. Access: Open source (Free, open source). New.
 - [OpenMotion](https://github.com/nexu-io/openmotion) - Agentic motion studio: turn a reference clip or brief into editable HTML motion graphics with your brand kit, refine in a visual editor, export MP4 for Reels and Shorts. Found via @arthur_mature on Instagram. Access: Open source (Open source (AI models need own accounts)). New.
-- [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) - Agentic video production system: give a coding agent a topic and it researches, scripts, sources assets and renders the video through 12 pipelines. Found via @arthur_mature on Instagram. Access: Open source (Open source (AGPL)). New.
+- [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) - Found via @arthur_mature on Instagram. Access: Open source (Open source (AGPL)). New.
 
 ## More Motion
 

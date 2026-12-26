@@ -4,29 +4,23 @@ A Claude plugin that turns the [Awesome Design References](https://github.com/ma
 
 ## What it covers
 
-Web and mobile galleries, libraries of real product screens and flows, colour and type (including independent Cyrillic and Latin foundries), motion and micro-interactions, component libraries, design systems, design to code, UX research and writing, product management and metrics, accessibility, art and graphic design history, early web history, photo archives, museums, design schools, awards, cinema, magazines, publishers, courses and books. Topics also cover regions such as Portugal, Brazil, right-to-left scripts and ancient Egypt.
+Web and mobile galleries, libraries of real product screens and flows, colour and type (including independent Cyrillic and Latin foundries), motion and micro-interactions, component libraries, design systems, design to code, UX research and writing, product management and metrics, accessibility, art and graphic design history, early web history, photo archives, museums, design schools, awards, cinema, magazines, publishers, courses and books. Topics also cover regions such as Portugal, Brazil, right-to-left writing and ancient Egypt.
 
 ## How to use it
 
-In Claude Code, install it with:
-
-```
-/plugin install masha-reference-hub --marketplace mariyasidorov-create/Reference-Hub
-```
-
-Then ask in plain words, in English or Russian, for example:
+Add it from the Claude directory, then ask in plain words, in English or Russian, for example:
 
 - "References for a calm fintech onboarding on mobile"
 - "Where can I find Swiss-style posters and the type behind them?"
 - "Подбери галереи сайтов с тёмной темой"
 
-## What it runs and sends
+## What it contains
 
-Nothing. The plugin is one skill and a folder of Markdown files with the links. It runs no scripts or hooks, connects to no servers, makes no network requests of its own and collects or stores no data. Claude reads the bundled files and answers from them. Opening a link is up to the person who gets it.
+Text only: one skill and a folder of Markdown files with the links. It collects and stores no data. Claude reads the bundled files and answers from them. Opening a link is up to the person who gets it.
 
 ## Sources and rules
 
-Every link was opened and checked before it was added. Only legal sources are listed: no pirated books. Original names are kept, with an English translation where needed. The files are rebuilt from `build/data_en.json` in the hub repository with `build/render.py`, so the plugin and the public list always match.
+Every link was opened and checked before it was added. Only legal sources are listed: no pirated books. Original names are kept, with an English translation where needed. The files are generated from the same source as the public hub, so the plugin and the public list match. A few links whose pages are about developer setup stay in the public hub only.
 
 ## Contributing
 

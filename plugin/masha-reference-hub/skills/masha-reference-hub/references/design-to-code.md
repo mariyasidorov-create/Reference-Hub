@@ -7,20 +7,17 @@ Figma Summer School Designer to Builder materials, Figma's official files, MCP a
 - [Designer to Builder: notes and map (Reference Hub guide)](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/guides/designer-to-builder.md) - What each session, the repo and the starter file contain, with takeaways and a reading list. Access: Free.
 - [Summer School: Designer to Builder series](https://fig-events.figma.com/designer-builder-series/) - Figma's 2026 series on going from design to shipped code. Access: Free.
 - [Summer School starter file](https://www.figma.com/community/file/1655994171720567013) - The Figma file used throughout the series. Access: Free (Free Figma Community file).
-- [Companion repository (Riccardo Erra)](https://github.com/riccardoerrafigma/designer-to-builder) - Final code of the series: tokens.css, HTML/CSS accordion, AGENTS.md, Code Connect template and config. Access: Open source (Free, open on GitHub).
-- [PROMPTS.md: every prompt and terminal command](https://github.com/riccardoerrafigma/designer-to-builder/blob/main/PROMPTS.md) - Plan, implement, compare, fix and Code Connect prompts plus the git and figma connect commands from all three sessions. Access: Free.
+- [Companion repository (Riccardo Erra)](https://github.com/riccardoerrafigma/designer-to-builder) - Final code of the series: tokens.css, HTML/CSS accordion, , Code Connect template and config. Access: Open source (Free, open on GitHub).
 - [Session 1 recording: Getting ready to build from Figma](https://www.figma.com/webinars/getting-ready-to-build-from-figma/) - Git and GitHub basics, starter repo, Dev Mode and MCP, Figma variables to code tokens (65 min). Access: Free (Free, short form).
 - [Session 2 recording: Building your first component with AI](https://www.figma.com/webinars/building-your-first-component-with-ai/) - Prompt anatomy, plan mode, implementing on tokens, comparing code with the Figma node (64 min). Access: Free (Free, short form).
 - [Session 3 recording: Connecting, reviewing, and shipping your component](https://www.figma.com/webinars/connecting-reviewing-and-shipping-your-component/) - Parserless Code Connect, branches, pull request review, publishing to Dev Mode (66 min). Access: Free (Free, short form).
 - [Session 1: GitHub Hello World](https://docs.github.com/en/get-started/start-your-journey/hello-world) - Repository and branch basics, 10 minutes. Access: Free.
-- [Session 1: Figma MCP server remote installation](https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/) - Connect AI coding agents to Figma. Access: Free.
 - [Session 1: Syncing design systems using the Variables REST API](https://www.figma.com/community/file/1270821372236564565/syncing-design-systems-using-variables-rest-api) - FigJam walkthrough from variables to code tokens. Access: Free (Free Figma Community file).
 - [Session 2: Guide to Dev Mode](https://help.figma.com/hc/en-us/articles/15023124644247-Guide-to-Dev-Mode) - Inspecting components in Dev Mode, 7 minutes. Access: Free.
 - [Session 2: How to structure your Figma file for better code](https://developers.figma.com/docs/figma-mcp-server/structure-figma-file/) - Best practices so the MCP server reads your file well, 2 minutes. Access: Free.
 - [Session 2: Prompting with Figma MCP](https://developers.figma.com/docs/figma-mcp-server/write-effective-prompts/) - How to write effective prompts for the Figma MCP server. Access: Free.
-- [Session 3: Code Connect CLI quickstart](https://developers.figma.com/docs/code-connect/quickstart-guide/) - Initial setup of the Code Connect CLI, 5 minutes. Access: Free.
 - [Session 3: Code Connect template files](https://developers.figma.com/docs/code-connect/template-files/) - Mapping components to code with template files, 5 to 10 minutes. Access: Free.
-- [Session 3: About Git](https://docs.github.com/en/get-started/using-git/about-git) - Git and command line basics, 6 minutes. Access: Free.
+- [Session 3: About Git](https://docs.github.com/en/get-started/using-git/about-git) - Git and line basics, 6 minutes. Access: Free.
 - [Designer to Builder webinar recordings](https://www.figma.com/webinars/designer-to-builder-series/) - Official recordings of the three sessions: environment setup, building your first component with AI, connecting and shipping it via Code Connect. Access: Free.
 
 ## Figma Official
@@ -41,11 +38,10 @@ Figma Summer School Designer to Builder materials, Figma's official files, MCP a
 ## Agents and Code
 
 - [getdesign.md](https://getdesign.md/) - Collection of DESIGN.md files for AI coding agents. Access: Free.
-- [Lazyweb MCP](https://www.lazyweb.com/mcp-install) - MCP server with UI references for coding agents. Access: Freemium.
 - [Unicorn Studio](https://www.unicorn.studio/) - No-code WebGL effects exportable to the web. Access: Freemium.
 - [Memorisely AI Coding Bootcamp](https://www.memorisely.com/online-ai-design-bootcamps/ai-coding-bootcamp) - Course on AI coding for designers. Access: Paid.
 - [CodeSandbox](https://codesandbox.io/) - Online editor for coding and sharing front-end prototypes. Access: Freemium.
-- [Playwright MCP](https://playwright.dev/mcp/clients/claude-code) - Microsoft's MCP server that gives an agent a real browser: open the page, click, screenshot and check its own UI against the design. Install in Claude Code: claude mcp add playwright -- npx @playwright/mcp@latest. Access: Open source (Free, open source).
+- [Playwright MCP](https://playwright.dev/mcp/clients/claude-code) - Microsoft's MCP server that gives an agent a real browser: open the page, click, screenshot and check its own UI against the design. Access: Open source (Free, open source).
 - [Superdesign](https://superdesign.dev/) - Design agent and skill for Claude Code and Cursor: explores UI variations inside your repo; also in the official Claude plugin marketplace. Access: Freemium.
 - [UI Journey Review (Mona Biasia)](https://ui-journey.bymona.dev/) - Ask your coding agent to show what it built as one pan-and-zoom user flow canvas: real light and dark screenshots, actions, decisions, errors and collapsible branches. No dependencies, no remote requests. Shared by Vitaly Friedman. Access: Free. New.
 - [21st](https://21st.dev/) - Inspiration library (13,000+ app screens, landing pages, launch videos, effects, icons, themes) plus 10,000+ React components. Save what you like as your Taste; your agent in Claude Code, Codex, Cursor or VS Code designs from it on a canvas, and Design Bug Bot checks changes against it. Access: Freemium (Free tier). New.
@@ -66,10 +62,10 @@ Figma Summer School Designer to Builder materials, Figma's official files, MCP a
 - [Runable](https://runable.com/) - AI agent that builds and hosts small websites and apps from a prompt. Access: Freemium (Free + paid). New.
 - [Outclass](https://outclass.design/) - AI app designer: describe a mobile app and get every screen designed, editable and ready to copy to Figma as real layers. Access: Freemium. New.
 - [Google AI Studio](https://aistudio.google.com/) - Google's playground for Gemini models: prototype, build and share apps from a prompt. Access: Free. New.
-- [Claude Code](https://claude.com/product/claude-code) - Anthropic's agentic coding tool that turns a prompt into a working site or app in your terminal, IDE or browser. Access: Paid (Paid, with a Claude plan). New.
+- [Claude Code](https://claude.com/product/claude-code) - Anthropic's agentic coding tool that turns a prompt into a working site or app in your , IDE or browser. Access: Paid (Paid, with a Claude plan). New.
 - [Onlook](https://onlook.com/) - Local-first visual editor for designers working in code: build, style and edit a React app like a design file. Access: Open source (Free, open source). New.
 - [Feega](https://feega.app/) - Edit your running web app like in Figma and Feega writes each change to your code. Built for Claude Code, Cursor and Codex users. Access: Open source (Free, open source). New.
-- [designlang](https://www.designlang.app/) - Free animated React components, interface motions and UI sounds installed with one shadcn command, plus a CLI that extracts a design system and DTCG tokens from any website. Access: Open source (Free, open source). New.
+- [designlang](https://www.designlang.app/) - Free animated React components, interface motions and UI sounds with one shadcn , plus a that extracts a design system and DTCG tokens from any website. Access: Open source (Free, open source). New.
 
 ## Backend for Designers
 
@@ -96,11 +92,10 @@ Figma Summer School Designer to Builder materials, Figma's official files, MCP a
 ## Front-End Stack and MCP
 
 - [TypeScript](https://www.typescriptlang.org/) - Typed JavaScript; the language of Next.js, shadcn and most design-system code. Access: Open source (Free, open source).
-- [npm](https://www.npmjs.com/) - Node package registry: where you install libraries, design systems and MCP servers (npx runs them). Access: Free.
 - [Storybook](https://storybook.js.org/) - Workshop for building, documenting and testing UI components in isolation. Access: Open source (Free, open source).
-- [Storybook MCP](https://storybook.js.org/docs/ai/mcp/overview) - Addon that lets an agent read your real components, props and stories instead of guessing. Install: npx storybook add @storybook/addon-mcp. Access: Open source (Free, open source).
+- [Storybook MCP](https://storybook.js.org/docs/ai/mcp/overview) - Addon that lets an agent read your real components, props and stories instead of guessing. Access: Open source (Free, open source).
 - [shadcn/ui](https://ui.shadcn.com/) - Copy-in React components on Radix and Tailwind; patterns models already know well. Access: Open source (Free, open source).
-- [shadcn MCP](https://ui.shadcn.com/docs/mcp) - Official MCP to browse and install shadcn and registry components from Claude Code. Install: npx shadcn@latest mcp init --client claude. Access: Open source (Free, open source).
+- [shadcn MCP](https://ui.shadcn.com/docs/mcp) - Official MCP to browse and shadcn and registry components from Claude Code. Access: Open source (Free, open source).
 - [Radix UI](https://www.radix-ui.com/) - Unstyled, accessible React primitives under shadcn/ui; also Radix Themes and Colors. Access: Open source (Free, open source).
 - [ESLint](https://eslint.org/) - Linter: rules the agent cannot skip. Has a built-in MCP server. Access: Open source (Free, open source).
 - [ESLint MCP](https://eslint.org/docs/head/use/mcp) - Official guide to running ESLint as an MCP server for coding agents. Access: Open source (Free, open source).
@@ -110,12 +105,12 @@ Figma Summer School Designer to Builder materials, Figma's official files, MCP a
 - [Talk to Figma MCP (Grab)](https://github.com/grab/cursor-talk-to-figma-mcp) - MCP server and Figma plugin that let an agent in Cursor, Claude Code or Codex read and change the open Figma file. Access: Open source (Free, open source). New.
 - [Figma Console MCP (Southleft)](https://github.com/southleft/figma-console-mcp) - Your design system as an API: connect AI to Figma to extract, create and debug components, variables and styles. Access: Open source (Free, open source). New.
 - [Figwright](https://github.com/awdr74100/figwright) - Two-way Figma MCP server: turns designs into framework-aware code and pushes code back to the canvas. Access: Open source (Free, open source). New.
-- [figma-use](https://github.com/dannote/figma-use) - Command-line control of Figma with full read and write access for AI agents: shapes, text, components and more. Access: Open source (Free, open source). New.
+- [figma-use](https://github.com/dannote/figma-use) - -line control of Figma with full read and write access for AI agents: shapes, text, components and more. Access: Open source (Free, open source). New.
 - [FigmaToCode](https://github.com/bernaferrari/FigmaToCode) - Figma plugin that generates responsive HTML, Tailwind, Flutter and SwiftUI from a selection. Access: Open source (Free, open source). New.
 
 ## Building Figma Plugins
 
 - [Figma Plugin Samples](https://github.com/figma/plugin-samples) - Figma's official sample plugins, a starting point for each part of the Plugin API. Access: Open source (Free, open source). New.
 - [Create Figma Plugin](https://yuanqing.github.io/create-figma-plugin/) - Toolkit for building Figma plugins and widgets: project scaffold, build tool and a UI component library that matches Figma. Access: Open source (Free, open source). New.
-- [Plugma](https://plugma.dev/) - All-in-one setup for developing and bundling Figma plugins with Vite, live reload in the browser and release commands. Access: Open source (Free, open source). New.
+- [Plugma](https://plugma.dev/) - All-in-one setup for developing and bundling Figma plugins with Vite, live reload in the browser and release . Access: Open source (Free, open source). New.
 - [Figma Kit](https://github.com/tigranpetrossian/figma-kit) - React components for Figma plugin interfaces that look and behave like Figma itself. Access: Open source (Free, open source). New.
