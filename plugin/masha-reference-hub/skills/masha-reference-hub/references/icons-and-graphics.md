@@ -22,6 +22,7 @@ Icon sets, illustration generators and graphic effects.
 - [playgrnd](https://www.playgrnd.tools/) - 52 free in-browser generators for backgrounds, patterns, posters and textures (dither, riso, op-art, marbling). Nothing uploaded; exports are yours. Some artists say certain tools imitate their styles, so check before using output commercially. Access: Free.
 - [Book of Shapes](https://bookofshapes.com/) - Collection of minimal, generative, customisable SVG patterns (grid, radial, flow, noise, isometric) by Nikolaj Sokolowski; export or turn into posters. Access: Free.
 - [Inkarnate](https://inkarnate.com/) - Fantasy map maker in the browser: draw worlds from scratch or start from templates and community maps; 25K+ art assets. Access: Freemium.
+- [DiceBear](https://www.dicebear.com/) - Avatar library with dozens of styles: generate placeholder avatars from any seed via API, JS library or Figma plugin. Access: Open source (Free, open source). New.
 
 ## Icons
 
@@ -35,6 +36,12 @@ Icon sets, illustration generators and graphic effects.
 - [Iconden](https://iconden.com/) - Community gallery of iPhone app icons, with redesign history. Found via Sidebar. Access: Free.
 - [Android Asset Studio](https://romannurik.github.io/AndroidAssetStudio/index.html) - Generate Android launcher, action bar and notification icons. Access: Free.
 - [AppIcons.ai](https://appicons.ai/) - Generate app icons with AI. Access: Freemium.
+- [Iconoir](https://iconoir.com/) - 1,383 open source SVG icons with solid variants, for React, React Native, Vue, Flutter and Figma. Access: Open source (Free, open source (MIT)). New.
+- [Coolicons](https://coolicons.cool/) - 2,000+ icons in five styles with sharp or rounded corners, for code and Figma. Access: Free. New.
+- [Keyline Icons](https://keylineicons.com/) - 2,819 MIT icons in stroke, two-tone, duotone and fill, rounded or sharp, on one 24 px grid. Access: Open source (Free, open source (MIT)). New.
+- [Solar Icons](https://solar-icons.dev/) - 1,576 SVG icons in six styles, maintained and extended, for JS, Flutter, Figma and more. Access: Open source (Free, open source). New.
+- [Meteocons](https://meteocons.com/) - Hand-crafted animated weather icons in several styles, as SVG, Lottie and Figma. Access: Open source (Free, open source). New.
+- [Square Flags](https://kapowaz.github.io/square-flags/) - 400+ minimalist square SVG flags of countries, states and languages. Access: Open source (Free, open source). New.
 
 ## Logos
 

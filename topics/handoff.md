@@ -2,12 +2,12 @@
 title: Developer Handoff
 aliases: [хендофф, передача в разработку, dev handoff]
 tags: [handoff, figma]
-entries: 22
+entries: 24
 ---
 
 # Developer Handoff
 
-![links: 22](https://img.shields.io/badge/links-22-24292f) ![Free: 21](https://img.shields.io/badge/Free-21-2f6f5e) ![Paid: 1](https://img.shields.io/badge/Paid-1-8a5a2b)
+![links: 24](https://img.shields.io/badge/links-24-24292f) ![2 new](https://img.shields.io/badge/-2%20new-c2410c) ![Free: 22](https://img.shields.io/badge/Free-22-2f6f5e) ![Paid: 1](https://img.shields.io/badge/Paid-1-8a5a2b) ![Open source: 1](https://img.shields.io/badge/Open%20source-1-5b4b8a)
 
 Tools for handing designs to engineering.
 
@@ -29,6 +29,8 @@ Related: [Design to Code](design-to-code.md) · [Design Systems](design-systems.
 - [Figma Code Connect](https://www.figma.com/developers/code-connect) - Link Figma components to code in Dev Mode. `Free`
 - [Automated UI handoff (Figma)](https://www.figma.com/resource-library/automated-ui-handoff/) - How to automate design-to-development handoff. `Free`
 - [Как передавать макеты в разработку [How to hand off designs to developers] (Habr)](https://habr.com/ru/articles/689434/) - Russian guide to design handoff. `Free`
+- [Handoff (Convertiv)](https://www.handoff.com/docs) - Open source design system runtime: turns tokens, components, patterns and pages into documentation people and coding agents can read. *Free, open source.* `Open source` `New`
+- [GitHub Annotation Toolkit](https://github.com/github/annotation-toolkit) - GitHub's Figma library of annotation components for documenting accessibility and behaviour before handoff. *Free Figma Community file.* `Free` `New`
 
 ## Platform Guidelines
 

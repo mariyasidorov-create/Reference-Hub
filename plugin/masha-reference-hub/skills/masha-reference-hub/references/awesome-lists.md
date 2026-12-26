@@ -39,6 +39,10 @@ Skills for AI agents and other curated design lists on GitHub.
 - [Vercel Agent Skills](https://github.com/vercel-labs/agent-skills) - Vercel's official collection of agent skills, including web design guidelines and React performance. Access: Open source (Free, open source). New.
 - [Appllama Skills](https://github.com/Appllama/appllama-skills) - Agent skills that turn patterns from top-grossing apps into native-quality mobile screens. Access: Open source (Free, open source). New.
 - [Expo Skills](https://github.com/expo/skills) - Agent skills for building with Expo and Expo Application Services, from the Expo team. Access: Open source (Free, open source). New.
+- [UX/UI Agent Skills (plugin87)](https://plugin87.github.io/ux-ui-agent-skills/) - Design system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 checks and component specs. Access: Open source (Free, open source). New.
+- [Craft (Diego Fernandes)](https://github.com/diego3g/craft) - Design skills for agents: /craft-setup writes your design brief, /craft designs screens with every state. Access: Open source (Free, open source). New.
+- [Refero Skill](https://github.com/referodesign/refero_skill) - Research-first design skill: the agent looks at 150,000+ real app screens and flows through the Refero MCP before it designs. Access: Free (Free skill, Refero account). New.
+- [Sleek agent skill](https://sleek.design/agents) - Lets Claude Code, Cursor or Codex design mobile app screens in Sleek through its API. Access: Freemium. New.
 
 ## Design Lists on GitHub
 
@@ -60,3 +64,5 @@ Skills for AI agents and other curated design lists on GitHub.
 - [awesome-web-design](https://github.com/nicolesaidy/awesome-web-design) - Books, tools and inspiration for web design (last updated 2023). Access: Free.
 - [Public APIs](https://github.com/public-apis/public-apis) - Thousands of free APIs by category, handy for prototypes. Access: Free.
 - [Claude Code Repos Index (Daniel Rosehill)](https://github.com/danielrosehill/Claude-Code-Repos-Index) - Index of Claude Code repositories by use case. Access: Free.
+- [Awesome AI Tools for UI](https://github.com/maxbogo/awesome-ai-tools-for-ui) - Curated list of AI tools for building interfaces and UX work. Access: Free. New.
+- [400 Free Design Resources](https://github.com/noahelhadedy/400-free-design-resources) - Running list of free fonts, icons, illustrations, mockups, UI kits, colour tools and stock media. Access: Free. New.

@@ -2,12 +2,12 @@
 title: Icons, Illustrations and Graphics
 aliases: [иконки, иллюстрации, icons]
 tags: [icons, illustration]
-entries: 30
+entries: 37
 ---
 
 # Icons, Illustrations and Graphics
 
-![links: 30](https://img.shields.io/badge/links-30-24292f) ![1 new](https://img.shields.io/badge/-1%20new-c2410c) ![Free: 23](https://img.shields.io/badge/Free-23-2f6f5e) ![Freemium: 6](https://img.shields.io/badge/Freemium-6-3b6ea8) ![Paid: 1](https://img.shields.io/badge/Paid-1-8a5a2b)
+![links: 37](https://img.shields.io/badge/links-37-24292f) ![8 new](https://img.shields.io/badge/-8%20new-c2410c) ![Free: 24](https://img.shields.io/badge/Free-24-2f6f5e) ![Freemium: 6](https://img.shields.io/badge/Freemium-6-3b6ea8) ![Paid: 1](https://img.shields.io/badge/Paid-1-8a5a2b) ![Open source: 6](https://img.shields.io/badge/Open%20source-6-5b4b8a)
 
 Icon sets, illustration generators and graphic effects.
 
@@ -41,6 +41,7 @@ Related: [Images and Moodboards](images-and-moodboards.md) · [Tools](tools.md)
 - [playgrnd](https://www.playgrnd.tools/) - 52 free in-browser generators for backgrounds, patterns, posters and textures (dither, riso, op-art, marbling). Nothing uploaded; exports are yours. Some artists say certain tools imitate their styles, so check before using output commercially. `Free`
 - [Book of Shapes](https://bookofshapes.com/) - Collection of minimal, generative, customisable SVG patterns (grid, radial, flow, noise, isometric) by Nikolaj Sokolowski; export or turn into posters. `Free`
 - [Inkarnate](https://inkarnate.com/) - Fantasy map maker in the browser: draw worlds from scratch or start from templates and community maps; 25K+ art assets. `Freemium`
+- [DiceBear](https://www.dicebear.com/) - Avatar library with dozens of styles: generate placeholder avatars from any seed via API, JS library or Figma plugin. *Free, open source.* `Open source` `New`
 
 ## Icons
 
@@ -54,6 +55,12 @@ Related: [Images and Moodboards](images-and-moodboards.md) · [Tools](tools.md)
 - [Iconden](https://iconden.com/) - Community gallery of iPhone app icons, with redesign history. Found via Sidebar. `Free`
 - [Android Asset Studio](https://romannurik.github.io/AndroidAssetStudio/index.html) - Generate Android launcher, action bar and notification icons. `Free`
 - [AppIcons.ai](https://appicons.ai/) - Generate app icons with AI. `Freemium`
+- [Iconoir](https://iconoir.com/) - 1,383 open source SVG icons with solid variants, for React, React Native, Vue, Flutter and Figma. *Free, open source (MIT).* `Open source` `New`
+- [Coolicons](https://coolicons.cool/) - 2,000+ icons in five styles with sharp or rounded corners, for code and Figma. `Free` `New`
+- [Keyline Icons](https://keylineicons.com/) - 2,819 MIT icons in stroke, two-tone, duotone and fill, rounded or sharp, on one 24 px grid. *Free, open source (MIT).* `Open source` `New`
+- [Solar Icons](https://solar-icons.dev/) - 1,576 SVG icons in six styles, maintained and extended, for JS, Flutter, Figma and more. *Free, open source.* `Open source` `New`
+- [Meteocons](https://meteocons.com/) - Hand-crafted animated weather icons in several styles, as SVG, Lottie and Figma. *Free, open source.* `Open source` `New`
+- [Square Flags](https://kapowaz.github.io/square-flags/) - 400+ minimalist square SVG flags of countries, states and languages. *Free, open source.* `Open source` `New`
 
 ## Logos
 

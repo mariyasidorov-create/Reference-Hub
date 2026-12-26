@@ -8,6 +8,8 @@ Tools for handing designs to engineering.
 - [Figma Code Connect](https://www.figma.com/developers/code-connect) - Link Figma components to code in Dev Mode. Access: Free.
 - [Automated UI handoff (Figma)](https://www.figma.com/resource-library/automated-ui-handoff/) - How to automate design-to-development handoff. Access: Free.
 - [Как передавать макеты в разработку [How to hand off designs to developers] (Habr)](https://habr.com/ru/articles/689434/) - Russian guide to design handoff. Access: Free.
+- [Handoff (Convertiv)](https://www.handoff.com/docs) - Open source design system runtime: turns tokens, components, patterns and pages into documentation people and coding agents can read. Access: Open source (Free, open source). New.
+- [GitHub Annotation Toolkit](https://github.com/github/annotation-toolkit) - GitHub's Figma library of annotation components for documenting accessibility and behaviour before handoff. Access: Free (Free Figma Community file). New.
 
 ## Platform Guidelines
 

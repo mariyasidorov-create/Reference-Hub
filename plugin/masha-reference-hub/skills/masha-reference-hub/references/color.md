@@ -10,6 +10,8 @@ Palette generators and colour tools.
 - [Color Hunt](https://colorhunt.co/) - Ready-made colour palettes. Access: Free.
 - [Muzli Colors](https://colors.muz.li/) - Palette generator with live UI previews, from the Muzli team. Access: Free.
 - [Wada Sanzo: Dictionary of Color Combinations (digital)](https://sanzo-wada.dmbk.io/) - Browse all 348 combinations from the 1933 Japanese colour dictionary with HEX, RGB and CMYK. Access: Free.
+- [OkColor](https://github.com/dokozero/okcolor) - Figma plugin for picking colour in OkLCH and OkHSL with APCA and WCAG contrast checks. Access: Open source (Free, open source). New.
+- [WebGradients](https://webgradients.com/) - 180 free linear gradients as CSS, Figma, Sketch and PSD files, plus a JSON dataset. Access: Free. New.
 
 ## Learning
 

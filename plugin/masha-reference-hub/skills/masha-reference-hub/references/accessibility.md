@@ -20,6 +20,8 @@ WCAG guides, accessible patterns and Figma plugins.
 - [Contrast](https://www.figma.com/community/plugin/748533339900865323) - Quick WCAG contrast checks. Access: Free.
 - [Contrast Grid](https://www.figma.com/community/plugin/993414361395505148/contrast-grid) - Contrast matrix for a whole palette. Access: Free.
 - [Adee Comprehensive Accessibility Tool](https://www.figma.com/community/plugin/931280467863251825) - Contrast, text size and colour-blindness simulation. Access: Free.
+- [Include (eBay)](https://include.ebaydesign.tech/) - Figma plugin for writing accessibility annotations: landmarks, headings, focus order and alt text for engineers. Access: Open source (Free, open source). New.
+- [Polychrom (Evil Martians)](https://github.com/evilmartians/figma-polychrom) - Figma plugin that shows APCA contrast and font size recommendations for every text layer in a selection. Access: Open source (Free, open source). New.
 
 ## Data
 

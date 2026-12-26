@@ -5,6 +5,52 @@ Links added to the hub in the last 30 days, newest first.
 [Back to the index](README.md)
 
 
+## 2026-12-26
+
+- [WebGradients](https://webgradients.com/) - 180 free linear gradients as CSS, Figma, Sketch and PSD files, plus a JSON dataset. `Free` In [Color](topics/color.md).
+- [Variables Import (Microsoft)](https://github.com/microsoft/figma-variables-import) - Figma plugin that imports design tokens from JSON into Figma variables. `Open source` In [Design Systems](topics/design-systems.md).
+- [UX/UI Agent Skills (plugin87)](https://plugin87.github.io/ux-ui-agent-skills/) - Design system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 checks and component specs. `Open source` In [Claude Skills and Awesome Lists](topics/awesome-lists.md).
+- [uSpec](https://uspec.design/) - Generates a component contract and implementation guide from your AI agent, then renders it into Figma as annotation frames. `Open source` In [Design Systems](topics/design-systems.md).
+- [TokensBrücke](https://github.com/tokens-bruecke/figma-plugin) - Figma plugin that converts Figma variables into design tokens JSON and can push it to a repository. `Open source` In [Design Systems](topics/design-systems.md).
+- [Tokens Studio for Figma](https://github.com/tokens-studio/figma-plugin) - Source of the Tokens Studio plugin: manage design tokens in Figma and sync them with GitHub, GitLab and other storage. `Freemium` In [Design Systems](topics/design-systems.md).
+- [Talk to Figma MCP (Grab)](https://github.com/grab/cursor-talk-to-figma-mcp) - MCP server and Figma plugin that let an agent in Cursor, Claude Code or Codex read and change the open Figma file. `Open source` In [Design to Code](topics/design-to-code.md).
+- [Storybook Designs addon](https://storybookjs.github.io/addon-designs/) - Storybook addon that embeds the matching Figma frame, website or image next to each story. `Open source` In [Design Systems](topics/design-systems.md).
+- [Square Flags](https://kapowaz.github.io/square-flags/) - 400+ minimalist square SVG flags of countries, states and languages. `Open source` In [Icons, Illustrations and Graphics](topics/icons-and-graphics.md).
+- [Solar Icons](https://solar-icons.dev/) - 1,576 SVG icons in six styles, maintained and extended, for JS, Flutter, Figma and more. `Open source` In [Icons, Illustrations and Graphics](topics/icons-and-graphics.md).
+- [Sleek agent skill](https://sleek.design/agents) - Lets Claude Code, Cursor or Codex design mobile app screens in Sleek through its API. `Freemium` In [Claude Skills and Awesome Lists](topics/awesome-lists.md).
+- [Reshaped](https://reshaped.so/) - Accessible React and Figma component library for building products or starting your own design system. `Freemium` In [Component Libraries](topics/component-libraries.md).
+- [Refero Skill](https://github.com/referodesign/refero_skill) - Research-first design skill: the agent looks at 150,000+ real app screens and flows through the Refero MCP before it designs. `Free` In [Claude Skills and Awesome Lists](topics/awesome-lists.md).
+- [Polychrom (Evil Martians)](https://github.com/evilmartians/figma-polychrom) - Figma plugin that shows APCA contrast and font size recommendations for every text layer in a selection. `Open source` In [Accessibility and Inclusive Design](topics/accessibility.md).
+- [Plugma](https://plugma.dev/) - All-in-one setup for developing and bundling Figma plugins with Vite, live reload in the browser and release commands. `Open source` In [Design to Code](topics/design-to-code.md).
+- [Onlook](https://onlook.com/) - Local-first visual editor for designers working in code: build, style and edit a React app like a design file. `Open source` In [Design to Code](topics/design-to-code.md).
+- [OkColor](https://github.com/dokozero/okcolor) - Figma plugin for picking colour in OkLCH and OkHSL with APCA and WCAG contrast checks. `Open source` In [Color](topics/color.md).
+- [Meteocons](https://meteocons.com/) - Hand-crafted animated weather icons in several styles, as SVG, Lottie and Figma. `Open source` In [Icons, Illustrations and Graphics](topics/icons-and-graphics.md).
+- [Keyline Icons](https://keylineicons.com/) - 2,819 MIT icons in stroke, two-tone, duotone and fill, rounded or sharp, on one 24 px grid. `Open source` In [Icons, Illustrations and Graphics](topics/icons-and-graphics.md).
+- [Include (eBay)](https://include.ebaydesign.tech/) - Figma plugin for writing accessibility annotations: landmarks, headings, focus order and alt text for engineers. `Open source` In [Accessibility and Inclusive Design](topics/accessibility.md).
+- [Iconoir](https://iconoir.com/) - 1,383 open source SVG icons with solid variants, for React, React Native, Vue, Flutter and Figma. `Open source` In [Icons, Illustrations and Graphics](topics/icons-and-graphics.md).
+- [Handoff (Convertiv)](https://www.handoff.com/docs) - Open source design system runtime: turns tokens, components, patterns and pages into documentation people and coding agents can read. `Open source` In [Developer Handoff](topics/handoff.md).
+- [GitHub Annotation Toolkit](https://github.com/github/annotation-toolkit) - GitHub's Figma library of annotation components for documenting accessibility and behaviour before handoff. `Free` In [Developer Handoff](topics/handoff.md).
+- [Framelink Figma MCP](https://github.com/GLips/Figma-Context-MCP) - MCP server that gives coding agents such as Cursor and Claude Code the layout data of a Figma frame, so they build from the real design instead of a screenshot. `Open source` In [Design to Code](topics/design-to-code.md).
+- [Flowbite](https://flowbite.com/) - Open source Tailwind CSS component library with a matching Figma design system. `Freemium` In [Component Libraries](topics/component-libraries.md).
+- [Figwright](https://github.com/awdr74100/figwright) - Two-way Figma MCP server: turns designs into framework-aware code and pushes code back to the canvas. `Open source` In [Design to Code](topics/design-to-code.md).
+- [FigmaToCode](https://github.com/bernaferrari/FigmaToCode) - Figma plugin that generates responsive HTML, Tailwind, Flutter and SwiftUI from a selection. `Open source` In [Design to Code](topics/design-to-code.md).
+- [Figmagic](https://github.com/mikaelvesavuori/figmagic) - Generates design tokens, exports graphics and extracts components from Figma into code, built for automated pipelines. `Open source` In [Design Systems](topics/design-systems.md).
+- [figma-use](https://github.com/dannote/figma-use) - Command-line control of Figma with full read and write access for AI agents: shapes, text, components and more. `Open source` In [Design to Code](topics/design-to-code.md).
+- [Figma Plugin Samples](https://github.com/figma/plugin-samples) - Figma's official sample plugins, a starting point for each part of the Plugin API. `Open source` In [Design to Code](topics/design-to-code.md).
+- [Figma Kit](https://github.com/tigranpetrossian/figma-kit) - React components for Figma plugin interfaces that look and behave like Figma itself. `Open source` In [Design to Code](topics/design-to-code.md).
+- [Figma Console MCP (Southleft)](https://github.com/southleft/figma-console-mcp) - Your design system as an API: connect AI to Figma to extract, create and debug components, variables and styles. `Open source` In [Design to Code](topics/design-to-code.md).
+- [Feega](https://feega.app/) - Edit your running web app like in Figma and Feega writes each change to your code. Built for Claude Code, Cursor and Codex users. `Open source` In [Design to Code](topics/design-to-code.md).
+- [DiceBear](https://www.dicebear.com/) - Avatar library with dozens of styles: generate placeholder avatars from any seed via API, JS library or Figma plugin. `Open source` In [Icons, Illustrations and Graphics](topics/icons-and-graphics.md).
+- [designlang](https://www.designlang.app/) - Free animated React components, interface motions and UI sounds installed with one shadcn command, plus a CLI that extracts a design system and DTCG tokens from any website. `Open source` In [Design to Code](topics/design-to-code.md).
+- [DESIGN.md and SKILL.md plugin (Bergside)](https://github.com/bergside/design-md-figma) - Figma plugin that reads local styles and writes DESIGN.md and SKILL.md files for AI coding tools. `Open source` In [Design Systems](topics/design-systems.md).
+- [Design Tokens plugin (Lukas Oppermann)](https://github.com/lukasoppermann/design-tokens) - Figma plugin that exports variables and styles as JSON in a Style Dictionary compatible format. `Open source` In [Design Systems](topics/design-systems.md).
+- [Design System Ops (Murphy Trueman)](https://www.designsystemops.com/) - Claude Code skill pack for design systems work: token audits, component documentation, drift detection and governance. `Open source` In [Design Systems](topics/design-systems.md).
+- [Create Figma Plugin](https://yuanqing.github.io/create-figma-plugin/) - Toolkit for building Figma plugins and widgets: project scaffold, build tool and a UI component library that matches Figma. `Open source` In [Design to Code](topics/design-to-code.md).
+- [Craft (Diego Fernandes)](https://github.com/diego3g/craft) - Design skills for agents: /craft-setup writes your design brief, /craft designs screens with every state. `Open source` In [Claude Skills and Awesome Lists](topics/awesome-lists.md).
+- [Coolicons](https://coolicons.cool/) - 2,000+ icons in five styles with sharp or rounded corners, for code and Figma. `Free` In [Icons, Illustrations and Graphics](topics/icons-and-graphics.md).
+- [Awesome AI Tools for UI](https://github.com/maxbogo/awesome-ai-tools-for-ui) - Curated list of AI tools for building interfaces and UX work. `Free` In [Claude Skills and Awesome Lists](topics/awesome-lists.md).
+- [400 Free Design Resources](https://github.com/noahelhadedy/400-free-design-resources) - Running list of free fonts, icons, illustrations, mockups, UI kits, colour tools and stock media. `Free` In [Claude Skills and Awesome Lists](topics/awesome-lists.md).
+
 ## 2026-12-24
 
 - [21st](https://21st.dev/) - Inspiration library (13,000+ app screens, landing pages, launch videos, effects, icons, themes) plus 10,000+ React components. Save what you like as your Taste; your agent in Claude Code, Codex, Cursor or VS Code designs from it on a canvas, and Design Bug Bot checks changes against it. `Freemium` In [Design to Code](topics/design-to-code.md).

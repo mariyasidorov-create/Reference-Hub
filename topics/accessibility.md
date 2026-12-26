@@ -2,12 +2,12 @@
 title: Accessibility and Inclusive Design
 aliases: [доступность, инклюзивность, a11y, WCAG]
 tags: [accessibility, inclusive-design, wcag]
-entries: 26
+entries: 28
 ---
 
 # Accessibility and Inclusive Design
 
-![links: 26](https://img.shields.io/badge/links-26-24292f) ![2 new](https://img.shields.io/badge/-2%20new-c2410c) ![Free: 24](https://img.shields.io/badge/Free-24-2f6f5e) ![Freemium: 1](https://img.shields.io/badge/Freemium-1-3b6ea8) ![Open source: 1](https://img.shields.io/badge/Open%20source-1-5b4b8a)
+![links: 28](https://img.shields.io/badge/links-28-24292f) ![4 new](https://img.shields.io/badge/-4%20new-c2410c) ![Free: 24](https://img.shields.io/badge/Free-24-2f6f5e) ![Freemium: 1](https://img.shields.io/badge/Freemium-1-3b6ea8) ![Open source: 3](https://img.shields.io/badge/Open%20source-3-5b4b8a)
 
 WCAG guides, accessible patterns and Figma plugins.
 
@@ -40,6 +40,8 @@ Related: [Forms](forms.md) · [Design Systems](design-systems.md) · [Mobile Des
 - [Contrast](https://www.figma.com/community/plugin/748533339900865323) - Quick WCAG contrast checks. `Free`
 - [Contrast Grid](https://www.figma.com/community/plugin/993414361395505148/contrast-grid) - Contrast matrix for a whole palette. `Free`
 - [Adee Comprehensive Accessibility Tool](https://www.figma.com/community/plugin/931280467863251825) - Contrast, text size and colour-blindness simulation. `Free`
+- [Include (eBay)](https://include.ebaydesign.tech/) - Figma plugin for writing accessibility annotations: landmarks, headings, focus order and alt text for engineers. *Free, open source.* `Open source` `New`
+- [Polychrom (Evil Martians)](https://github.com/evilmartians/figma-polychrom) - Figma plugin that shows APCA contrast and font size recommendations for every text layer in a selection. *Free, open source.* `Open source` `New`
 
 ## Data
 

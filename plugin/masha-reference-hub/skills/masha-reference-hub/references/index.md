@@ -8,20 +8,20 @@ One line per topic file in this folder: file, title, what it covers, number of l
 - `ui-patterns.md`: UI Patterns and Real Products. Libraries of screens, flows and patterns from shipped products. 16 links. Also: UI-паттерны, паттерны интерфейсов.
 - `web-galleries.md`: Web Galleries. Curated galleries of websites, landing pages and single page sections. 77 links. Also: галереи сайтов, веб-референсы.
 - `images-and-moodboards.md`: Images and Moodboards. Moodboard tools, logo archives, shapes and backgrounds. 23 links. Also: мудборды, картинки.
-- `color.md`: Color. Palette generators and colour tools. 8 links. Also: цвет, палитры.
+- `color.md`: Color. Palette generators and colour tools. 10 links. Also: цвет, палитры.
 - `typography.md`: Typography and Type Foundries. Type in use, free typefaces and independent Cyrillic and Latin foundries. 56 links. Also: типографика, шрифты, fonts.
 - `motion.md`: Motion and Micro-interactions. References for interface motion, delightful details and motion design tools. 56 links. Also: моушн, анимация, animation.
-- `icons-and-graphics.md`: Icons, Illustrations and Graphics. Icon sets, illustration generators and graphic effects. 30 links. Also: иконки, иллюстрации, icons.
+- `icons-and-graphics.md`: Icons, Illustrations and Graphics. Icon sets, illustration generators and graphic effects. 37 links. Also: иконки, иллюстрации, icons.
 
 ## Code and Tools
 
-- `design-systems.md`: Design Systems. Corporate design systems, their motion guidelines, official Figma kits and tools for documenting systems. 277 links. Also: дизайн-системы, киты Figma.
-- `component-libraries.md`: Component Libraries. Copy-paste component libraries for React, Tailwind, shadcn and SwiftUI. 91 links. Also: библиотеки компонентов, UI-киты.
-- `design-to-code.md`: Design to Code. Figma Summer School Designer to Builder materials, Figma's official files, MCP and agent tools. 81 links. Also: дизайн в код, Figma MCP, вайбкодинг.
-- `handoff.md`: Developer Handoff. Tools for handing designs to engineering. 22 links. Also: хендофф, передача в разработку, dev handoff.
+- `design-systems.md`: Design Systems. Corporate design systems, their motion guidelines, official Figma kits and tools for documenting systems. 286 links. Also: дизайн-системы, киты Figma.
+- `component-libraries.md`: Component Libraries. Copy-paste component libraries for React, Tailwind, shadcn and SwiftUI. 93 links. Also: библиотеки компонентов, UI-киты.
+- `design-to-code.md`: Design to Code. Figma Summer School Designer to Builder materials, Figma's official files, MCP and agent tools. 94 links. Also: дизайн в код, Figma MCP, вайбкодинг.
+- `handoff.md`: Developer Handoff. Tools for handing designs to engineering. 24 links. Also: хендофф, передача в разработку, dev handoff.
 - `tools.md`: Tools. Mockups, inspiration and tools for branding, photo, AI and video. 50 links. Also: инструменты.
 - `ai-and-creative-tech.md`: AI and Creative Technology. AI tools, generative art, 3D and creative coding. 53 links. Also: AI, ИИ, 3D, креативный код.
-- `awesome-lists.md`: Claude Skills and Awesome Lists. Skills for AI agents and other curated design lists on GitHub. 53 links. Also: скиллы, awesome-списки.
+- `awesome-lists.md`: Claude Skills and Awesome Lists. Skills for AI agents and other curated design lists on GitHub. 59 links. Also: скиллы, awesome-списки.
 
 ## UX
 
@@ -39,7 +39,7 @@ One line per topic file in this folder: file, title, what it covers, number of l
 - `tables-and-dashboards.md`: Tables and Dashboards. Data table and dashboard design. 4 links. Also: таблицы, дашборды, data tables.
 - `data-visualization.md`: Data Visualization. Chart inspiration, history and guidelines. 8 links. Also: визуализация данных, графики, dataviz.
 - `mobile-design.md`: Mobile Design. Platform guidelines and mobile UI galleries. 12 links. Also: мобильный дизайн, iOS, Android.
-- `accessibility.md`: Accessibility and Inclusive Design. WCAG guides, accessible patterns and Figma plugins. 26 links. Also: доступность, инклюзивность, a11y, WCAG.
+- `accessibility.md`: Accessibility and Inclusive Design. WCAG guides, accessible patterns and Figma plugins. 28 links. Also: доступность, инклюзивность, a11y, WCAG.
 - `ecommerce.md`: E-commerce. Research, patterns and history of online shopping. 20 links. Also: e-commerce, магазины, интернет-магазины, электронная коммерция, ритейл.
 - `email-design.md`: Email Design. Email inspiration and newsletter tools. 11 links. Also: письма, email, рассылки, newsletters.
 - `writing.md`: Writing and UX Writing. Content style guides and writing for interfaces. 14 links. Also: тексты, UX-writing, микрокопи, microcopy.

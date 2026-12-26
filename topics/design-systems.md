@@ -2,12 +2,12 @@
 title: Design Systems
 aliases: [дизайн-системы, киты Figma]
 tags: [design-systems, motion, figma]
-entries: 277
+entries: 286
 ---
 
 # Design Systems
 
-![links: 277](https://img.shields.io/badge/links-277-24292f) ![4 new](https://img.shields.io/badge/-4%20new-c2410c) ![Free: 264](https://img.shields.io/badge/Free-264-2f6f5e) ![Freemium: 7](https://img.shields.io/badge/Freemium-7-3b6ea8) ![Paid: 5](https://img.shields.io/badge/Paid-5-8a5a2b) ![Open source: 1](https://img.shields.io/badge/Open%20source-1-5b4b8a)
+![links: 286](https://img.shields.io/badge/links-286-24292f) ![13 new](https://img.shields.io/badge/-13%20new-c2410c) ![Free: 264](https://img.shields.io/badge/Free-264-2f6f5e) ![Freemium: 8](https://img.shields.io/badge/Freemium-8-3b6ea8) ![Paid: 5](https://img.shields.io/badge/Paid-5-8a5a2b) ![Open source: 9](https://img.shields.io/badge/Open%20source-9-5b4b8a)
 
 Corporate design systems, their motion guidelines, official Figma kits and tools for documenting systems.
 
@@ -238,6 +238,8 @@ Related: [Component Libraries](component-libraries.md) · [Design to Code](desig
 - [Best Practices for Design System Naming Conventions (InVision)](https://www.invisionapp.com/inside-design/naming-conventions/) - Naming guidance. `Free`
 - [Naming Components (Marta Conde)](https://medium.com/@MartaCondeDesign/naming-components-31c3180a50fd) - How to name components clearly. `Free`
 - [Delicious Design System Docs (Figmayo)](https://www.figmayo.com/) - Templates and examples for design-system documentation. `Freemium`
+- [uSpec](https://uspec.design/) - Generates a component contract and implementation guide from your AI agent, then renders it into Figma as annotation frames. *Free, open source.* `Open source` `New`
+- [Storybook Designs addon](https://storybookjs.github.io/addon-designs/) - Storybook addon that embeds the matching Figma frame, website or image next to each story. *Free, open source.* `Open source` `New`
 
 ## Design Tokens and Variables
 
@@ -267,6 +269,11 @@ Related: [Component Libraries](component-libraries.md) · [Design to Code](desig
 - [Design Token Taxonomy Map (Miro)](https://miro.com/miroverse/design-token-taxonomy-map/) - Miro template for mapping token taxonomy. `Free`
 - [Token Hunter Game](https://tokens-game.vercel.app/) - Game for practising token naming. `Free`
 - [Design Tokens Visualizer](https://design-tokens-visualizer.vercel.app/) - Visualise token relationships. `Free`
+- [Tokens Studio for Figma](https://github.com/tokens-studio/figma-plugin) - Source of the Tokens Studio plugin: manage design tokens in Figma and sync them with GitHub, GitLab and other storage. `Freemium` `New`
+- [Design Tokens plugin (Lukas Oppermann)](https://github.com/lukasoppermann/design-tokens) - Figma plugin that exports variables and styles as JSON in a Style Dictionary compatible format. *Free, open source.* `Open source` `New`
+- [Figmagic](https://github.com/mikaelvesavuori/figmagic) - Generates design tokens, exports graphics and extracts components from Figma into code, built for automated pipelines. *Free, open source.* `Open source` `New`
+- [Variables Import (Microsoft)](https://github.com/microsoft/figma-variables-import) - Figma plugin that imports design tokens from JSON into Figma variables. *Free, open source.* `Open source` `New`
+- [TokensBrücke](https://github.com/tokens-bruecke/figma-plugin) - Figma plugin that converts Figma variables into design tokens JSON and can push it to a repository. *Free, open source.* `Open source` `New`
 
 ## Components, Color, Content and Motion
 
@@ -356,6 +363,8 @@ Related: [Component Libraries](component-libraries.md) · [Design to Code](desig
 - [BELLA (Elleta McDaniel)](https://elleta.design/design-system) - Open design system that runs its author's site, with how it is made, who decides, where AI helps and the gate that stops drift from shipping. Builds on TJ Pitre's context-based design systems. Recommended by Vitaly Friedman. `Free` `New`
 - [Design System Tactics](https://www.designsystemtactics.com/tactics) - Actionable tactics for every stage of a design system, from alignment workshops and governance to tokens and AI. `Free` `New`
 - [Building An AI-Ready Design System Library (Christine Vallaure)](https://christinevallaure.substack.com/p/building-an-ai-ready-design-system) - Hands-on guide to a design system that starts in code and syncs to Figma with MCP. `Free` `New`
+- [Design System Ops (Murphy Trueman)](https://www.designsystemops.com/) - Claude Code skill pack for design systems work: token audits, component documentation, drift detection and governance. *Free, open source.* `Open source` `New`
+- [DESIGN.md and SKILL.md plugin (Bergside)](https://github.com/bergside/design-md-figma) - Figma plugin that reads local styles and writes DESIGN.md and SKILL.md files for AI coding tools. *Free, open source.* `Open source` `New`
 
 ## Surveys and Reports
 

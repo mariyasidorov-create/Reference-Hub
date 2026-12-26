@@ -110,3 +110,5 @@ Copy-paste component libraries for React, Tailwind, shadcn and SwiftUI.
 - [Lenis](https://lenis.darkroom.engineering/) - Smooth scroll library used by award-winning sites. Access: Free.
 - [Barba.js](https://barba.js.org/) - Page transitions library. Access: Free.
 - [Blossom Carousel](https://blossom-carousel.com/) - Carousel that adds dragging on top of native scrolling. Found via Sidebar. Access: Free.
+- [Flowbite](https://flowbite.com/) - Open source Tailwind CSS component library with a matching Figma design system. Access: Freemium. New.
+- [Reshaped](https://reshaped.so/) - Accessible React and Figma component library for building products or starting your own design system. Access: Freemium. New.

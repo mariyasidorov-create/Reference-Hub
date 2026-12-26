@@ -2,12 +2,12 @@
 title: Component Libraries
 aliases: [библиотеки компонентов, UI-киты]
 tags: [code, components, react, swiftui]
-entries: 91
+entries: 93
 ---
 
 # Component Libraries
 
-![links: 91](https://img.shields.io/badge/links-91-24292f) ![15 new](https://img.shields.io/badge/-15%20new-c2410c) ![Free: 55](https://img.shields.io/badge/Free-55-2f6f5e) ![Freemium: 16](https://img.shields.io/badge/Freemium-16-3b6ea8) ![Paid: 7](https://img.shields.io/badge/Paid-7-8a5a2b) ![Open source: 13](https://img.shields.io/badge/Open%20source-13-5b4b8a)
+![links: 93](https://img.shields.io/badge/links-93-24292f) ![17 new](https://img.shields.io/badge/-17%20new-c2410c) ![Free: 55](https://img.shields.io/badge/Free-55-2f6f5e) ![Freemium: 18](https://img.shields.io/badge/Freemium-18-3b6ea8) ![Paid: 7](https://img.shields.io/badge/Paid-7-8a5a2b) ![Open source: 13](https://img.shields.io/badge/Open%20source-13-5b4b8a)
 
 Copy-paste component libraries for React, Tailwind, shadcn and SwiftUI.
 
@@ -132,3 +132,5 @@ Related: [Motion and Micro-interactions](motion.md) · [UI Patterns and Real Pro
 - [Lenis](https://lenis.darkroom.engineering/) - Smooth scroll library used by award-winning sites. `Free`
 - [Barba.js](https://barba.js.org/) - Page transitions library. `Free`
 - [Blossom Carousel](https://blossom-carousel.com/) - Carousel that adds dragging on top of native scrolling. Found via Sidebar. `Free`
+- [Flowbite](https://flowbite.com/) - Open source Tailwind CSS component library with a matching Figma design system. `Freemium` `New`
+- [Reshaped](https://reshaped.so/) - Accessible React and Figma component library for building products or starting your own design system. `Freemium` `New`

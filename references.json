@@ -1,6 +1,6 @@
 {
  "license": "CC0-1.0",
- "count": 2043,
+ "count": 2086,
  "references": [
   {
    "topic": "ui-patterns",
@@ -1221,6 +1221,26 @@
    "access": "Free",
    "tag": "Free",
    "added": "2026-11-23"
+  },
+  {
+   "topic": "color",
+   "section": "Color Tools",
+   "name": "OkColor",
+   "url": "https://github.com/dokozero/okcolor",
+   "description": "Figma plugin for picking colour in OkLCH and OkHSL with APCA and WCAG contrast checks.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "color",
+   "section": "Color Tools",
+   "name": "WebGradients",
+   "url": "https://webgradients.com/",
+   "description": "180 free linear gradients as CSS, Figma, Sketch and PSD files, plus a JSON dataset.",
+   "access": "Free",
+   "tag": "Free",
+   "added": "2026-12-26"
   },
   {
    "topic": "color",
@@ -3383,6 +3403,26 @@
    "added": "2026-11-20"
   },
   {
+   "topic": "component-libraries",
+   "section": "Web Toolkits",
+   "name": "Flowbite",
+   "url": "https://flowbite.com/",
+   "description": "Open source Tailwind CSS component library with a matching Figma design system.",
+   "access": "Freemium",
+   "tag": "Freemium",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "component-libraries",
+   "section": "Web Toolkits",
+   "name": "Reshaped",
+   "url": "https://reshaped.so/",
+   "description": "Accessible React and Figma component library for building products or starting your own design system.",
+   "access": "Freemium",
+   "tag": "Freemium",
+   "added": "2026-12-26"
+  },
+  {
    "topic": "photo-archives",
    "section": "Stock Photos",
    "name": "Unsplash",
@@ -5214,6 +5254,46 @@
   },
   {
    "topic": "awesome-lists",
+   "section": "Claude Skills",
+   "name": "UX/UI Agent Skills (plugin87)",
+   "url": "https://plugin87.github.io/ux-ui-agent-skills/",
+   "description": "Design system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 checks and component specs.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "awesome-lists",
+   "section": "Claude Skills",
+   "name": "Craft (Diego Fernandes)",
+   "url": "https://github.com/diego3g/craft",
+   "description": "Design skills for agents: /craft-setup writes your design brief, /craft designs screens with every state.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "awesome-lists",
+   "section": "Claude Skills",
+   "name": "Refero Skill",
+   "url": "https://github.com/referodesign/refero_skill",
+   "description": "Research-first design skill: the agent looks at 150,000+ real app screens and flows through the Refero MCP before it designs.",
+   "access": "Free skill, Refero account",
+   "tag": "Free",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "awesome-lists",
+   "section": "Claude Skills",
+   "name": "Sleek agent skill",
+   "url": "https://sleek.design/agents",
+   "description": "Lets Claude Code, Cursor or Codex design mobile app screens in Sleek through its API.",
+   "access": "Freemium",
+   "tag": "Freemium",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "awesome-lists",
    "section": "Design Lists on GitHub",
    "name": "awesome-design-systems (alexpate)",
    "url": "https://github.com/alexpate/awesome-design-systems",
@@ -5391,6 +5471,26 @@
    "access": "Free",
    "tag": "Free",
    "added": "2026-11-20"
+  },
+  {
+   "topic": "awesome-lists",
+   "section": "Design Lists on GitHub",
+   "name": "Awesome AI Tools for UI",
+   "url": "https://github.com/maxbogo/awesome-ai-tools-for-ui",
+   "description": "Curated list of AI tools for building interfaces and UX work.",
+   "access": "Free",
+   "tag": "Free",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "awesome-lists",
+   "section": "Design Lists on GitHub",
+   "name": "400 Free Design Resources",
+   "url": "https://github.com/noahelhadedy/400-free-design-resources",
+   "description": "Running list of free fonts, icons, illustrations, mockups, UI kits, colour tools and stock media.",
+   "access": "Free",
+   "tag": "Free",
+   "added": "2026-12-26"
   },
   {
    "topic": "icons-and-graphics",
@@ -5574,6 +5674,16 @@
   },
   {
    "topic": "icons-and-graphics",
+   "section": "Icons, Illustrations and Graphics",
+   "name": "DiceBear",
+   "url": "https://www.dicebear.com/",
+   "description": "Avatar library with dozens of styles: generate placeholder avatars from any seed via API, JS library or Figma plugin.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "icons-and-graphics",
    "section": "Icons",
    "name": "Noun Project",
    "url": "https://thenounproject.com/",
@@ -5671,6 +5781,66 @@
    "access": "Freemium",
    "tag": "Freemium",
    "added": "2026-11-20"
+  },
+  {
+   "topic": "icons-and-graphics",
+   "section": "Icons",
+   "name": "Iconoir",
+   "url": "https://iconoir.com/",
+   "description": "1,383 open source SVG icons with solid variants, for React, React Native, Vue, Flutter and Figma.",
+   "access": "Free, open source (MIT)",
+   "tag": "Open source",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "icons-and-graphics",
+   "section": "Icons",
+   "name": "Coolicons",
+   "url": "https://coolicons.cool/",
+   "description": "2,000+ icons in five styles with sharp or rounded corners, for code and Figma.",
+   "access": "Free",
+   "tag": "Free",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "icons-and-graphics",
+   "section": "Icons",
+   "name": "Keyline Icons",
+   "url": "https://keylineicons.com/",
+   "description": "2,819 MIT icons in stroke, two-tone, duotone and fill, rounded or sharp, on one 24 px grid.",
+   "access": "Free, open source (MIT)",
+   "tag": "Open source",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "icons-and-graphics",
+   "section": "Icons",
+   "name": "Solar Icons",
+   "url": "https://solar-icons.dev/",
+   "description": "1,576 SVG icons in six styles, maintained and extended, for JS, Flutter, Figma and more.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "icons-and-graphics",
+   "section": "Icons",
+   "name": "Meteocons",
+   "url": "https://meteocons.com/",
+   "description": "Hand-crafted animated weather icons in several styles, as SVG, Lottie and Figma.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "icons-and-graphics",
+   "section": "Icons",
+   "name": "Square Flags",
+   "url": "https://kapowaz.github.io/square-flags/",
+   "description": "400+ minimalist square SVG flags of countries, states and languages.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
   },
   {
    "topic": "icons-and-graphics",
@@ -15134,6 +15304,26 @@
   },
   {
    "topic": "design-systems",
+   "section": "Documentation and Naming",
+   "name": "uSpec",
+   "url": "https://uspec.design/",
+   "description": "Generates a component contract and implementation guide from your AI agent, then renders it into Figma as annotation frames.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "design-systems",
+   "section": "Documentation and Naming",
+   "name": "Storybook Designs addon",
+   "url": "https://storybookjs.github.io/addon-designs/",
+   "description": "Storybook addon that embeds the matching Figma frame, website or image next to each story.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "design-systems",
    "section": "Design Tokens and Variables",
    "name": "Naming Tokens in Design Systems (Nathan Curtis)",
    "url": "https://medium.com/eightshapes-llc/naming-tokens-in-design-systems-9e86c7444676",
@@ -15391,6 +15581,56 @@
    "access": "Free",
    "tag": "Free",
    "added": "2026-11-20"
+  },
+  {
+   "topic": "design-systems",
+   "section": "Design Tokens and Variables",
+   "name": "Tokens Studio for Figma",
+   "url": "https://github.com/tokens-studio/figma-plugin",
+   "description": "Source of the Tokens Studio plugin: manage design tokens in Figma and sync them with GitHub, GitLab and other storage.",
+   "access": "Freemium",
+   "tag": "Freemium",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "design-systems",
+   "section": "Design Tokens and Variables",
+   "name": "Design Tokens plugin (Lukas Oppermann)",
+   "url": "https://github.com/lukasoppermann/design-tokens",
+   "description": "Figma plugin that exports variables and styles as JSON in a Style Dictionary compatible format.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "design-systems",
+   "section": "Design Tokens and Variables",
+   "name": "Figmagic",
+   "url": "https://github.com/mikaelvesavuori/figmagic",
+   "description": "Generates design tokens, exports graphics and extracts components from Figma into code, built for automated pipelines.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "design-systems",
+   "section": "Design Tokens and Variables",
+   "name": "Variables Import (Microsoft)",
+   "url": "https://github.com/microsoft/figma-variables-import",
+   "description": "Figma plugin that imports design tokens from JSON into Figma variables.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "design-systems",
+   "section": "Design Tokens and Variables",
+   "name": "TokensBrücke",
+   "url": "https://github.com/tokens-bruecke/figma-plugin",
+   "description": "Figma plugin that converts Figma variables into design tokens JSON and can push it to a repository.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
   },
   {
    "topic": "design-systems",
@@ -16164,6 +16404,26 @@
   },
   {
    "topic": "design-systems",
+   "section": "AI Readiness and Agents",
+   "name": "Design System Ops (Murphy Trueman)",
+   "url": "https://www.designsystemops.com/",
+   "description": "Claude Code skill pack for design systems work: token audits, component documentation, drift detection and governance.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "design-systems",
+   "section": "AI Readiness and Agents",
+   "name": "DESIGN.md and SKILL.md plugin (Bergside)",
+   "url": "https://github.com/bergside/design-md-figma",
+   "description": "Figma plugin that reads local styles and writes DESIGN.md and SKILL.md files for AI coding tools.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "design-systems",
    "section": "Surveys and Reports",
    "name": "Sparkbox Design Systems Survey 2022",
    "url": "https://designsystemsurvey.seesparkbox.com/2022/",
@@ -16734,6 +16994,36 @@
   },
   {
    "topic": "design-to-code",
+   "section": "Vibe Coding and App Builders",
+   "name": "Onlook",
+   "url": "https://onlook.com/",
+   "description": "Local-first visual editor for designers working in code: build, style and edit a React app like a design file.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "design-to-code",
+   "section": "Vibe Coding and App Builders",
+   "name": "Feega",
+   "url": "https://feega.app/",
+   "description": "Edit your running web app like in Figma and Feega writes each change to your code. Built for Claude Code, Cursor and Codex users.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "design-to-code",
+   "section": "Vibe Coding and App Builders",
+   "name": "designlang",
+   "url": "https://www.designlang.app/",
+   "description": "Free animated React components, interface motions and UI sounds installed with one shadcn command, plus a CLI that extracts a design system and DTCG tokens from any website.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "design-to-code",
    "section": "Backend for Designers",
    "name": "Supabase",
    "url": "https://supabase.com/",
@@ -17001,6 +17291,106 @@
    "access": "Freemium",
    "tag": "Freemium",
    "added": "2026-12-15"
+  },
+  {
+   "topic": "design-to-code",
+   "section": "Front-End Stack and MCP",
+   "name": "Framelink Figma MCP",
+   "url": "https://github.com/GLips/Figma-Context-MCP",
+   "description": "MCP server that gives coding agents such as Cursor and Claude Code the layout data of a Figma frame, so they build from the real design instead of a screenshot.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "design-to-code",
+   "section": "Front-End Stack and MCP",
+   "name": "Talk to Figma MCP (Grab)",
+   "url": "https://github.com/grab/cursor-talk-to-figma-mcp",
+   "description": "MCP server and Figma plugin that let an agent in Cursor, Claude Code or Codex read and change the open Figma file.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "design-to-code",
+   "section": "Front-End Stack and MCP",
+   "name": "Figma Console MCP (Southleft)",
+   "url": "https://github.com/southleft/figma-console-mcp",
+   "description": "Your design system as an API: connect AI to Figma to extract, create and debug components, variables and styles.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "design-to-code",
+   "section": "Front-End Stack and MCP",
+   "name": "Figwright",
+   "url": "https://github.com/awdr74100/figwright",
+   "description": "Two-way Figma MCP server: turns designs into framework-aware code and pushes code back to the canvas.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "design-to-code",
+   "section": "Front-End Stack and MCP",
+   "name": "figma-use",
+   "url": "https://github.com/dannote/figma-use",
+   "description": "Command-line control of Figma with full read and write access for AI agents: shapes, text, components and more.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "design-to-code",
+   "section": "Front-End Stack and MCP",
+   "name": "FigmaToCode",
+   "url": "https://github.com/bernaferrari/FigmaToCode",
+   "description": "Figma plugin that generates responsive HTML, Tailwind, Flutter and SwiftUI from a selection.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "design-to-code",
+   "section": "Building Figma Plugins",
+   "name": "Figma Plugin Samples",
+   "url": "https://github.com/figma/plugin-samples",
+   "description": "Figma's official sample plugins, a starting point for each part of the Plugin API.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "design-to-code",
+   "section": "Building Figma Plugins",
+   "name": "Create Figma Plugin",
+   "url": "https://yuanqing.github.io/create-figma-plugin/",
+   "description": "Toolkit for building Figma plugins and widgets: project scaffold, build tool and a UI component library that matches Figma.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "design-to-code",
+   "section": "Building Figma Plugins",
+   "name": "Plugma",
+   "url": "https://plugma.dev/",
+   "description": "All-in-one setup for developing and bundling Figma plugins with Vite, live reload in the browser and release commands.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "design-to-code",
+   "section": "Building Figma Plugins",
+   "name": "Figma Kit",
+   "url": "https://github.com/tigranpetrossian/figma-kit",
+   "description": "React components for Figma plugin interfaces that look and behave like Figma itself.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
   },
   {
    "topic": "research-and-testing",
@@ -18094,6 +18484,26 @@
   },
   {
    "topic": "accessibility",
+   "section": "Figma Plugins",
+   "name": "Include (eBay)",
+   "url": "https://include.ebaydesign.tech/",
+   "description": "Figma plugin for writing accessibility annotations: landmarks, headings, focus order and alt text for engineers.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "accessibility",
+   "section": "Figma Plugins",
+   "name": "Polychrom (Evil Martians)",
+   "url": "https://github.com/evilmartians/figma-polychrom",
+   "description": "Figma plugin that shows APCA contrast and font size recommendations for every text layer in a selection.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "accessibility",
    "section": "Data",
    "name": "StatCounter: Mobile Screen Resolutions",
    "url": "https://gs.statcounter.com/screen-resolution-stats/mobile-tablet/worldwide",
@@ -18261,6 +18671,26 @@
    "access": "Free",
    "tag": "Free",
    "added": "2026-11-20"
+  },
+  {
+   "topic": "handoff",
+   "section": "Handoff",
+   "name": "Handoff (Convertiv)",
+   "url": "https://www.handoff.com/docs",
+   "description": "Open source design system runtime: turns tokens, components, patterns and pages into documentation people and coding agents can read.",
+   "access": "Free, open source",
+   "tag": "Open source",
+   "added": "2026-12-26"
+  },
+  {
+   "topic": "handoff",
+   "section": "Handoff",
+   "name": "GitHub Annotation Toolkit",
+   "url": "https://github.com/github/annotation-toolkit",
+   "description": "GitHub's Figma library of annotation components for documenting accessibility and behaviour before handoff.",
+   "access": "Free Figma Community file",
+   "tag": "Free",
+   "added": "2026-12-26"
   },
   {
    "topic": "handoff",

@@ -1,10 +1,10 @@
 # Awesome Design References [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-![links: 2043](https://img.shields.io/badge/links-2043-24292f) ![topics: 50](https://img.shields.io/badge/topics-50-24292f) ![new this month: 121](https://img.shields.io/badge/new%20this%20month-121-c2410c) [![licence: CC0](https://img.shields.io/badge/licence-CC0-555555)](LICENSE) ![Claude: plugin](https://img.shields.io/badge/Claude-plugin-d97757) ![Obsidian: vault](https://img.shields.io/badge/Obsidian-vault-7c3aed) [![site: GitHub Pages](https://img.shields.io/badge/site-GitHub%20Pages-0969da)](https://mariyasidorov-create.github.io/Reference-Hub/)
+![links: 2086](https://img.shields.io/badge/links-2086-24292f) ![topics: 50](https://img.shields.io/badge/topics-50-24292f) ![new this month: 164](https://img.shields.io/badge/new%20this%20month-164-c2410c) [![licence: CC0](https://img.shields.io/badge/licence-CC0-555555)](LICENSE) ![Claude: plugin](https://img.shields.io/badge/Claude-plugin-d97757) ![Obsidian: vault](https://img.shields.io/badge/Obsidian-vault-7c3aed) [![site: GitHub Pages](https://img.shields.io/badge/site-GitHub%20Pages-0969da)](https://mariyasidorov-create.github.io/Reference-Hub/)
 
 Curated references and learning material for product and graphic designers: interface patterns, galleries, type, motion, design systems, design to code, UX research and writing, product management and metrics, art and graphic design history, archives, museums, design schools and regions.
 
-The list holds 2043 checked links in 50 topic files. Every topic file links to related topics, so the folder also works as an Obsidian vault with a connected graph.
+The list holds 2086 checked links in 50 topic files. Every topic file links to related topics, so the folder also works as an Obsidian vault with a connected graph.
 
 ## Contents
 
@@ -23,28 +23,28 @@ The list holds 2043 checked links in 50 topic files. Every topic file links to r
 
 ## Visual References
 
-![topics: 8](https://img.shields.io/badge/topics-8-24292f) ![links: 322](https://img.shields.io/badge/links-322-24292f) ![15 new](https://img.shields.io/badge/-15%20new-c2410c) ![Free: 192](https://img.shields.io/badge/Free-192-2f6f5e) ![Freemium: 29](https://img.shields.io/badge/Freemium-29-3b6ea8) ![Paid: 34](https://img.shields.io/badge/Paid-34-8a5a2b) ![Open source: 24](https://img.shields.io/badge/Open%20source-24-5b4b8a) ![Book: 3](https://img.shields.io/badge/Book-3-7c3a5c) ![View only: 40](https://img.shields.io/badge/View%20only-40-6b7280)
+![topics: 8](https://img.shields.io/badge/topics-8-24292f) ![links: 331](https://img.shields.io/badge/links-331-24292f) ![24 new](https://img.shields.io/badge/-24%20new-c2410c) ![Free: 194](https://img.shields.io/badge/Free-194-2f6f5e) ![Freemium: 29](https://img.shields.io/badge/Freemium-29-3b6ea8) ![Paid: 34](https://img.shields.io/badge/Paid-34-8a5a2b) ![Open source: 31](https://img.shields.io/badge/Open%20source-31-5b4b8a) ![Book: 3](https://img.shields.io/badge/Book-3-7c3a5c) ![View only: 40](https://img.shields.io/badge/View%20only-40-6b7280)
 
 - [Branding and Identity](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/branding.md) - Established brand agencies in London, New York, Paris and the Netherlands, case-study press, guidelines archives, brand typefaces and books (56 links).
 - [UI Patterns and Real Products](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/ui-patterns.md) - Libraries of screens, flows and patterns from shipped products (16 links).
 - [Web Galleries](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/web-galleries.md) - Curated galleries of websites, landing pages and single page sections (77 links, `2 new`).
 - [Images and Moodboards](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/images-and-moodboards.md) - Moodboard tools, logo archives, shapes and backgrounds (23 links, `9 new`).
-- [Color](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/color.md) - Palette generators and colour tools (8 links).
+- [Color](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/color.md) - Palette generators and colour tools (10 links, `2 new`).
 - [Typography and Type Foundries](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/typography.md) - Type in use, free typefaces and independent Cyrillic and Latin foundries (56 links).
 - [Motion and Micro-interactions](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/motion.md) - References for interface motion, delightful details and motion design tools (56 links, `3 new`).
-- [Icons, Illustrations and Graphics](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/icons-and-graphics.md) - Icon sets, illustration generators and graphic effects (30 links, `1 new`).
+- [Icons, Illustrations and Graphics](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/icons-and-graphics.md) - Icon sets, illustration generators and graphic effects (37 links, `8 new`).
 
 ## Code and Tools
 
-![topics: 7](https://img.shields.io/badge/topics-7-24292f) ![links: 627](https://img.shields.io/badge/links-627-24292f) ![40 new](https://img.shields.io/badge/-40%20new-c2410c) ![Free: 464](https://img.shields.io/badge/Free-464-2f6f5e) ![Freemium: 99](https://img.shields.io/badge/Freemium-99-3b6ea8) ![Paid: 24](https://img.shields.io/badge/Paid-24-8a5a2b) ![Open source: 40](https://img.shields.io/badge/Open%20source-40-5b4b8a)
+![topics: 7](https://img.shields.io/badge/topics-7-24292f) ![links: 659](https://img.shields.io/badge/links-659-24292f) ![72 new](https://img.shields.io/badge/-72%20new-c2410c) ![Free: 468](https://img.shields.io/badge/Free-468-2f6f5e) ![Freemium: 103](https://img.shields.io/badge/Freemium-103-3b6ea8) ![Paid: 24](https://img.shields.io/badge/Paid-24-8a5a2b) ![Open source: 64](https://img.shields.io/badge/Open%20source-64-5b4b8a)
 
-- [Design Systems](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/design-systems.md) - Corporate design systems, their motion guidelines, official Figma kits and tools for documenting systems (277 links, `4 new`).
-- [Component Libraries](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/component-libraries.md) - Copy-paste component libraries for React, Tailwind, shadcn and SwiftUI (91 links, `15 new`).
-- [Design to Code](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/design-to-code.md) - Figma Summer School Designer to Builder materials, Figma's official files, MCP and agent tools (81 links, `8 new`).
-- [Developer Handoff](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/handoff.md) - Tools for handing designs to engineering (22 links).
+- [Design Systems](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/design-systems.md) - Corporate design systems, their motion guidelines, official Figma kits and tools for documenting systems (286 links, `13 new`).
+- [Component Libraries](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/component-libraries.md) - Copy-paste component libraries for React, Tailwind, shadcn and SwiftUI (93 links, `17 new`).
+- [Design to Code](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/design-to-code.md) - Figma Summer School Designer to Builder materials, Figma's official files, MCP and agent tools (94 links, `21 new`).
+- [Developer Handoff](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/handoff.md) - Tools for handing designs to engineering (24 links, `2 new`).
 - [Tools](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/tools.md) - Mockups, inspiration and tools for branding, photo, AI and video (50 links, `3 new`).
 - [AI and Creative Technology](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/ai-and-creative-tech.md) - AI tools, generative art, 3D and creative coding (53 links, `5 new`).
-- [Claude Skills and Awesome Lists](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/awesome-lists.md) - Skills for AI agents and other curated design lists on GitHub (53 links, `5 new`).
+- [Claude Skills and Awesome Lists](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/awesome-lists.md) - Skills for AI agents and other curated design lists on GitHub (59 links, `11 new`).
 
 ## UX
 
@@ -60,13 +60,13 @@ The list holds 2043 checked links in 50 topic files. Every topic file links to r
 
 ## Interface Topics
 
-![topics: 8](https://img.shields.io/badge/topics-8-24292f) ![links: 107](https://img.shields.io/badge/links-107-24292f) ![2 new](https://img.shields.io/badge/-2%20new-c2410c) ![Free: 80](https://img.shields.io/badge/Free-80-2f6f5e) ![Freemium: 10](https://img.shields.io/badge/Freemium-10-3b6ea8) ![Paid: 9](https://img.shields.io/badge/Paid-9-8a5a2b) ![Open source: 1](https://img.shields.io/badge/Open%20source-1-5b4b8a) ![Book: 7](https://img.shields.io/badge/Book-7-7c3a5c)
+![topics: 8](https://img.shields.io/badge/topics-8-24292f) ![links: 109](https://img.shields.io/badge/links-109-24292f) ![4 new](https://img.shields.io/badge/-4%20new-c2410c) ![Free: 80](https://img.shields.io/badge/Free-80-2f6f5e) ![Freemium: 10](https://img.shields.io/badge/Freemium-10-3b6ea8) ![Paid: 9](https://img.shields.io/badge/Paid-9-8a5a2b) ![Open source: 3](https://img.shields.io/badge/Open%20source-3-5b4b8a) ![Book: 7](https://img.shields.io/badge/Book-7-7c3a5c)
 
 - [Forms](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/forms.md) - Form design rules and tools (12 links).
 - [Tables and Dashboards](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/tables-and-dashboards.md) - Data table and dashboard design (4 links).
 - [Data Visualization](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/data-visualization.md) - Chart inspiration, history and guidelines (8 links).
 - [Mobile Design](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/mobile-design.md) - Platform guidelines and mobile UI galleries (12 links).
-- [Accessibility and Inclusive Design](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/accessibility.md) - WCAG guides, accessible patterns and Figma plugins (26 links, `2 new`).
+- [Accessibility and Inclusive Design](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/accessibility.md) - WCAG guides, accessible patterns and Figma plugins (28 links, `4 new`).
 - [E-commerce](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/ecommerce.md) - Research, patterns and history of online shopping (20 links).
 - [Email Design](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/email-design.md) - Email inspiration and newsletter tools (11 links).
 - [Writing and UX Writing](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/writing.md) - Content style guides and writing for interfaces (14 links).
@@ -113,42 +113,42 @@ The list holds 2043 checked links in 50 topic files. Every topic file links to r
 
 ## Recently Added
 
-Links added in the last 30 days, newest first. The 15 latest are here; [recently-added.md](recently-added.md) has all 121.
+Links added in the last 30 days, newest first. The 15 latest are here; [recently-added.md](recently-added.md) has all 164.
 
-- [21st](https://21st.dev/) - `Freemium` Inspiration library (13,000+ app screens, landing pages, launch videos, effects, icons, themes) plus 10,000+ React components. Save what you like as your Taste; your agent in Claude Code, Codex, Cursor or VS Code designs from it on a canvas, and Design Bug Bot checks changes against it.
-- [The Book of Ornamental Alphabets, Ancient and Modern (F. Delamotte, 1859)](https://archive.org/details/bookornamentala00delagoog) - `Public domain` Freeman Delamotte's Victorian sourcebook of ornamental alphabets and initials, scanned on the Internet Archive.
-- [Public Work by Cosmos](https://public.work/) - `Free` Visual search engine for public domain content: 100,000+ copyright-free images from The Met and other collections.
-- [Museo](https://museo.app/) - `Free` Visual search engine for free images from some of the best museums in the world.
-- [Illuminated Initial Letters & Ancient and Modern Alphabets (Internet Archive)](https://archive.org/details/illuminatediniti00unse) - `Public domain` Scanned public domain book of illuminated initials and historic alphabets.
-- [Archive Watch](https://archivewatch.org/) - `Public domain` Streaming-style front end for the Internet Archive's public domain films: features, silent cinema, classic TV, newsreels and animation, free with no account.
-- [Where We Live, and Where We Don't](https://wherewelive.bogachev.fr) - `Free` 3D globe showing that people live on 16% of the world land, and why the rest is empty.
-- [What We Want From Work (Hard Problems)](https://www.hardproblems.com/survey/2026) - `Free` Survey for designers, researchers, writers and product people on how they feel about their careers.
-- [WCAG in Plain English (AAArdvark)](https://aaardvarkaccessibility.com/wcag-plain-english/) - `Free` Plain-language guide to every WCAG success criterion.
-- [ui-feed](https://ui-feed.dev) - `Free` Feed of live interface components and interactions to scroll through and try.
-- [UI Journey Review (Mona Biasia)](https://ui-journey.bymona.dev/) - `Free` Ask your coding agent to show what it built as one pan-and-zoom user flow canvas: real light and dark screenshots, actions, decisions, errors and collapsible branches. No dependencies, no remote requests. Shared by Vitaly Friedman.
-- [The State of AI UX For 2027](https://maven.com/p/0f7450/the-state-of-ai-ux-for-2027) - `Free` Vitaly Friedman's free live session on new AI workflows, patterns and user expectations, 7 January 2027.
-- [The Practical 'Human In The Loop' Framework (Tey Bannerman)](https://teybannerman.com/ai/2025/08/25/human-in-the-loop-framework.html) - `Free` Framework for deciding where people review, approve or steer AI decisions.
-- [The End Of Navel Gazing (Intercom)](https://www.intercom.com/blog/the-end-of-navel-gazing) - `Free` How most companies actually see UX, and why designers should not assume they sit at the centre.
-- [The Elements Of Product Design (Jamie Mill)](https://jamiemill.com/blog/2021-07-10-elements-of-product-design/) - `Free` A look at product design as layers, from strategy to detail.
+- [WebGradients](https://webgradients.com/) - `Free` 180 free linear gradients as CSS, Figma, Sketch and PSD files, plus a JSON dataset.
+- [Variables Import (Microsoft)](https://github.com/microsoft/figma-variables-import) - `Open source` Figma plugin that imports design tokens from JSON into Figma variables.
+- [UX/UI Agent Skills (plugin87)](https://plugin87.github.io/ux-ui-agent-skills/) - `Open source` Design system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 checks and component specs.
+- [uSpec](https://uspec.design/) - `Open source` Generates a component contract and implementation guide from your AI agent, then renders it into Figma as annotation frames.
+- [TokensBrücke](https://github.com/tokens-bruecke/figma-plugin) - `Open source` Figma plugin that converts Figma variables into design tokens JSON and can push it to a repository.
+- [Tokens Studio for Figma](https://github.com/tokens-studio/figma-plugin) - `Freemium` Source of the Tokens Studio plugin: manage design tokens in Figma and sync them with GitHub, GitLab and other storage.
+- [Talk to Figma MCP (Grab)](https://github.com/grab/cursor-talk-to-figma-mcp) - `Open source` MCP server and Figma plugin that let an agent in Cursor, Claude Code or Codex read and change the open Figma file.
+- [Storybook Designs addon](https://storybookjs.github.io/addon-designs/) - `Open source` Storybook addon that embeds the matching Figma frame, website or image next to each story.
+- [Square Flags](https://kapowaz.github.io/square-flags/) - `Open source` 400+ minimalist square SVG flags of countries, states and languages.
+- [Solar Icons](https://solar-icons.dev/) - `Open source` 1,576 SVG icons in six styles, maintained and extended, for JS, Flutter, Figma and more.
+- [Sleek agent skill](https://sleek.design/agents) - `Freemium` Lets Claude Code, Cursor or Codex design mobile app screens in Sleek through its API.
+- [Reshaped](https://reshaped.so/) - `Freemium` Accessible React and Figma component library for building products or starting your own design system.
+- [Refero Skill](https://github.com/referodesign/refero_skill) - `Free` Research-first design skill: the agent looks at 150,000+ real app screens and flows through the Refero MCP before it designs.
+- [Polychrom (Evil Martians)](https://github.com/evilmartians/figma-polychrom) - `Open source` Figma plugin that shows APCA contrast and font size recommendations for every text layer in a selection.
+- [Plugma](https://plugma.dev/) - `Open source` All-in-one setup for developing and bundling Figma plugins with Vite, live reload in the browser and release commands.
 
 ## Tags
 
 Every link carries one access tag, and links added in the last 30 days also carry `New`. The detailed note (for example the price or licence) stays next to the tag where it says more.
 
-![Free: 1285](https://img.shields.io/badge/Free-1285-2f6f5e) ![Freemium: 192](https://img.shields.io/badge/Freemium-192-3b6ea8) ![Paid: 193](https://img.shields.io/badge/Paid-193-8a5a2b) ![Open source: 67](https://img.shields.io/badge/Open%20source-67-5b4b8a) ![Public domain: 33](https://img.shields.io/badge/Public%20domain-33-4d7c0f) ![Open licence: 21](https://img.shields.io/badge/Open%20licence-21-0e7490) ![Book: 100](https://img.shields.io/badge/Book-100-7c3a5c) ![Visit: 100](https://img.shields.io/badge/Visit-100-a16207) ![View only: 52](https://img.shields.io/badge/View%20only-52-6b7280) ![New](https://img.shields.io/badge/-New-c2410c)
+![Free: 1291](https://img.shields.io/badge/Free-1291-2f6f5e) ![Freemium: 196](https://img.shields.io/badge/Freemium-196-3b6ea8) ![Paid: 193](https://img.shields.io/badge/Paid-193-8a5a2b) ![Open source: 100](https://img.shields.io/badge/Open%20source-100-5b4b8a) ![Public domain: 33](https://img.shields.io/badge/Public%20domain-33-4d7c0f) ![Open licence: 21](https://img.shields.io/badge/Open%20licence-21-0e7490) ![Book: 100](https://img.shields.io/badge/Book-100-7c3a5c) ![Visit: 100](https://img.shields.io/badge/Visit-100-a16207) ![View only: 52](https://img.shields.io/badge/View%20only-52-6b7280) ![New](https://img.shields.io/badge/-New-c2410c)
 
 | Tag             | Meaning                                             | Links |
 | --------------- | --------------------------------------------------- | ----- |
-| `Free`          | Free to use, sometimes with an account              | 1285  |
-| `Freemium`      | Free plan or free part, paid upgrade                | 192   |
+| `Free`          | Free to use, sometimes with an account              | 1291  |
+| `Freemium`      | Free plan or free part, paid upgrade                | 196   |
 | `Paid`          | Paid product, course, tuition or shop               | 193   |
-| `Open source`   | Open code or fonts under an open licence            | 67    |
+| `Open source`   | Open code or fonts under an open licence            | 100   |
 | `Public domain` | Public domain or CC0 material                       | 33    |
 | `Open licence`  | Creative Commons or mixed licences, check each item | 21    |
 | `Book`          | A book to buy or borrow                             | 100   |
 | `Visit`         | A place to visit, usually with paid entry           | 100   |
 | `View only`     | Free to look at, not to reuse                       | 52    |
-| `New`           | Added in the last 30 days                           | 121   |
+| `New`           | Added in the last 30 days                           | 164   |
 
 ## Guides
 

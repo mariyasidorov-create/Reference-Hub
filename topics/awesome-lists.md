@@ -2,12 +2,12 @@
 title: Claude Skills and Awesome Lists
 aliases: [скиллы, awesome-списки]
 tags: [ai, skills, github]
-entries: 53
+entries: 59
 ---
 
 # Claude Skills and Awesome Lists
 
-![links: 53](https://img.shields.io/badge/links-53-24292f) ![5 new](https://img.shields.io/badge/-5%20new-c2410c) ![Free: 35](https://img.shields.io/badge/Free-35-2f6f5e) ![Freemium: 2](https://img.shields.io/badge/Freemium-2-3b6ea8) ![Open source: 16](https://img.shields.io/badge/Open%20source-16-5b4b8a)
+![links: 59](https://img.shields.io/badge/links-59-24292f) ![11 new](https://img.shields.io/badge/-11%20new-c2410c) ![Free: 38](https://img.shields.io/badge/Free-38-2f6f5e) ![Freemium: 3](https://img.shields.io/badge/Freemium-3-3b6ea8) ![Open source: 18](https://img.shields.io/badge/Open%20source-18-5b4b8a)
 
 Skills for AI agents and other curated design lists on GitHub.
 
@@ -57,6 +57,10 @@ Related: [Component Libraries](component-libraries.md) · [Tools](tools.md)
 - [Vercel Agent Skills](https://github.com/vercel-labs/agent-skills) - Vercel's official collection of agent skills, including web design guidelines and React performance. *Free, open source.* `Open source` `New`
 - [Appllama Skills](https://github.com/Appllama/appllama-skills) - Agent skills that turn patterns from top-grossing apps into native-quality mobile screens. *Free, open source.* `Open source` `New`
 - [Expo Skills](https://github.com/expo/skills) - Agent skills for building with Expo and Expo Application Services, from the Expo team. *Free, open source.* `Open source` `New`
+- [UX/UI Agent Skills (plugin87)](https://plugin87.github.io/ux-ui-agent-skills/) - Design system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 checks and component specs. *Free, open source.* `Open source` `New`
+- [Craft (Diego Fernandes)](https://github.com/diego3g/craft) - Design skills for agents: /craft-setup writes your design brief, /craft designs screens with every state. *Free, open source.* `Open source` `New`
+- [Refero Skill](https://github.com/referodesign/refero_skill) - Research-first design skill: the agent looks at 150,000+ real app screens and flows through the Refero MCP before it designs. *Free skill, Refero account.* `Free` `New`
+- [Sleek agent skill](https://sleek.design/agents) - Lets Claude Code, Cursor or Codex design mobile app screens in Sleek through its API. `Freemium` `New`
 
 ## Design Lists on GitHub
 
@@ -78,3 +82,5 @@ Related: [Component Libraries](component-libraries.md) · [Tools](tools.md)
 - [awesome-web-design](https://github.com/nicolesaidy/awesome-web-design) - Books, tools and inspiration for web design (last updated 2023). `Free`
 - [Public APIs](https://github.com/public-apis/public-apis) - Thousands of free APIs by category, handy for prototypes. `Free`
 - [Claude Code Repos Index (Daniel Rosehill)](https://github.com/danielrosehill/Claude-Code-Repos-Index) - Index of Claude Code repositories by use case. `Free`
+- [Awesome AI Tools for UI](https://github.com/maxbogo/awesome-ai-tools-for-ui) - Curated list of AI tools for building interfaces and UX work. `Free` `New`
+- [400 Free Design Resources](https://github.com/noahelhadedy/400-free-design-resources) - Running list of free fonts, icons, illustrations, mockups, UI kits, colour tools and stock media. `Free` `New`

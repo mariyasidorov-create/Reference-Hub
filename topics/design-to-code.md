@@ -2,12 +2,12 @@
 title: Design to Code
 aliases: [дизайн в код, Figma MCP, вайбкодинг]
 tags: [figma, code, ai, mcp]
-entries: 81
+entries: 94
 ---
 
 # Design to Code
 
-![links: 81](https://img.shields.io/badge/links-81-24292f) ![8 new](https://img.shields.io/badge/-8%20new-c2410c) ![Free: 40](https://img.shields.io/badge/Free-40-2f6f5e) ![Freemium: 29](https://img.shields.io/badge/Freemium-29-3b6ea8) ![Paid: 2](https://img.shields.io/badge/Paid-2-8a5a2b) ![Open source: 10](https://img.shields.io/badge/Open%20source-10-5b4b8a)
+![links: 94](https://img.shields.io/badge/links-94-24292f) ![21 new](https://img.shields.io/badge/-21%20new-c2410c) ![Free: 40](https://img.shields.io/badge/Free-40-2f6f5e) ![Freemium: 29](https://img.shields.io/badge/Freemium-29-3b6ea8) ![Paid: 2](https://img.shields.io/badge/Paid-2-8a5a2b) ![Open source: 23](https://img.shields.io/badge/Open%20source-23-5b4b8a)
 
 Figma Summer School Designer to Builder materials, Figma's official files, MCP and agent tools.
 
@@ -24,6 +24,7 @@ Related: [Design Systems](design-systems.md) · [Component Libraries](component-
 - [Backend for Designers](#backend-for-designers)
 - [Figma Agent Skills (Miggi from Figgi)](#figma-agent-skills-miggi-from-figgi)
 - [Front-End Stack and MCP](#front-end-stack-and-mcp)
+- [Building Figma Plugins](#building-figma-plugins)
 
 ## Figma Summer School: Designer to Builder
 
@@ -90,6 +91,9 @@ Related: [Design Systems](design-systems.md) · [Component Libraries](component-
 - [Outclass](https://outclass.design/) - AI app designer: describe a mobile app and get every screen designed, editable and ready to copy to Figma as real layers. `Freemium` `New`
 - [Google AI Studio](https://aistudio.google.com/) - Google's playground for Gemini models: prototype, build and share apps from a prompt. `Free` `New`
 - [Claude Code](https://claude.com/product/claude-code) - Anthropic's agentic coding tool that turns a prompt into a working site or app in your terminal, IDE or browser. *Paid, with a Claude plan.* `Paid` `New`
+- [Onlook](https://onlook.com/) - Local-first visual editor for designers working in code: build, style and edit a React app like a design file. *Free, open source.* `Open source` `New`
+- [Feega](https://feega.app/) - Edit your running web app like in Figma and Feega writes each change to your code. Built for Claude Code, Cursor and Codex users. *Free, open source.* `Open source` `New`
+- [designlang](https://www.designlang.app/) - Free animated React components, interface motions and UI sounds installed with one shadcn command, plus a CLI that extracts a design system and DTCG tokens from any website. *Free, open source.* `Open source` `New`
 
 ## Backend for Designers
 
@@ -126,3 +130,16 @@ Related: [Design Systems](design-systems.md) · [Component Libraries](component-
 - [ESLint MCP](https://eslint.org/docs/head/use/mcp) - Official guide to running ESLint as an MCP server for coding agents. *Free, open source.* `Open source`
 - [GitLab](https://about.gitlab.com/) - Git hosting and CI, GitHub's main alternative; common in larger companies. `Freemium`
 - [ThinkUI](https://thinkui.xyz/) - MCP server that gives your coding agent real interface references: screens, flows, components, fonts and animated icons. `Freemium` `New`
+- [Framelink Figma MCP](https://github.com/GLips/Figma-Context-MCP) - MCP server that gives coding agents such as Cursor and Claude Code the layout data of a Figma frame, so they build from the real design instead of a screenshot. *Free, open source.* `Open source` `New`
+- [Talk to Figma MCP (Grab)](https://github.com/grab/cursor-talk-to-figma-mcp) - MCP server and Figma plugin that let an agent in Cursor, Claude Code or Codex read and change the open Figma file. *Free, open source.* `Open source` `New`
+- [Figma Console MCP (Southleft)](https://github.com/southleft/figma-console-mcp) - Your design system as an API: connect AI to Figma to extract, create and debug components, variables and styles. *Free, open source.* `Open source` `New`
+- [Figwright](https://github.com/awdr74100/figwright) - Two-way Figma MCP server: turns designs into framework-aware code and pushes code back to the canvas. *Free, open source.* `Open source` `New`
+- [figma-use](https://github.com/dannote/figma-use) - Command-line control of Figma with full read and write access for AI agents: shapes, text, components and more. *Free, open source.* `Open source` `New`
+- [FigmaToCode](https://github.com/bernaferrari/FigmaToCode) - Figma plugin that generates responsive HTML, Tailwind, Flutter and SwiftUI from a selection. *Free, open source.* `Open source` `New`
+
+## Building Figma Plugins
+
+- [Figma Plugin Samples](https://github.com/figma/plugin-samples) - Figma's official sample plugins, a starting point for each part of the Plugin API. *Free, open source.* `Open source` `New`
+- [Create Figma Plugin](https://yuanqing.github.io/create-figma-plugin/) - Toolkit for building Figma plugins and widgets: project scaffold, build tool and a UI component library that matches Figma. *Free, open source.* `Open source` `New`
+- [Plugma](https://plugma.dev/) - All-in-one setup for developing and bundling Figma plugins with Vite, live reload in the browser and release commands. *Free, open source.* `Open source` `New`
+- [Figma Kit](https://github.com/tigranpetrossian/figma-kit) - React components for Figma plugin interfaces that look and behave like Figma itself. *Free, open source.* `Open source` `New`

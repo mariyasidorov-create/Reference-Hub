@@ -67,6 +67,9 @@ Figma Summer School Designer to Builder materials, Figma's official files, MCP a
 - [Outclass](https://outclass.design/) - AI app designer: describe a mobile app and get every screen designed, editable and ready to copy to Figma as real layers. Access: Freemium. New.
 - [Google AI Studio](https://aistudio.google.com/) - Google's playground for Gemini models: prototype, build and share apps from a prompt. Access: Free. New.
 - [Claude Code](https://claude.com/product/claude-code) - Anthropic's agentic coding tool that turns a prompt into a working site or app in your terminal, IDE or browser. Access: Paid (Paid, with a Claude plan). New.
+- [Onlook](https://onlook.com/) - Local-first visual editor for designers working in code: build, style and edit a React app like a design file. Access: Open source (Free, open source). New.
+- [Feega](https://feega.app/) - Edit your running web app like in Figma and Feega writes each change to your code. Built for Claude Code, Cursor and Codex users. Access: Open source (Free, open source). New.
+- [designlang](https://www.designlang.app/) - Free animated React components, interface motions and UI sounds installed with one shadcn command, plus a CLI that extracts a design system and DTCG tokens from any website. Access: Open source (Free, open source). New.
 
 ## Backend for Designers
 
@@ -103,3 +106,16 @@ Figma Summer School Designer to Builder materials, Figma's official files, MCP a
 - [ESLint MCP](https://eslint.org/docs/head/use/mcp) - Official guide to running ESLint as an MCP server for coding agents. Access: Open source (Free, open source).
 - [GitLab](https://about.gitlab.com/) - Git hosting and CI, GitHub's main alternative; common in larger companies. Access: Freemium.
 - [ThinkUI](https://thinkui.xyz/) - MCP server that gives your coding agent real interface references: screens, flows, components, fonts and animated icons. Access: Freemium. New.
+- [Framelink Figma MCP](https://github.com/GLips/Figma-Context-MCP) - MCP server that gives coding agents such as Cursor and Claude Code the layout data of a Figma frame, so they build from the real design instead of a screenshot. Access: Open source (Free, open source). New.
+- [Talk to Figma MCP (Grab)](https://github.com/grab/cursor-talk-to-figma-mcp) - MCP server and Figma plugin that let an agent in Cursor, Claude Code or Codex read and change the open Figma file. Access: Open source (Free, open source). New.
+- [Figma Console MCP (Southleft)](https://github.com/southleft/figma-console-mcp) - Your design system as an API: connect AI to Figma to extract, create and debug components, variables and styles. Access: Open source (Free, open source). New.
+- [Figwright](https://github.com/awdr74100/figwright) - Two-way Figma MCP server: turns designs into framework-aware code and pushes code back to the canvas. Access: Open source (Free, open source). New.
+- [figma-use](https://github.com/dannote/figma-use) - Command-line control of Figma with full read and write access for AI agents: shapes, text, components and more. Access: Open source (Free, open source). New.
+- [FigmaToCode](https://github.com/bernaferrari/FigmaToCode) - Figma plugin that generates responsive HTML, Tailwind, Flutter and SwiftUI from a selection. Access: Open source (Free, open source). New.
+
+## Building Figma Plugins
+
+- [Figma Plugin Samples](https://github.com/figma/plugin-samples) - Figma's official sample plugins, a starting point for each part of the Plugin API. Access: Open source (Free, open source). New.
+- [Create Figma Plugin](https://yuanqing.github.io/create-figma-plugin/) - Toolkit for building Figma plugins and widgets: project scaffold, build tool and a UI component library that matches Figma. Access: Open source (Free, open source). New.
+- [Plugma](https://plugma.dev/) - All-in-one setup for developing and bundling Figma plugins with Vite, live reload in the browser and release commands. Access: Open source (Free, open source). New.
+- [Figma Kit](https://github.com/tigranpetrossian/figma-kit) - React components for Figma plugin interfaces that look and behave like Figma itself. Access: Open source (Free, open source). New.
