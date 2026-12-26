@@ -1333,7 +1333,7 @@
     [
      "Battle Axe",
      "https://www.battleaxe.co/",
-     "After Effects tools and scripts for motion designers.",
+     "After Effects tools and extensions for motion designers.",
      "Freemium"
     ],
     [
@@ -1655,7 +1655,7 @@
     [
      "Sora UI",
      "https://ui.soralabs.io.vn",
-     "Motion-first registry that respects reduced motion.",
+     "Motion-first component collection that respects reduced motion.",
      "Free, shadcn CLI"
     ],
     [
@@ -3093,7 +3093,7 @@
     [
      "awesome-claude-code",
      "https://github.com/hesreallyhim/awesome-claude-code",
-     "Skills, commands, hooks and plugins for Claude Code.",
+     "Curated list of skills, plugins and workflows for Claude Code.",
      "Free"
     ],
     [
@@ -3147,7 +3147,7 @@
     [
      "Vercel Skills (find-skills)",
      "https://github.com/vercel-labs/skills",
-     "npx skills installer; find-skills searches and installs skills for a task.",
+     "Open directory of agent skills; find-skills looks up the right skill for a task.",
      "Free"
     ],
     [
@@ -3159,7 +3159,7 @@
     [
      "Apple HIG Skills (Raintree)",
      "https://github.com/raintree-technology/apple-hig-skills",
-     "Apple Human Interface Guidelines split into installable skills.",
+     "Apple Human Interface Guidelines split into separate agent skills.",
      "Free"
     ],
     [
@@ -3873,7 +3873,7 @@
     [
      "aescripts + aeplugins",
      "https://aescripts.com/",
-     "Scripts and plugins for After Effects",
+     "Tools and plugins for After Effects.",
      "Paid"
     ],
     [
@@ -10463,7 +10463,7 @@
     [
      "Session 3: About Git",
      "https://docs.github.com/en/get-started/using-git/about-git",
-     "Git and command line basics, 6 minutes",
+     "Git basics: what version control is and how it works, 6 minutes.",
      "Free"
     ],
     [
@@ -10847,7 +10847,7 @@
     [
      "shadcn MCP",
      "https://ui.shadcn.com/docs/mcp",
-     "Official MCP to browse and install shadcn and registry components from Claude Code. Install: npx shadcn@latest mcp init --client claude",
+     "Official MCP to browse shadcn components and add them from Claude Code.",
      "Free, open source"
     ],
     [

@@ -60,7 +60,7 @@ Related: [Component Libraries](component-libraries.md) · [Cinema](cinema.md)
 - [MediaPipe Hand Landmarker](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker) - Google's hand tracking in the browser: the base for gesture-controlled interfaces. `Free`
 - [Vanta.js](https://www.vantajs.com/) - Open-source animated 3D backgrounds for hero sections (waves, fog, birds, net), built on Three.js. *Free, open source.* `Open source`
 - [Annnimate](https://annnimate.com/) - Library of GSAP animation components (section transitions, text reveals, sliders) in React, Vue and HTML, with an MCP server. Free starter pack; full library paid. `Freemium`
-- [Battle Axe](https://www.battleaxe.co/) - After Effects tools and scripts for motion designers. `Freemium`
+- [Battle Axe](https://www.battleaxe.co/) - After Effects tools and extensions for motion designers. `Freemium`
 - [Animation Composer (Mister Horse)](https://misterhorse.com/animation-composer) - After Effects plugin with drag-and-drop presets. `Freemium`
 - [Motion 4 (Mt. Mograph)](https://mtmograph.com/en-pt/products/motion-4) - After Effects extension for faster animation. `Paid`
 - [Motion Canvas](https://motioncanvas.io) - TypeScript library plus real-time editor for programmed vector animations and animated explainers synced to voiceover. `Open source`

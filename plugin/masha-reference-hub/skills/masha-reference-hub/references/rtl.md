@@ -8,14 +8,15 @@ Arabic, Hebrew and Persian typography, RTL interface layout, calligraphy and mus
 - [Titus Nemeth — Arabic Type-Making in the Machine Age (Brill, 2017)](https://brill.com/search?q=Arabic+Type-Making+in+the+Machine+Age) - Arabic type from the Linotype to digital, 1908–1993, with a chapter on Persian type. Access: Paid.
 - [Huda Smitshuijzen AbiFarès — Arabic Typography: A Comprehensive Sourcebook](https://openlibrary.org/works/OL5942071W) - Standard sourcebook on Arabic typography. Book page on Open Library (editions, library loans); publisher: saqibooks.com. Access: Book.
 - [Khatt Foundation](https://www.khtt.net/) - Huda AbiFarès' centre for Arabic typography: projects, articles, books. Access: Free.
-- [29LT (Pascal Zoghbi)](https://www.29lt.com/) - Arabic and multi- typefaces, articles on Arabic type design. Access: Free (Free to browse).
-- [Mamoun Sakkal](https://www.sakkal.com/) - Calligrapher and type designer; articles on Arabic styles. Access: Free.
+- [29LT (Pascal Zoghbi)](https://www.29lt.com/) - Arabic and multi-script typefaces, articles on Arabic type design. Access: Free (Free to browse).
+- [Mamoun Sakkal](https://www.sakkal.com/) - Calligrapher and type designer; articles on Arabic script styles. Access: Free.
 - [Google Fonts — Arabic](https://fonts.google.com/?subset=arabic) - Free Arabic typefaces for web and interfaces. Access: Free.
 
 ## Hebrew Typography and Type
 
 - [AlefAlefAlef](https://alefalefalef.co.il/en/) - Hebrew type foundry and magazine, reviving historical typefaces. Access: Free (Free to read).
 - [Hebrew Typography in German-Speaking Regions (TH Köln)](https://www.gm.th-koeln.de/hebrewtype/englisch/e_willkommen.html) - Research project on Hebrew typefaces cast in German-speaking regions, 16th century to 1939. Access: Free.
+- [Ada Yardeni — The Book of Hebrew Script](https://openlibrary.org/works/OL8010774W) - History, palaeography, script styles, calligraphy and design of Hebrew letters. Book page on Open Library (editions, library loans); publisher: oakknoll.com. Access: Book.
 - [Ismar David — The Hebrew Letter: Calligraphic Variations](https://www.amazon.com/s?k=Ismar+David+The+Hebrew+Letter) - Calligraphy by the designer of David Hebrew. Access: Paid.
 - [National Library of Israel — Ktiv (Hebrew Manuscripts)](https://nli.org.il/en/discover/manuscripts/hebrew-manuscripts/about) - Digitised Hebrew manuscripts from libraries around the world. Access: Free (Free, research and personal use).
 - [Google Fonts — Hebrew](https://fonts.google.com/?subset=hebrew) - Free typefaces with Hebrew. Access: Free.
@@ -34,6 +35,7 @@ Arabic, Hebrew and Persian typography, RTL interface layout, calligraphy and mus
 
 - [Met — Islamic Calligraphy (Annemarie Schimmel, 1992)](https://www.metmuseum.org/met-publications/islamic-calligraphy-the-metropolitan-museum-of-art-bulletin-v-50-no-1-summer-1992) - Metropolitan Museum bulletin on Islamic calligraphy. Access: Free (Free PDF).
 - [Met — Masterpieces from the Department of Islamic Art](https://resources.metmuseum.org/resources/metpublications/pdf/Masterpieces_from_the_Department_of_Islamic_Art_in_The_Metropolitan_Museum_of_Art.pdf) - Catalogue of the Met's Islamic collection by region and period. Access: Free (Free PDF).
+- [Met — Art of the Islamic World: Arabic Script and the Art of Calligraphy](https://www.metmuseum.org/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-two) - Teaching unit on Arabic script styles. Access: Free (Free PDF).
 - [Annemarie Schimmel — Calligraphy and Islamic Culture](https://openlibrary.org/works/OL44503W) - Classic study of calligraphy in Islamic culture, including Persian nastaliq. Book page on Open Library (editions, library loans); publisher: nyupress.org. Access: Book.
 - [Sheila Blair — Islamic Calligraphy](https://openlibrary.org/works/OL8008660W) - Comprehensive history of Islamic calligraphy. Book page on Open Library (editions, library loans); publisher: edinburghuniversitypress.com. Access: Book.
 - [Robert Hillenbrand — Islamic Art and Architecture](https://openlibrary.org/works/OL2757138W) - Concise history of Islamic art (World of Art series). Book page on Open Library (editions, library loans); publisher: thamesandhudson.com. Access: Book.

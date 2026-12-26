@@ -44,7 +44,7 @@ Related: [Design Systems](design-systems.md) · [Component Libraries](component-
 - [Session 2: Prompting with Figma MCP](https://developers.figma.com/docs/figma-mcp-server/write-effective-prompts/) - How to write effective prompts for the Figma MCP server. `Free`
 - [Session 3: Code Connect CLI quickstart](https://developers.figma.com/docs/code-connect/quickstart-guide/) - Initial setup of the Code Connect CLI, 5 minutes. `Free`
 - [Session 3: Code Connect template files](https://developers.figma.com/docs/code-connect/template-files/) - Mapping components to code with template files, 5 to 10 minutes. `Free`
-- [Session 3: About Git](https://docs.github.com/en/get-started/using-git/about-git) - Git and command line basics, 6 minutes. `Free`
+- [Session 3: About Git](https://docs.github.com/en/get-started/using-git/about-git) - Git basics: what version control is and how it works, 6 minutes. `Free`
 - [Designer to Builder webinar recordings](https://www.figma.com/webinars/designer-to-builder-series/) - Official recordings of the three sessions: environment setup, building your first component with AI, connecting and shipping it via Code Connect. `Free`
 
 ## Figma Official
@@ -124,7 +124,7 @@ Related: [Design Systems](design-systems.md) · [Component Libraries](component-
 - [Storybook](https://storybook.js.org/) - Workshop for building, documenting and testing UI components in isolation. *Free, open source.* `Open source`
 - [Storybook MCP](https://storybook.js.org/docs/ai/mcp/overview) - Addon that lets an agent read your real components, props and stories instead of guessing. Install: npx storybook add @storybook/addon-mcp. *Free, open source.* `Open source`
 - [shadcn/ui](https://ui.shadcn.com/) - Copy-in React components on Radix and Tailwind; patterns models already know well. *Free, open source.* `Open source`
-- [shadcn MCP](https://ui.shadcn.com/docs/mcp) - Official MCP to browse and install shadcn and registry components from Claude Code. Install: npx shadcn@latest mcp init --client claude. *Free, open source.* `Open source`
+- [shadcn MCP](https://ui.shadcn.com/docs/mcp) - Official MCP to browse shadcn components and add them from Claude Code. *Free, open source.* `Open source`
 - [Radix UI](https://www.radix-ui.com/) - Unstyled, accessible React primitives under shadcn/ui; also Radix Themes and Colors. *Free, open source.* `Open source`
 - [ESLint](https://eslint.org/) - Linter: rules the agent cannot skip. Has a built-in MCP server. *Free, open source.* `Open source`
 - [ESLint MCP](https://eslint.org/docs/head/use/mcp) - Official guide to running ESLint as an MCP server for coding agents. *Free, open source.* `Open source`

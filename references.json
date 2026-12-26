@@ -2147,7 +2147,7 @@
    "section": "Motion Tools",
    "name": "Battle Axe",
    "url": "https://www.battleaxe.co/",
-   "description": "After Effects tools and scripts for motion designers.",
+   "description": "After Effects tools and extensions for motion designers.",
    "access": "Freemium",
    "tag": "Freemium",
    "added": "2026-11-20"
@@ -2647,7 +2647,7 @@
    "section": "Motion and Micro-interactions",
    "name": "Sora UI",
    "url": "https://ui.soralabs.io.vn",
-   "description": "Motion-first registry that respects reduced motion.",
+   "description": "Motion-first component collection that respects reduced motion.",
    "access": "Free, shadcn CLI",
    "tag": "Open source",
    "added": "2026-11-20"
@@ -4957,7 +4957,7 @@
    "section": "Claude Skills",
    "name": "awesome-claude-code",
    "url": "https://github.com/hesreallyhim/awesome-claude-code",
-   "description": "Skills, commands, hooks and plugins for Claude Code.",
+   "description": "Curated list of skills, plugins and workflows for Claude Code.",
    "access": "Free",
    "tag": "Free",
    "added": "2026-11-20"
@@ -5047,7 +5047,7 @@
    "section": "Claude Skills",
    "name": "Vercel Skills (find-skills)",
    "url": "https://github.com/vercel-labs/skills",
-   "description": "npx skills installer; find-skills searches and installs skills for a task.",
+   "description": "Open directory of agent skills; find-skills looks up the right skill for a task.",
    "access": "Free",
    "tag": "Free",
    "added": "2026-11-20"
@@ -5067,7 +5067,7 @@
    "section": "Claude Skills",
    "name": "Apple HIG Skills (Raintree)",
    "url": "https://github.com/raintree-technology/apple-hig-skills",
-   "description": "Apple Human Interface Guidelines split into installable skills.",
+   "description": "Apple Human Interface Guidelines split into separate agent skills.",
    "access": "Free",
    "tag": "Free",
    "added": "2026-11-20"
@@ -6227,7 +6227,7 @@
    "section": "More Tools",
    "name": "aescripts + aeplugins",
    "url": "https://aescripts.com/",
-   "description": "Scripts and plugins for After Effects",
+   "description": "Tools and plugins for After Effects.",
    "access": "Paid",
    "tag": "Paid",
    "added": "2026-11-20"
@@ -16617,7 +16617,7 @@
    "section": "Figma Summer School: Designer to Builder",
    "name": "Session 3: About Git",
    "url": "https://docs.github.com/en/get-started/using-git/about-git",
-   "description": "Git and command line basics, 6 minutes",
+   "description": "Git basics: what version control is and how it works, 6 minutes.",
    "access": "Free",
    "tag": "Free",
    "added": "2026-11-20"
@@ -17237,7 +17237,7 @@
    "section": "Front-End Stack and MCP",
    "name": "shadcn MCP",
    "url": "https://ui.shadcn.com/docs/mcp",
-   "description": "Official MCP to browse and install shadcn and registry components from Claude Code. Install: npx shadcn@latest mcp init --client claude",
+   "description": "Official MCP to browse shadcn components and add them from Claude Code.",
    "access": "Free, open source",
    "tag": "Open source",
    "added": "2026-11-20"

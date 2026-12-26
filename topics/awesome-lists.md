@@ -27,7 +27,7 @@ Related: [Component Libraries](component-libraries.md) · [Tools](tools.md)
 - [awesome-claude-skills (ComposioHQ)](https://github.com/ComposioHQ/awesome-claude-skills) - Large community list of Claude skills. `Free`
 - [awesome-claude-skills (travisvn)](https://github.com/travisvn/awesome-claude-skills) - Curated list of Claude skills. `Free`
 - [awesome-claude-skills (VoltAgent)](https://github.com/VoltAgent/awesome-claude-skills) - Claude skills organised by category. `Free`
-- [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) - Skills, commands, hooks and plugins for Claude Code. `Free`
+- [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) - Curated list of skills, plugins and workflows for Claude Code. `Free`
 - [Humanizer (blader)](https://github.com/blader/humanizer) - Removes AI-writing patterns, based on Wikipedia's guide to spotting AI text. `Free`
 - [Matt Pocock's skills (Grill Me)](https://github.com/mattpocock/skills) - Skills that question your plan before building. `Free`
 - [Superpowers (obra)](https://github.com/obra/superpowers) - Battle-tested engineering workflows as one skills pack. `Free`
@@ -36,9 +36,9 @@ Related: [Component Libraries](component-libraries.md) · [Tools](tools.md)
 - [Claude Code Router](https://github.com/musistudio/claude-code-router) - Route Claude Code to other model providers. `Free`
 - [Open Design (nexu-io)](https://github.com/nexu-io/open-design) - Open-source, local-first alternative to Claude Design: hundreds of skills and DESIGN.md systems for Linear, Stripe, Apple and more. Shown by Joshua Stevenson. `Free`
 - [Claude-Mem](https://github.com/thedotmack/claude-mem) - Memory across Claude Code sessions. Shown by Nelson (nels_ysng). `Free`
-- [Vercel Skills (find-skills)](https://github.com/vercel-labs/skills) - npx skills installer; find-skills searches and installs skills for a task. `Free`
+- [Vercel Skills (find-skills)](https://github.com/vercel-labs/skills) - Open directory of agent skills; find-skills looks up the right skill for a task. `Free`
 - [Platform Design Skills (ehmo)](https://github.com/ehmo/platform-design-skills) - 300+ rules from Apple HIG, Material 3 and WCAG 2.2 for building and auditing apps. Close match to the Apple design skill shown by Nelson. `Free`
-- [Apple HIG Skills (Raintree)](https://github.com/raintree-technology/apple-hig-skills) - Apple Human Interface Guidelines split into installable skills. `Free`
+- [Apple HIG Skills (Raintree)](https://github.com/raintree-technology/apple-hig-skills) - Apple Human Interface Guidelines split into separate agent skills. `Free`
 - [Everything Claude Code (affaan-m)](https://github.com/affaan-m/everything-claude-code) - Configs for token optimisation, memory, verification loops and subagents. `Free`
 - [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - Searchable design-intelligence skill: UI styles, palettes, font pairings and UX rules per stack. *Free, open source.* `Open source`
 - [Emil Kowalski's Skills](https://github.com/emilkowalski/skills) - Design-engineering skills from the animations.dev author: emil-design-eng, animate, review and improve animations. *Free, open source.* `Open source`

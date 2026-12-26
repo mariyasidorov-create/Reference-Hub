@@ -66,7 +66,7 @@ Related: [Icons, Illustrations and Graphics](icons-and-graphics.md) · [Motion a
 - [Paper](https://paper.design/) - Design tool that works with code and AI agents. `Freemium`
 - [Spline](https://spline.design/) - 3D design tool for the web. `Freemium`
 - [Endless Tools](https://endlesstools.io/) - No-code 3D assets and key visuals. `Freemium`
-- [aescripts + aeplugins](https://aescripts.com/) - Scripts and plugins for After Effects. `Paid`
+- [aescripts + aeplugins](https://aescripts.com/) - Tools and plugins for After Effects. `Paid`
 - [Affinity (Canva)](https://www.affinity.studio/) - Professional vector, photo and layout app, free since Canva's 2025 relaunch. `Free`
 - [Aninix](https://www.aninix.com/) - Animate Figma frames and export Lottie. *Free + paid.* `Freemium`
 - [Screen Studio](https://screen.studio/) - Screen recordings with automatic zoom for product demos. `Paid`

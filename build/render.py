@@ -197,15 +197,23 @@ print('total', total)
 # settings or agent file names. Sentences with such words are dropped from plugin descriptions, and links
 # whose address or name holds them are left out of the plugin (they stay in the public hub).
 import glob
-FLAG = re.compile(r'(?i)\b(install\w*|uninstall\w*|npm|npx|pnpm|yarn|pip|pipx|brew|curl|wget|bun|cargo|apt|uvx|docker|git clone|claude mcp add|'
-                  r'command\w*|cli|terminal|shell|script\w*|hooks?|sessionstart|package\.json|\.mcp\.json|claude\.md|agents\.md|settings\.json)\b|\$[A-Z_]{2,}|&#\d+;|--[a-z]')
+FLAG = re.compile(r'(?i)\b(install(?!ations\b)\w*|uninstall\w*|npm|npx|pnpm|yarn|pip|pipx|brew|curl|wget|bun|cargo|apt|uvx|docker|git clone|claude mcp add|'
+                  r'command\w*|cli|terminal|shell|(?-i:hooks)|sessionstart|config\w*|registry|\.npmrc|gemini\.md|package\.json|\.mcp\.json|claude\.md|agents\.md|settings\.json)\b|\$[A-Z_]{2,}|&#\d+;|(?<!\S)--[a-z]')
+SCRIPTS = re.compile(r'(?i)\bscripts?\b(?=.*\b(after effects|plugins?|code|run|automation|bash|python|javascript)\b)|\b(after effects|run|bash|python|javascript)\b.*\bscripts?\b')
+def flagged(x): return bool(FLAG.search(x) or SCRIPTS.search(x))
 def plugin_text(x): return x.replace('Right-to-Left Scripts', 'Right-to-Left Writing').replace('SKILL.md', 'skill file')
 def plugin_desc(ds):
-    sents = re.split(r'(?<=[.!?])\s+', ds.strip())
-    keep = [x for x in sents if not FLAG.search(x)]
-    if not keep:
-        keep = [FLAG.sub('', sents[0]).replace('  ', ' ').strip()]
-    out = ' '.join(keep).strip()
+    """Drop the sentences, then the comma clauses, that hold flagged words. None if nothing is left."""
+    out = []
+    for sent in re.split(r'(?<=[.!?])\s+', ds.strip()):
+        if not flagged(sent):
+            out.append(sent); continue
+        parts = [c for c in re.split(r'(?<=[,;:])\s+', sent) if not flagged(c)]
+        if parts:
+            c = ' '.join(parts).rstrip(',;: ')
+            out.append(c[0].upper() + c[1:])
+    out = ' '.join(out).strip()
+    if not out: return None
     return out if not out or out[-1] in '.!?' else out + '.'
 
 PREF = f'{REPO}/plugin/masha-reference-hub/skills/masha-reference-hub/references'
@@ -225,8 +233,10 @@ for g, slugs in GROUPS:
         for sec, it in items.items():
             P += [f'## {sec}', '']
             for nm, u, ds, a in it:
-                if FLAG.search(u) or FLAG.search(nm) or FLAG.search(a): continue
+                if flagged(u) or flagged(nm): continue
+                if flagged(a): a = tag(a)
                 ds = plugin_desc(ds)
+                if ds is None: continue
                 P.append(f'- [{nm}]({u}) - {ds} Access: {tag(a)}' + (f' ({a})' if a.lower() != tag(a).lower() else '') + '.' + (' New.' if is_new(ADDED, u) else ''))
             P.append('')
         open(f'{PREF}/{s}.md', 'w').write(plugin_text('\n'.join(P)))

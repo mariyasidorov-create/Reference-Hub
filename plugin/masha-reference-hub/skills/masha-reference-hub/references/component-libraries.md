@@ -10,14 +10,23 @@ Copy-paste component libraries for React, Tailwind, shadcn and SwiftUI.
 
 ## Apple Vibe
 
+- [Bencho](https://bencho.dev) - Interactive blocks with iOS-like physics. Access: Open source.
+- [Smooth UI](https://smoothui.dev) - Dynamic Island, morphing and cursor-following components. Access: Open source.
+- [Unlumen UI](https://ui.unlumen.com) - 132 components, including an Apple-style switch. Access: Open source.
 - [Nexus UI](https://nexus-ui.com) - 84 components, including a Mac keyboard with sound. Access: Free.
+- [Kokonut UI](https://kokonutui.com) - Components including an Apple Activity card with rings. Access: Open source.
 - [amicro](https://amicro.dev) - Card stack in the style of Time Machine. Access: Free.
+- [Joly UI](https://jolyui.dev) - iOS-style wheel date picker and other components. Access: Open source.
 - [Guglielmo Giannattasio](https://guglielmogiannattasio.it) - Liquid glass rendered in WebGL. Access: Free.
 - [Beautiful UI](https://beautifului.dev) - Primitives for AI interfaces. Access: Free.
 
 ## Motion and Micro-interactions
 
+- [Motion Primitives](https://motion-primitives.com) - Animated UI primitives. Access: Open source.
 - [Fancy Components](https://fancycomponents.dev) - Animated components and micro-interactions. Access: Free.
+- [Animate UI](https://animate-ui.com) - Minimal animations, including a sliding number. Access: Open source.
+- [Sora UI](https://ui.soralabs.io.vn) - Motion-first component collection that respects reduced motion. Access: Open source.
+- [Cult UI](https://www.cult-ui.com) - Expressive animated components. Access: Open source.
 - [React Bits](https://reactbits.dev) - Animated React components and prompts. Access: Free.
 - [Loading.dev](https://loading.dev) - Loaders and spinners. Access: Free.
 - [Three UI](https://threeui.com) - Components built with Three.js. Access: Free.
@@ -30,12 +39,14 @@ Copy-paste component libraries for React, Tailwind, shadcn and SwiftUI.
 - [FeralUI](https://feralui.dev) - Playful physics-based UI elements. Access: Free.
 - [Pin UI](https://pinui.xyz) - Unusual copy-paste components. Access: Free.
 - [Thinking Orbs](https://thinkingorbs.com) - Animated 'AI is thinking' indicators. Access: Free.
+- [Magic UI](https://magicui.design) - More than 150 animated components for landing pages. Access: Open source.
 - [Canvas UI](https://canvasui.dev) - Components built with Canvas, WebGL and WebGPU. Access: Free.
 - [dithercn](https://dithercn.dev) - Dithering shaders for shadcn. Access: Free.
 - [Vanta Supply](https://vanta.supply) - Animated backgrounds and visuals for websites. Access: Free.
+- [Skiper UI](https://skiper-ui.com) - Unusual animated components for shadcn/ui: cards, drag, scroll. Access: Freemium.
 - [Animmaster Lib](https://animmasterlib.dev) - 300 Awwwards-style animated components: scroll, WebGL shaders, heroes, sliders. Access: Paid.
 - [Particles (Casberry)](https://particles.casberry.in) - WebGL2 3D particle simulator with code export to Vanilla JS, React and Three.js. Access: Free.
-- [Evil Buttons](https://evilbuttons.com/) - Found via @junaid_jamel on Instagram. Access: Open source (Free, open source).
+- [Evil Buttons](https://evilbuttons.com/) - Animated shadcn/ui buttons with Motion: hold, slide, glitch, detonate Found via @junaid_jamel on Instagram. Access: Open source (Free, open source).
 - [dqnamo Lab](https://dqnamo.com/kitchen) - Interface studies with copyable React and Motion code: tactile buttons, detent knobs and other physical-feeling controls. Access: Free. New.
 
 ## Sections and UI Kits
@@ -45,6 +56,7 @@ Copy-paste component libraries for React, Tailwind, shadcn and SwiftUI.
 - [Watermelon UI](https://ui.watermelon.sh) - React UI components. Access: Free.
 - [With Animation](https://withanimation.app) - Animated SwiftUI components. Access: Free.
 - [MotionSites](https://motionsites.ai) - Prompts for generating websites. Access: Freemium.
+- [Arc UI](https://uiarc.dev) - Animated components and blocks, with an MCP server for AI agents. Access: Open source.
 - [beUI Pro](https://pro.beui.dev) - Animated blocks, screens and templates for React and React Native. Access: Paid.
 - [Mahero](https://mahero.supply) - More than 150 website prompts, backgrounds, motion sections and gradients. Access: Freemium.
 - [AICSS](https://aicss.dev) - UI components for AI agents. Access: Free.
@@ -78,6 +90,7 @@ Copy-paste component libraries for React, Tailwind, shadcn and SwiftUI.
 - [Serenya (Oversight Studio)](https://www.framer.com/marketplace/templates/serenya/) - Free website template for Framer by Oversight Studio, made without AI-generic styling: wellness and coaching. Access: Free. New.
 - [Campione (Oversight Studio)](https://www.framer.com/marketplace/templates/campione/) - Free website template for Framer by Oversight Studio, made without AI-generic styling: creative photography. Access: Free. New.
 - [Ateliers (Oversight Studio)](https://www.framer.com/marketplace/templates/ateliers/) - Free website template for Framer by Oversight Studio, made without AI-generic styling: furniture and interiors. Access: Free. New.
+- [Atomize PRO 3.4: Preview](https://www.figma.com/design/3L7b4B8y0BQ8YgeP3ppp0Y/Atomize-PRO-3.4---Preview) - Figma design system by Akash Tyagi: 1500+ components, Figma Variables, dark mode and example screens. View-only preview of the Pro kit; the free Plus version and the paid Pro are on atomizedesign.com. Access: Freemium (Free preview, Pro $79 one-time). New.
 
 ## Where to Find New Libraries
 

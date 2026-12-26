@@ -21,3 +21,7 @@ npx -y awesome-lint README.md
 `tags.py` maps each detailed access label to one short tag (`Free`, `Freemium`, `Paid`, `Open source`, `Public domain`, `Open licence`, `Book`, `Visit`, `View only`) and holds the badge colours. Keep the detailed label in `data_en.json`; the topic files show it next to the tag when it says more.
 
 `added.json` records the day each URL first appeared (seeded from git history, earliest 2026-11-20). `render.py` adds today's date for new URLs and drops removed ones, and links younger than 30 days get the `New` tag, a count in the README and a place in `recently-added.md`.
+
+## Directory policy filter
+
+The directory refuses plugin text with install steps, shell or package-manager commands, settings or agent file names. `render.py` filters the plugin's reference files: sentences and comma clauses with such words (`FLAG`, `SCRIPTS`) are dropped from descriptions, a flagged access label falls back to its tag, and links whose address or name holds such words stay in the public hub only. Keep the same words out of the plugin's README, PRIVACY.md, SKILL.md and plugin.json by hand.

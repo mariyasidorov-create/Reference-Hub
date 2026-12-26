@@ -47,7 +47,7 @@ Related: [Motion and Micro-interactions](motion.md) · [UI Patterns and Real Pro
 - [Motion Primitives](https://motion-primitives.com) - Animated UI primitives. *Free, shadcn CLI.* `Open source`
 - [Fancy Components](https://fancycomponents.dev) - Animated components and micro-interactions. `Free`
 - [Animate UI](https://animate-ui.com) - Minimal animations, including a sliding number. *Free, shadcn CLI.* `Open source`
-- [Sora UI](https://ui.soralabs.io.vn) - Motion-first registry that respects reduced motion. *Free, shadcn CLI.* `Open source`
+- [Sora UI](https://ui.soralabs.io.vn) - Motion-first component collection that respects reduced motion. *Free, shadcn CLI.* `Open source`
 - [Cult UI](https://www.cult-ui.com) - Expressive animated components. *Free, shadcn CLI.* `Open source`
 - [React Bits](https://reactbits.dev) - Animated React components and prompts. `Free`
 - [Loading.dev](https://loading.dev) - Loaders and spinners. `Free`
