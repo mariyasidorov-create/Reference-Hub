@@ -6,9 +6,9 @@ International and regional design awards whose winner archives work as reference
 
 - [Red Dot Design Award](https://www.red-dot.org/) - Product, brand and communication design awards with an online winners archive. Access: Free.
 - [iF Design Award](https://ifdesign.com/) - Hanover award with a searchable database of winning projects since 1954. Access: Free.
-- [D&AD Awards](https://www.dandad.org/) - London awards for design and advertising; the Pencil archive is a reference library. Access: Mixed: free site, paid entry.
-- [ADC Annual Awards (The One Club)](https://www.oneclub.org/) - The Art Directors Club awards since 1921. Access: Mixed: free site, paid entry.
-- [Type Directors Club](https://www.tdc.org/) - Typography and type design competitions with yearly winners. Access: Mixed: free site, paid entry.
+- [D&AD Awards](https://www.dandad.org/) - London awards for design and advertising; the Pencil archive is a reference library. Access: Visit (Mixed: free site, paid entry).
+- [ADC Annual Awards (The One Club)](https://www.oneclub.org/) - The Art Directors Club awards since 1921. Access: Visit (Mixed: free site, paid entry).
+- [Type Directors Club](https://www.tdc.org/) - Typography and type design competitions with yearly winners. Access: Visit (Mixed: free site, paid entry).
 - [Cannes Lions](https://www.canneslions.com/) - International festival of creativity in advertising. Access: Paid.
 - [The Webby Awards](https://www.webbyawards.com/) - Awards for websites, apps, video and AI, with winner galleries. Access: Free.
 - [Apple Design Awards](https://developer.apple.com/design/awards/) - Yearly awards for the best-designed apps and games on Apple platforms. Access: Free.

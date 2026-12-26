@@ -18,13 +18,13 @@ Brazilian type foundries, design history archives, museums, architecture, cinema
 - [Biblioteca Brasiliana Guita e José Mindlin (Brasiliana Library, USP)](https://digital.bbm.usp.br/) - Rare Brazilian books, prints and periodicals online. Access: Free.
 - [ADG Brasil — Associação dos Designers Gráficos (Brazilian Graphic Designers Association)](https://www.adg.org.br/) - Runs the Bienal Brasileira de Design Gráfico and its catalogues. Access: Free.
 - [Ubu Editora](https://www.ubueditora.com.br/) - Publisher of design and art books, successor to Cosac Naify titles on Brazilian graphic design. Access: Paid.
-- [ESDI — Escola Superior de Desenho Industrial (Higher School of Industrial Design)](https://www.esdi.uerj.br/) - Rio school founded in 1963, the cradle of modern Brazilian design. Access: Mixed: free site, paid entry.
+- [ESDI — Escola Superior de Desenho Industrial (Higher School of Industrial Design)](https://www.esdi.uerj.br/) - Rio school founded in 1963, the cradle of modern Brazilian design. Access: Visit (Mixed: free site, paid entry).
 
 ## Museums
 
 - [MASP — Museu de Arte de São Paulo](https://masp.org.br/en) - Lina Bo Bardi's museum with glass easels. Access: Paid.
 - [Pinacoteca de São Paulo](https://pinacoteca.org.br/) - Brazilian art from the 19th century to today. Access: Paid.
-- [Museu da Casa Brasileira (Museum of the Brazilian House)](https://mcb.org.br/) - Design and architecture museum that runs the Prêmio Design MCB. Access: Mixed: free site, paid entry.
+- [Museu da Casa Brasileira (Museum of the Brazilian House)](https://mcb.org.br/) - Design and architecture museum that runs the Prêmio Design MCB. Access: Visit (Mixed: free site, paid entry).
 - [MAM Rio — Museu de Arte Moderna do Rio de Janeiro](https://mam.rio/) - Modern art in Affonso Eduardo Reidy's building. Access: Paid.
 - [MAC USP — Museu de Arte Contemporânea](https://mac.usp.br/) - University of São Paulo contemporary art collection. Access: Free.
 - [Museu Afro Brasil Emanoel Araujo](https://www.museuafrobrasil.org.br/) - Afro-Brazilian art and history in Ibirapuera. Access: Paid.
@@ -37,7 +37,7 @@ Brazilian type foundries, design history archives, museums, architecture, cinema
 
 ## Architecture and Landscape
 
-- [Instituto Bardi / Casa de Vidro (Glass House)](https://institutobardi.org/) - Lina Bo Bardi and Pietro Maria Bardi's house and archive. Access: Mixed: free site, paid entry.
+- [Instituto Bardi / Casa de Vidro (Glass House)](https://institutobardi.org/) - Lina Bo Bardi and Pietro Maria Bardi's house and archive. Access: Visit (Mixed: free site, paid entry).
 - [Fundação Oscar Niemeyer](https://www.niemeyer.org.br/) - Niemeyer's works, drawings and archive. Access: Free.
 - [Sesc Pompeia](https://www.sescsp.org.br/unidades/pompeia/) - Lina Bo Bardi's converted factory turned cultural centre. Access: Free.
 - [Instituto Burle Marx](https://institutoburlemarx.org/) - Archive and legacy of landscape designer Roberto Burle Marx. Access: Free.

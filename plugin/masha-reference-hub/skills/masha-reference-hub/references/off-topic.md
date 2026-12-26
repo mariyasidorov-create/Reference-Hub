@@ -84,7 +84,7 @@ Learning, utilities, games, radio and small delights for when you are not design
 - [Peanutize](https://peanutize.xyz) - Turn yourself into a Peanuts character. Access: Free.
 - [DigicamFX](https://digicamfx.com/editor) - Old point-and-shoot camera effect. Access: Free.
 - [Ransomizer](https://ransomizer.com) - Ransom-note style lettering. Access: Free.
-- [Library of Babel](https://libraryofbabel.info) - Jonathan Basile's web version of the Borges story: every possible page of text already exists and can be searched. Access: Free.
+- [Library of Babel](https://libraryofbabel.info) - Jonathan Basile's web version of the Borges story: every possible page of text already exists and can be searched. Access: Free. New.
 
 ## Radio and Music
 

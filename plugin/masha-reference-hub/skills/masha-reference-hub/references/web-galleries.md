@@ -40,7 +40,7 @@ Curated galleries of websites, landing pages and single page sections.
 - [CTA.gallery](https://cta.gallery) - Calls to action only. Access: Free.
 - [Pricing Pages](https://pricingpages.design) - Pricing pages only. Access: Free.
 - [404s](https://404s.design) - 404 pages only. Access: Free.
-- [saas.design](https://saas.design/) - Websites, ads and videos from leading SaaS companies in one gallery. Access: Free.
+- [saas.design](https://saas.design/) - Websites, ads and videos from leading SaaS companies in one gallery. Access: Free. New.
 
 ## More Galleries
 
@@ -86,4 +86,4 @@ Curated galleries of websites, landing pages and single page sections.
 
 ## Standout Portfolio Sites
 
-- [Eunjeong Yoo](https://eunjeongyoo.com/) - Portfolio of a 3D artist and art director based in Tokyo and Seoul; featured on [Site of Sites](https://www.siteofsites.co/websites/eunjeong-yoo). Access: View only.
+- [Eunjeong Yoo](https://eunjeongyoo.com/) - Portfolio of a 3D artist and art director based in Tokyo and Seoul; featured on [Site of Sites](https://www.siteofsites.co/websites/eunjeong-yoo). Access: View only. New.

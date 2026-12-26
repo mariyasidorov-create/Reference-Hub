@@ -63,26 +63,26 @@ Established brand agencies in London, New York, Paris and the Netherlands, case-
 
 ## Case Studies and Press
 
-- [The Brand Identity](https://the-brandidentity.com/) - Curated identity case studies, interviews and typefaces, plus a store of curated design assets and a job board. Shared by Oleg Turbaba. Access: Free + shop.
+- [The Brand Identity](https://the-brandidentity.com/) - Curated identity case studies, interviews and typefaces, plus a store of curated design assets and a job board. Shared by Oleg Turbaba. Access: Freemium (Free + shop).
 - [BP&O (Richard Baird)](https://bpando.org/) - Branding, packaging and opinion: critical reviews of identities. Access: Free.
 - [Mindsparkle Mag](https://mindsparklemag.com/) - Daily branding, web and packaging projects. Access: Free.
 - [Identity Designed](https://identitydesigned.com/) - Long-form identity case studies by David Airey. Access: Free.
-- [Brand New (UnderConsideration)](https://www.underconsideration.com/brandnew/) - Opinions on corporate and brand identity work since 2006. Access: Free + paid.
-- [Logo Histories (Richard Baird)](https://www.logohistories.com/) - 200+ stories behind iconic logos and identities. Found via Sidebar. Access: Free + paid.
+- [Brand New (UnderConsideration)](https://www.underconsideration.com/brandnew/) - Opinions on corporate and brand identity work since 2006. Access: Freemium (Free + paid).
+- [Logo Histories (Richard Baird)](https://www.logohistories.com/) - 200+ stories behind iconic logos and identities. Found via Sidebar. Access: Freemium (Free + paid).
 - [The Brand Identity: Features](https://the-brandidentity.com/features) - Archive of all identity case studies, interviews and typeface releases on The Brand Identity. Access: Free.
 
 ## Guidelines and Archives
 
-- [Standards Manual](https://standardsmanual.com/) - Reissues of classic brand manuals: NASA, NYCTA, EPA. Access: Shop.
+- [Standards Manual](https://standardsmanual.com/) - Reissues of classic brand manuals: NASA, NYCTA, EPA. Access: Paid (Shop).
 - [Branding Style Guides](https://brandingstyleguides.com/) - Searchable archive of public brand guidelines. Access: Free.
-- [Logo Archive](https://www.logo-archive.org/) - Modernist logos and trademark history, with the Logo Archive zine. Access: Free + shop.
+- [Logo Archive](https://www.logo-archive.org/) - Modernist logos and trademark history, with the Logo Archive zine. Access: Freemium (Free + shop).
 
 ## Custom Typefaces for Brands
 
-- [NaN](https://nan.xyz/) - Foundry behind Lyft's Rebel Sans (with Koto). From Oleg Turbaba's posts. Access: Paid licences.
-- [Swiss Typefaces](https://www.swisstypefaces.com/) - Swiss Post Sans and many brand faces. From Oleg Turbaba's posts. Access: Paid licences.
-- [MCKL (Jeremy Mickel)](https://mckltype.com/) - Tally for Intuit's rebrand. From Oleg Turbaba's posts. Access: Paid licences.
-- [Dalton Maag](https://www.daltonmaag.com/) - Bespoke brand typefaces for Netflix, Amazon, Intel. Access: Paid licences.
+- [NaN](https://nan.xyz/) - Foundry behind Lyft's Rebel Sans (with Koto). From Oleg Turbaba's posts. Access: Paid (Paid licences).
+- [Swiss Typefaces](https://www.swisstypefaces.com/) - Swiss Post Sans and many brand faces. From Oleg Turbaba's posts. Access: Paid (Paid licences).
+- [MCKL (Jeremy Mickel)](https://mckltype.com/) - Tally for Intuit's rebrand. From Oleg Turbaba's posts. Access: Paid (Paid licences).
+- [Dalton Maag](https://www.daltonmaag.com/) - Bespoke brand typefaces for Netflix, Amazon, Intel. Access: Paid (Paid licences).
 
 ## Books
 

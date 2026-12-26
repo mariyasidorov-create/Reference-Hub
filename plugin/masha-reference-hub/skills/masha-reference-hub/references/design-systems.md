@@ -47,29 +47,29 @@ Corporate design systems, their motion guidelines, official Figma kits and tools
 - [Untitled UI](https://www.untitledui.com/) - Large Figma UI kit and design system. Access: Freemium.
 - [IxDF: Design Systems](https://ixdf.org/literature/topics/design-systems) - Articles on design systems. Access: Free.
 - [Spotify Design](https://spotify.design/) - Spotify's design team blog and tools. Access: Free.
-- [FigmaLint](https://www.figma.com/community/plugin/1521241390290871981/figmalint) - Free Figma plugin for auditing tokens, components and accessibility. Access: Free.
+- [FigmaLint](https://www.figma.com/community/plugin/1521241390290871981/figmalint) - Free Figma plugin for auditing tokens, components and accessibility. Access: Free. New.
 
 ## Official Figma Kits
 
-- [Apple Design Resources on Figma](https://www.figma.com/@apple) - Official iOS, iPadOS, macOS, watchOS and visionOS kits and app icon templates. Access: Free Figma Community file.
-- [iOS and iPadOS 27 (Apple)](https://www.figma.com/community/file/1651309003795292092/ios-and-ipados-27) - Apple's latest official iOS UI kit. Access: Free Figma Community file.
-- [Material 3 Design Kit (Google)](https://www.figma.com/community/file/1035203688168086460/material-3-design-kit) - Official Material Design kit. Access: Free Figma Community file.
-- [ServiceNow on Figma: Workspace kits](https://www.figma.com/@servicenow) - Workspace components, AI components, conversational patterns, data viz and dashboards. Access: Free Figma Community file.
-- [Workspace → AI Components (ServiceNow)](https://www.figma.com/community/file/1630646961731119676/workspace-ai-components) - Original of the AI components kit. Access: Free Figma Community file.
-- [Cloudscape Component Library (AWS)](https://www.figma.com/community/file/1585292872561164967/cds-component-library-2-0-3) - Official AWS Cloudscape Figma library. Access: Free Figma Community file.
-- [Microsoft Fluent 2 Web](https://www.figma.com/community/file/836828295772957889/microsoft-fluent-2-web) - Official Fluent 2 web kit by Microsoft. Access: Free Figma Community file.
-- [Carbon Design System v11 (IBM)](https://www.figma.com/community/file/1157761560874207208/v11-carbon-design-system) - Official IBM Carbon kit. Access: Free Figma Community file.
-- [Carbon Native Mobile, beta (IBM)](https://www.figma.com/community/file/1344750386424877272/beta-carbon-native-mobile-carbon-design-system) - IBM's native mobile components. Access: Free Figma Community file.
-- [Polaris UI Kit (Shopify)](https://www.figma.com/community/file/1554895871000783188/polaris-ui-kit-community) - Official Shopify admin kit. Access: Free Figma Community file.
-- [Admin Extensions UI Kit (Shopify)](https://www.figma.com/community/file/1265417558571498993/admin-extensions-ui-kit) - Shopify kit for app extensions in the admin. Access: Free Figma Community file.
-- [Primer Web (GitHub)](https://www.figma.com/community/file/854767373644076713/primer-web) - Official GitHub Primer kit. Access: Free Figma Community file.
-- [ADS Foundations (Atlassian)](https://www.figma.com/community/file/1527530559648073327/ads-foundations) - Atlassian colours, type, spacing and icons. Access: Free Figma Community file.
-- [ADS Components (Atlassian)](https://www.figma.com/community/file/1527532229258392178/ads-components) - Atlassian component library. Access: Free Figma Community file.
-- [Lightning Design System: Components for Web (Salesforce)](https://www.figma.com/community/file/1399892502513202095/components-for-web-lightning-design-system-2) - Official SLDS 2 components. Access: Free Figma Community file.
-- [SLDS Web Components v2 Style Guide (Salesforce)](https://www.figma.com/community/file/1415017035637927819/style-guide-slds-web-components-v2) - Salesforce style guide. Access: Free Figma Community file.
-- [Simple Design System (Figma)](https://www.figma.com/community/file/1380235722331273046/simple-design-system) - Figma's reference design system with variables and code. Access: Free Figma Community file.
-- [macOS 27 (Apple)](https://www.figma.com/community/file/1651309434229735362/macos-27) - Apple's official macOS kit. Access: Free Figma Community file.
-- [App Icon Template: iOS, iPadOS and watchOS 27 (Apple)](https://www.figma.com/community/file/1645923469870515372/app-icon-template-ios-ipados-and-watchos-27) - Apple's official app icon template. Access: Free Figma Community file.
+- [Apple Design Resources on Figma](https://www.figma.com/@apple) - Official iOS, iPadOS, macOS, watchOS and visionOS kits and app icon templates. Access: Free (Free Figma Community file).
+- [iOS and iPadOS 27 (Apple)](https://www.figma.com/community/file/1651309003795292092/ios-and-ipados-27) - Apple's latest official iOS UI kit. Access: Free (Free Figma Community file).
+- [Material 3 Design Kit (Google)](https://www.figma.com/community/file/1035203688168086460/material-3-design-kit) - Official Material Design kit. Access: Free (Free Figma Community file).
+- [ServiceNow on Figma: Workspace kits](https://www.figma.com/@servicenow) - Workspace components, AI components, conversational patterns, data viz and dashboards. Access: Free (Free Figma Community file).
+- [Workspace → AI Components (ServiceNow)](https://www.figma.com/community/file/1630646961731119676/workspace-ai-components) - Original of the AI components kit. Access: Free (Free Figma Community file).
+- [Cloudscape Component Library (AWS)](https://www.figma.com/community/file/1585292872561164967/cds-component-library-2-0-3) - Official AWS Cloudscape Figma library. Access: Free (Free Figma Community file).
+- [Microsoft Fluent 2 Web](https://www.figma.com/community/file/836828295772957889/microsoft-fluent-2-web) - Official Fluent 2 web kit by Microsoft. Access: Free (Free Figma Community file).
+- [Carbon Design System v11 (IBM)](https://www.figma.com/community/file/1157761560874207208/v11-carbon-design-system) - Official IBM Carbon kit. Access: Free (Free Figma Community file).
+- [Carbon Native Mobile, beta (IBM)](https://www.figma.com/community/file/1344750386424877272/beta-carbon-native-mobile-carbon-design-system) - IBM's native mobile components. Access: Free (Free Figma Community file).
+- [Polaris UI Kit (Shopify)](https://www.figma.com/community/file/1554895871000783188/polaris-ui-kit-community) - Official Shopify admin kit. Access: Free (Free Figma Community file).
+- [Admin Extensions UI Kit (Shopify)](https://www.figma.com/community/file/1265417558571498993/admin-extensions-ui-kit) - Shopify kit for app extensions in the admin. Access: Free (Free Figma Community file).
+- [Primer Web (GitHub)](https://www.figma.com/community/file/854767373644076713/primer-web) - Official GitHub Primer kit. Access: Free (Free Figma Community file).
+- [ADS Foundations (Atlassian)](https://www.figma.com/community/file/1527530559648073327/ads-foundations) - Atlassian colours, type, spacing and icons. Access: Free (Free Figma Community file).
+- [ADS Components (Atlassian)](https://www.figma.com/community/file/1527532229258392178/ads-components) - Atlassian component library. Access: Free (Free Figma Community file).
+- [Lightning Design System: Components for Web (Salesforce)](https://www.figma.com/community/file/1399892502513202095/components-for-web-lightning-design-system-2) - Official SLDS 2 components. Access: Free (Free Figma Community file).
+- [SLDS Web Components v2 Style Guide (Salesforce)](https://www.figma.com/community/file/1415017035637927819/style-guide-slds-web-components-v2) - Salesforce style guide. Access: Free (Free Figma Community file).
+- [Simple Design System (Figma)](https://www.figma.com/community/file/1380235722331273046/simple-design-system) - Figma's reference design system with variables and code. Access: Free (Free Figma Community file).
+- [macOS 27 (Apple)](https://www.figma.com/community/file/1651309434229735362/macos-27) - Apple's official macOS kit. Access: Free (Free Figma Community file).
+- [App Icon Template: iOS, iPadOS and watchOS 27 (Apple)](https://www.figma.com/community/file/1645923469870515372/app-icon-template-ios-ipados-and-watchos-27) - Apple's official app icon template. Access: Free (Free Figma Community file).
 - [Apple Design Resources](https://developer.apple.com/design/resources/) - Apple's kits for Figma, Sketch and Photoshop, plus SF fonts and symbols. Access: Free.
 - [Best Figma UI Kits and Design Systems (Untitled UI)](https://www.untitledui.com/blog/figma-ui-kits) - Untitled UI's roundup of Figma kits and systems. Access: Free.
 
@@ -94,7 +94,7 @@ Corporate design systems, their motion guidelines, official Figma kits and tools
 - [Norwegian Design Systems](https://github.com/siiron/norwegian-design-systems) - List of public design systems in Norway. Access: Free.
 - [Design System Central](https://designsystemcentral.com/) - Directory of design systems, tools and learning resources. Access: Free.
 - [Design Systems Hub (Pixelflips)](https://dshub.pixelflips.com/) - Hub of design-system articles, tools and examples. Access: Free.
-- [DS Playground (Figma Community)](https://www.figma.com/community/file/1160661639090056437) - Figma file of games and exercises for learning design-system concepts. Access: Free Figma Community file.
+- [DS Playground (Figma Community)](https://www.figma.com/community/file/1160661639090056437) - Figma file of games and exercises for learning design-system concepts. Access: Free (Free Figma Community file).
 - [Design Systems Media](https://designsystems.media/) - Library of talks, podcasts and videos on design systems. Access: Free.
 - [Design Systems Club [Каталог отечественных дизайн-систем]](http://designsystemsclub.ru/) - Catalogue of Russian-language product design systems. Access: Free.
 - [Design System Awards (zeroheight)](https://zeroheight.com/events/design-system-awards/) - Annual awards showcasing strong design systems and teams. Access: Free.
@@ -228,9 +228,9 @@ Corporate design systems, their motion guidelines, official Figma kits and tools
 - [Design Tokens: Future of Design Systems](https://bootcamp.uxdesign.cc/design-tokens-future-of-design-systems-ccdb15ee2db) - Overview of where tokens are going. Access: Free.
 - [Optimising Your Design System with Figma Variables](https://uxdesign.cc/design-system-figma-variables-f3d9c4351bcc) - Variables in a system. Access: Free.
 - [Tokens Glossary (Marta Conde)](https://continuous-daughter-04a.notion.site/Tokens-glossary-1173d7f0081280b8b64ce1115529e050) - Glossary of token terms. Access: Free.
-- [Naming Tokens in Design Systems — Figma Toolkit (Marta Conde)](https://www.figma.com/community/file/1096728307713953219) - Figma toolkit for planning token names. Access: Free Figma Community file.
+- [Naming Tokens in Design Systems — Figma Toolkit (Marta Conde)](https://www.figma.com/community/file/1096728307713953219) - Figma toolkit for planning token names. Access: Free (Free Figma Community file).
 - [Awesome Design Tokens](https://github.com/sturobson/Awesome-Design-Tokens) - Awesome list of token articles, tools and talks. Access: Free.
-- [Vodafone UK Variables Taxonomy Map (Figma)](https://www.figma.com/community/file/1339950482183709250) - Vodafone's variable taxonomy as a Figma file. Access: Free Figma Community file.
+- [Vodafone UK Variables Taxonomy Map (Figma)](https://www.figma.com/community/file/1339950482183709250) - Vodafone's variable taxonomy as a Figma file. Access: Free (Free Figma Community file).
 - [Design Token Taxonomy Map (Miro)](https://miro.com/miroverse/design-token-taxonomy-map/) - Miro template for mapping token taxonomy. Access: Free.
 - [Token Hunter Game](https://tokens-game.vercel.app/) - Game for practising token naming. Access: Free.
 - [Design Tokens Visualizer](https://design-tokens-visualizer.vercel.app/) - Visualise token relationships. Access: Free.
@@ -254,9 +254,9 @@ Corporate design systems, their motion guidelines, official Figma kits and tools
 - [Content Style Guides Library](https://emiliasuarezazar.notion.site/csg-library) - Collection of public content style guides. Access: Free.
 - [5 Steps for Including Motion Design in Your System](https://www.designsystems.com/5-steps-for-including-motion-design-in-your-system/) - Adding motion to a system. Access: Free.
 - [How Do Design Systems Incorporate Motion Design?](https://blog.prototypr.io/how-do-design-systems-incorporate-motion-design-a8c10e9a2e72) - Survey of motion in systems. Access: Free.
-- [Impact Atlas (Figma plugin)](https://www.figma.com/community/plugin/1643205375147564994/impact-atlas) - Plugin to map where components are used before changing them. Access: Free Figma plugin.
-- [Supa Design Tokens (Figma plugin)](https://www.figma.com/community/plugin/1520709447715571667/supa-design-tokens-beta) - Token management plugin (beta). Access: Free Figma plugin.
-- [Figmentation (Figma plugin)](https://www.figma.com/community/plugin/1520087586956139218/figmentation) - Extract design tokens directly from a file. Access: Free Figma plugin.
+- [Impact Atlas (Figma plugin)](https://www.figma.com/community/plugin/1643205375147564994/impact-atlas) - Plugin to map where components are used before changing them. Access: Free (Free Figma plugin).
+- [Supa Design Tokens (Figma plugin)](https://www.figma.com/community/plugin/1520709447715571667/supa-design-tokens-beta) - Token management plugin (beta). Access: Free (Free Figma plugin).
+- [Figmentation (Figma plugin)](https://www.figma.com/community/plugin/1520087586956139218/figmentation) - Extract design tokens directly from a file. Access: Free (Free Figma plugin).
 
 ## Process, Governance and Team
 
@@ -319,10 +319,10 @@ Corporate design systems, their motion guidelines, official Figma kits and tools
 - [Design Systems Doc Spec — Conformance](https://designsystemdocspec.org/conformance) - Spec for machine-readable design-system documentation. Access: Free.
 - [Most Design Systems Are Not Ready for AI (Nagarro)](https://www.nagarro.com/en/blog/designing-ai-ready-systems) - What an AI-ready system needs. Access: Free.
 - [Agent Readiness Checker (zeroheight)](https://zeroheight.com/arc/) - Check whether your system's docs work for AI agents. Access: Free.
-- [RMS Design System Engine (Rafael Matos da Silva)](https://github.com/rafaelmatosdasilva/rms-design-system-engine) - Open-source engine for Claude Code that brings design system health into one place: audits Figma library rules, lints code, measures Figma to code parity, tests accessibility, writes component specs and builds a live control center. Access: Free, open source (MIT).
-- [BELLA (Elleta McDaniel)](https://elleta.design/design-system) - Open design system that runs its author's site, with how it is made, who decides, where AI helps and the gate that stops drift from shipping. Builds on TJ Pitre's context-based design systems. Recommended by Vitaly Friedman. Access: Free.
-- [Design System Tactics](https://www.designsystemtactics.com/tactics) - Actionable tactics for every stage of a design system, from alignment workshops and governance to tokens and AI. Access: Free.
-- [Building An AI-Ready Design System Library (Christine Vallaure)](https://christinevallaure.substack.com/p/building-an-ai-ready-design-system) - Hands-on guide to a design system that starts in code and syncs to Figma with MCP. Access: Free.
+- [RMS Design System Engine (Rafael Matos da Silva)](https://github.com/rafaelmatosdasilva/rms-design-system-engine) - Open-source engine for Claude Code that brings design system health into one place: audits Figma library rules, lints code, measures Figma to code parity, tests accessibility, writes component specs and builds a live control center. Access: Open source (Free, open source (MIT)).
+- [BELLA (Elleta McDaniel)](https://elleta.design/design-system) - Open design system that runs its author's site, with how it is made, who decides, where AI helps and the gate that stops drift from shipping. Builds on TJ Pitre's context-based design systems. Recommended by Vitaly Friedman. Access: Free. New.
+- [Design System Tactics](https://www.designsystemtactics.com/tactics) - Actionable tactics for every stage of a design system, from alignment workshops and governance to tokens and AI. Access: Free. New.
+- [Building An AI-Ready Design System Library (Christine Vallaure)](https://christinevallaure.substack.com/p/building-an-ai-ready-design-system) - Hands-on guide to a design system that starts in code and syncs to Figma with MCP. Access: Free. New.
 
 ## Surveys and Reports
 

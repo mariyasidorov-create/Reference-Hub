@@ -10,10 +10,10 @@ Content style guides and writing for interfaces.
 
 ## Books
 
-- [Microcopy: The Complete Guide (Kinneret Yifrah)](https://www.microcopybook.com/) - The best book on interface microcopy, 2nd edition. Access: Book to buy or borrow.
-- [Writing Is Designing (Michael J. Metts, Andy Welfle)](https://rosenfeldmedia.com/books/writing-is-designing/) - Words as part of the user experience. Access: Book to buy or borrow.
-- [Strategic Writing for UX (Torrey Podmajersky)](https://www.oreilly.com/library/view/strategic-writing-for/9781492049388/) - Voice charts and UX text patterns. Access: Book to buy or borrow.
-- [Content Design (Sarah Winters)](https://contentdesign.london/) - The book and school that defined content design. Access: Book to buy or borrow.
+- [Microcopy: The Complete Guide (Kinneret Yifrah)](https://www.microcopybook.com/) - The best book on interface microcopy, 2nd edition. Access: Book (Book to buy or borrow).
+- [Writing Is Designing (Michael J. Metts, Andy Welfle)](https://rosenfeldmedia.com/books/writing-is-designing/) - Words as part of the user experience. Access: Book (Book to buy or borrow).
+- [Strategic Writing for UX (Torrey Podmajersky)](https://www.oreilly.com/library/view/strategic-writing-for/9781492049388/) - Voice charts and UX text patterns. Access: Book (Book to buy or borrow).
+- [Content Design (Sarah Winters)](https://contentdesign.london/) - The book and school that defined content design. Access: Book (Book to buy or borrow).
 
 ## Guidelines
 

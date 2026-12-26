@@ -19,7 +19,7 @@ Museums and archives by region: the Americas, Africa, Oceania, East and Southeas
 - [Zeitz MOCAA](https://zeitzmocaa.museum/) - Contemporary art from Africa in a converted grain silo, Cape Town. Access: Paid.
 - [National Museum of African Art (Smithsonian)](https://africa.si.edu/) - Traditional and modern African art with online collection. Access: Free.
 - [Contemporary And (C&)](https://contemporaryand.com/) - Magazine on contemporary art from Africa and the diaspora. Access: Free.
-- [Iziko Museums of South Africa](https://www.iziko.org.za/) - Cape Town national museums of art and social history. Access: Paid entry.
+- [Iziko Museums of South Africa](https://www.iziko.org.za/) - Cape Town national museums of art and social history. Access: Visit (Paid entry).
 
 ## Oceania
 
@@ -35,7 +35,7 @@ Museums and archives by region: the Americas, Africa, Oceania, East and Southeas
 - [Chinese Text Project](https://ctext.org/) - Pre-modern Chinese texts from the oracle bones onwards, with translations. Access: Free.
 - [International Dunhuang Programme](https://idp.bl.uk/) - Manuscripts and paintings from the Silk Road. Access: Free.
 - [National Museum of Korea](https://www.museum.go.kr/site/eng/home) - Korean art and archaeology in Seoul. Access: Free.
-- [MMCA — National Museum of Modern and Contemporary Art, Korea](https://www.mmca.go.kr/eng/) - Korean modern art and design. Access: Mixed: free site, paid entry.
+- [MMCA — National Museum of Modern and Contemporary Art, Korea](https://www.mmca.go.kr/eng/) - Korean modern art and design. Access: Visit (Mixed: free site, paid entry).
 - [ColBase (Japan National Museums)](https://colbase.nich.go.jp/?locale=en) - Collections of Japan's four national museums. Access: Free.
 - [Japan Search](https://jpsearch.go.jp/?lang=en) - Portal to Japanese digital archives. Access: Free.
 - [21_21 DESIGN SIGHT](https://www.2121designsight.jp/en/) - Tokyo design museum founded by Issey Miyake. Access: Paid.
@@ -56,8 +56,8 @@ Museums and archives by region: the Americas, Africa, Oceania, East and Southeas
 
 - [BID — Bienal Iberoamericana de Diseño (Ibero-American Design Biennial)](https://www.bid-dimad.org/) - Biennial and archive of design from Spain, Portugal and Latin America. Access: Free.
 - [Bienal Internacional del Cartel en México (International Poster Biennial in Mexico)](https://bienalcartel.org/) - One of the longest-running poster biennials, since 1990. Access: Free.
-- [Museo Franz Mayer (Franz Mayer Museum, Mexico City)](https://franzmayer.org.mx/) - Decorative arts and design museum, hosts World Press Photo and design shows. Access: Paid entry.
-- [MODO — Museo del Objeto del Objeto (Museum of the Object, Mexico City)](https://elmodo.mx/) - Collection of everyday packaging, labels and graphic ephemera. Access: Paid entry.
+- [Museo Franz Mayer (Franz Mayer Museum, Mexico City)](https://franzmayer.org.mx/) - Decorative arts and design museum, hosts World Press Photo and design shows. Access: Visit (Paid entry).
+- [MODO — Museo del Objeto del Objeto (Museum of the Object, Mexico City)](https://elmodo.mx/) - Collection of everyday packaging, labels and graphic ephemera. Access: Visit (Paid entry).
 - [Center for the Study of Political Graphics](https://www.politicalgraphics.org/) - Large archive of protest posters, including Cuban OSPAAAL and Latin American work. Access: Free.
 - [Memoria Chilena (Chilean Memory, National Library of Chile)](https://www.memoriachilena.gob.cl/) - Digital heritage portal with Chilean posters, magazines and graphic history. Access: Free.
 - [Felipe Taborda, Julius Wiedemann — Latin American Graphic Design](https://openlibrary.org/works/OL16112440W) - Survey of graphic design across Latin America. Book page on Open Library; publisher: Taschen. Access: Book.
@@ -70,21 +70,21 @@ Museums and archives by region: the Americas, Africa, Oceania, East and Southeas
 
 ## South Asia: Graphic Design
 
-- [NID — National Institute of Design (Ahmedabad)](https://www.nid.edu/) - India's leading design school since 1961, with archive and publications. Access: Paid tuition.
-- [Ek Type](https://ektype.in/) - Indian foundry for multi-script Indic typefaces, many open source. Access: Free + paid.
-- [Indian Type Foundry](https://www.indiantypefoundry.com/) - Indian foundry behind Fontshare, Latin and Indic families. Access: Free + paid.
-- [MAP — Museum of Art & Photography (Bengaluru)](https://map-india.org/) - Indian art, photography, popular and print culture, with an online collection. Access: Free online, paid entry.
+- [NID — National Institute of Design (Ahmedabad)](https://www.nid.edu/) - India's leading design school since 1961, with archive and publications. Access: Paid (Paid tuition).
+- [Ek Type](https://ektype.in/) - Indian foundry for multi-script Indic typefaces, many open source. Access: Freemium (Free + paid).
+- [Indian Type Foundry](https://www.indiantypefoundry.com/) - Indian foundry behind Fontshare, Latin and Indic families. Access: Freemium (Free + paid).
+- [MAP — Museum of Art & Photography (Bengaluru)](https://map-india.org/) - Indian art, photography, popular and print culture, with an online collection. Access: Visit (Free online, paid entry).
 - [Indian Memory Project](https://www.indianmemoryproject.com/) - Visual and oral archive of the Indian subcontinent through family photographs. Access: Free.
-- [Kochi-Muziris Biennale](https://www.kochimuzirisbiennale.org/) - South Asia's largest contemporary art biennale. Access: Free + paid.
+- [Kochi-Muziris Biennale](https://www.kochimuzirisbiennale.org/) - South Asia's largest contemporary art biennale. Access: Freemium (Free + paid).
 
 ## East Asia: Graphic Design
 
 - [JAGDA — Japan Graphic Designers Association](https://www.jagda.or.jp/en/) - Association, awards and yearbooks of Japanese graphic design. Access: Free.
 - [Tokyo TDC — Tokyo Type Directors Club](https://tdctokyo.org/en/) - Annual international typography competition, strong in Asian type. Access: Free.
-- [Toyama Prefectural Museum of Art and Design](https://tad-toyama.jp/en/) - Home of the International Poster Triennial in Toyama and a major poster collection. Access: Paid entry.
+- [Toyama Prefectural Museum of Art and Design](https://tad-toyama.jp/en/) - Home of the International Poster Triennial in Toyama and a major poster collection. Access: Visit (Paid entry).
 - [Typojanchi (Seoul International Typography Biennale)](https://www.typojanchi.org/) - Typography biennale with archive of past editions. Access: Free.
 - [Taiwan Design Research Institute](https://www.tdri.org.tw/) - Taiwan's national design institute, exhibitions and research. Access: Free.
-- [justfont](https://justfont.com/) - Taiwanese foundry and writing on Chinese typography. Access: Free + paid.
+- [justfont](https://justfont.com/) - Taiwanese foundry and writing on Chinese typography. Access: Freemium (Free + paid).
 - [Thomas S. Mullaney — The Chinese Typewriter: A History](https://openlibrary.org/works/OL19723940W) - How Chinese script met mechanical writing. Book page on Open Library; publisher: MIT Press. Access: Book.
 
 ## Global Histories
@@ -92,4 +92,4 @@ Museums and archives by region: the Americas, Africa, Oceania, East and Southeas
 - [Jens Müller — The History of Graphic Design](https://openlibrary.org/works/OL19740098W) - Two-volume visual history, 1890 to today. Book page on Open Library; publisher: Taschen. Access: Book.
 - [Stephen J. Eskilson — Graphic Design: A New History](https://openlibrary.org/works/OL7914510W) - Survey of graphic design history in its social context. Book page on Open Library; publisher: Yale University Press. Access: Book.
 - [Google Fonts Knowledge: The world's writing systems](https://fonts.google.com/knowledge/introducing_type/the_worlds_writing_systems) - Primer on scripts beyond Latin. Access: Free.
-- [Typotheque](https://www.typotheque.com/) - Foundry and research on non-Latin scripts and multilingual type. Access: Free + paid.
+- [Typotheque](https://www.typotheque.com/) - Foundry and research on non-Latin scripts and multilingual type. Access: Freemium (Free + paid).

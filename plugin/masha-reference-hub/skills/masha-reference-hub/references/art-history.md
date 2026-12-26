@@ -4,7 +4,7 @@ Overviews of art history following Gombrich's The Story of Art, image databases 
 
 ## Timelines and Overviews
 
-- [The Story of Art (Phaidon)](https://www.phaidon.com/store/art/the-story-of-art-9780714832470/) - E. H. Gombrich's classic history of art; the chapter list is the skeleton of this topic. Access: Book to buy or borrow.
+- [The Story of Art (Phaidon)](https://www.phaidon.com/store/art/the-story-of-art-9780714832470/) - E. H. Gombrich's classic history of art; the chapter list is the skeleton of this topic. Access: Book (Book to buy or borrow).
 - [Heilbrunn Timeline of Art History (The Met)](https://www.metmuseum.org/toah/) - Essays and timelines by region and period, written by Met curators. Access: Free.
 - [Smarthistory](https://smarthistory.org/) - Free art history textbook with videos, ordered by period like Gombrich. Access: Free.
 - [Khan Academy: Arts and Humanities](https://www.khanacademy.org/humanities/art-history) - Smarthistory courses from prehistory to today. Access: Free.
@@ -34,36 +34,36 @@ Overviews of art history following Gombrich's The Story of Art, image databases 
 ## Gombrich 02: Art for Eternity
 
 - [Khan Academy: Ancient art and civilizations](https://www.khanacademy.org/humanities/ancient-art-civilizations) - Egypt, the Ancient Near East and the Aegean. Access: Free.
-- [Museo Egizio (Egyptian Museum, Turin)](https://museoegizio.it/en/) - The oldest museum devoted entirely to ancient Egypt. Access: Mixed: free site, paid entry.
+- [Museo Egizio (Egyptian Museum, Turin)](https://museoegizio.it/en/) - The oldest museum devoted entirely to ancient Egypt. Access: Visit (Mixed: free site, paid entry).
 
 ## Gombrich 03: The Great Awakening
 
-- [Acropolis Museum](https://www.acropolismuseum.gr/en) - Sculpture from the Athenian Acropolis. Access: Mixed: free site, paid entry.
-- [National Archaeological Museum, Athens](https://www.namuseum.gr/en/) - Greek art from prehistory to late antiquity. Access: Mixed: free site, paid entry.
+- [Acropolis Museum](https://www.acropolismuseum.gr/en) - Sculpture from the Athenian Acropolis. Access: Visit (Mixed: free site, paid entry).
+- [National Archaeological Museum, Athens](https://www.namuseum.gr/en/) - Greek art from prehistory to late antiquity. Access: Visit (Mixed: free site, paid entry).
 
 ## Gombrich 04: The Realm of Beauty
 
-- [Acropolis Museum](https://www.acropolismuseum.gr/en) - Classical and Hellenistic sculpture. Access: Mixed: free site, paid entry.
+- [Acropolis Museum](https://www.acropolismuseum.gr/en) - Classical and Hellenistic sculpture. Access: Visit (Mixed: free site, paid entry).
 
 ## Gombrich 05: World Conquerors
 
-- [Vatican Museums](https://www.museivaticani.va/content/museivaticani/en.html) - Roman sculpture and early Christian art. Access: Mixed: free site, paid entry.
+- [Vatican Museums](https://www.museivaticani.va/content/museivaticani/en.html) - Roman sculpture and early Christian art. Access: Visit (Mixed: free site, paid entry).
 - [Khan Academy: Art of Asia](https://www.khanacademy.org/humanities/art-asia) - Buddhist art of India, China and Japan. Access: Free.
 
 ## Gombrich 06: A Parting of Ways
 
 - [Hagia Sophia](https://www.hagiasophia.com/) - Byzantine architecture and mosaics in Istanbul. Access: Free.
-- [Ravenna Mosaici](https://www.ravennamosaici.it/en/) - Early Christian and Byzantine mosaics of Ravenna. Access: Mixed: free site, paid entry.
+- [Ravenna Mosaici](https://www.ravennamosaici.it/en/) - Early Christian and Byzantine mosaics of Ravenna. Access: Visit (Mixed: free site, paid entry).
 
 ## Gombrich 07: Looking Eastwards
 
 - [Khan Academy: Art of the Islamic world](https://www.khanacademy.org/humanities/art-islam) - Islamic art and architecture. Access: Free.
-- [National Palace Museum (國立故宮博物院)](https://www.npm.gov.tw/en/) - Chinese painting and calligraphy. Access: Mixed: free site, paid entry.
+- [National Palace Museum (國立故宮博物院)](https://www.npm.gov.tw/en/) - Chinese painting and calligraphy. Access: Visit (Mixed: free site, paid entry).
 
 ## Gombrich 08: Western Art in the Melting Pot
 
 - [e-codices](https://www.e-codices.unifr.ch/en) - Virtual library of medieval manuscripts from Switzerland. Access: Free.
-- [Bayeux Tapestry Museum](https://www.bayeuxmuseum.com/en/the-bayeux-tapestry/) - The 11th-century embroidered story of the Norman conquest. Access: Mixed: free site, paid entry.
+- [Bayeux Tapestry Museum](https://www.bayeuxmuseum.com/en/the-bayeux-tapestry/) - The 11th-century embroidered story of the Norman conquest. Access: Visit (Mixed: free site, paid entry).
 
 ## Gombrich 09: The Church Militant
 
@@ -72,7 +72,7 @@ Overviews of art history following Gombrich's The Story of Art, image databases 
 ## Gombrich 10: The Church Triumphant
 
 - [Chartres Cathedral](https://www.cathedrale-chartres.org/en/) - Gothic architecture and stained glass. Access: Free.
-- [Sainte-Chapelle](https://www.sainte-chapelle.fr/en) - Rayonnant Gothic chapel and its windows. Access: Mixed: free site, paid entry.
+- [Sainte-Chapelle](https://www.sainte-chapelle.fr/en) - Rayonnant Gothic chapel and its windows. Access: Visit (Mixed: free site, paid entry).
 
 ## Gombrich 11: Courtiers and Burghers
 
@@ -80,7 +80,7 @@ Overviews of art history following Gombrich's The Story of Art, image databases 
 
 ## Gombrich 12: The Conquest of Reality
 
-- [Uffizi Galleries](https://www.uffizi.it/en) - Florence: Giotto, Masaccio, Botticelli and the Renaissance. Access: Mixed: free site, paid entry.
+- [Uffizi Galleries](https://www.uffizi.it/en) - Florence: Giotto, Masaccio, Botticelli and the Renaissance. Access: Visit (Mixed: free site, paid entry).
 - [Closer to Van Eyck](https://closertovaneyck.kikirpa.be/) - The Ghent Altarpiece in microscopic detail. Access: Free.
 
 ## Gombrich 13: Tradition and Innovation I
@@ -93,31 +93,31 @@ Overviews of art history following Gombrich's The Story of Art, image databases 
 
 ## Gombrich 15: Harmony Attained
 
-- [Vatican Museums](https://www.museivaticani.va/content/museivaticani/en.html) - Raphael Rooms and the Sistine Chapel. Access: Mixed: free site, paid entry.
-- [Uffizi Galleries](https://www.uffizi.it/en) - Leonardo, Michelangelo and Raphael. Access: Mixed: free site, paid entry.
+- [Vatican Museums](https://www.museivaticani.va/content/museivaticani/en.html) - Raphael Rooms and the Sistine Chapel. Access: Visit (Mixed: free site, paid entry).
+- [Uffizi Galleries](https://www.uffizi.it/en) - Leonardo, Michelangelo and Raphael. Access: Visit (Mixed: free site, paid entry).
 
 ## Gombrich 16: Light and Colour
 
-- [Gallerie dell'Accademia di Venezia](https://www.gallerieaccademia.it/en) - Bellini, Giorgione, Titian and Venetian colour. Access: Mixed: free site, paid entry.
+- [Gallerie dell'Accademia di Venezia](https://www.gallerieaccademia.it/en) - Bellini, Giorgione, Titian and Venetian colour. Access: Visit (Mixed: free site, paid entry).
 
 ## Gombrich 17: The New Learning Spreads
 
 - [Albrecht Dürer (durer.org)](https://www.durer.org/) - Dürer's works and prints online. Access: Free.
-- [Kunsthistorisches Museum Wien](https://www.khm.at/en/) - Bruegel and the northern Renaissance. Access: Mixed: free site, paid entry.
+- [Kunsthistorisches Museum Wien](https://www.khm.at/en/) - Bruegel and the northern Renaissance. Access: Visit (Mixed: free site, paid entry).
 
 ## Gombrich 18: A Crisis of Art
 
-- [Museo del Prado](https://www.museodelprado.es/en) - El Greco, Titian and Mannerism. Access: Mixed: free site, paid entry.
+- [Museo del Prado](https://www.museodelprado.es/en) - El Greco, Titian and Mannerism. Access: Visit (Mixed: free site, paid entry).
 
 ## Gombrich 19: Vision and Visions
 
-- [Museo del Prado](https://www.museodelprado.es/en) - Velázquez and Spanish Baroque. Access: Mixed: free site, paid entry.
-- [Rubenshuis (Rubens House)](https://www.rubenshuis.be/en) - Rubens's home and studio in Antwerp. Access: Mixed: free site, paid entry.
+- [Museo del Prado](https://www.museodelprado.es/en) - Velázquez and Spanish Baroque. Access: Visit (Mixed: free site, paid entry).
+- [Rubenshuis (Rubens House)](https://www.rubenshuis.be/en) - Rubens's home and studio in Antwerp. Access: Visit (Mixed: free site, paid entry).
 
 ## Gombrich 20: The Mirror of Nature
 
-- [Rembrandt House Museum](https://www.rembrandthuis.nl/en/) - Rembrandt's house and etchings. Access: Mixed: free site, paid entry.
-- [Mauritshuis](https://www.mauritshuis.nl/en/) - Vermeer and the Dutch Golden Age. Access: Mixed: free site, paid entry.
+- [Rembrandt House Museum](https://www.rembrandthuis.nl/en/) - Rembrandt's house and etchings. Access: Visit (Mixed: free site, paid entry).
+- [Mauritshuis](https://www.mauritshuis.nl/en/) - Vermeer and the Dutch Golden Age. Access: Visit (Mixed: free site, paid entry).
 - [Essential Vermeer](https://www.essentialvermeer.com/) - Complete resource on Vermeer's paintings. Access: Free.
 
 ## Gombrich 21: Power and Glory I
@@ -126,7 +126,7 @@ Overviews of art history following Gombrich's The Story of Art, image databases 
 
 ## Gombrich 22: Power and Glory II
 
-- [Musée du Louvre](https://www.louvre.fr/en) - French Baroque painting and Versailles-era art. Access: Mixed: free site, paid entry.
+- [Musée du Louvre](https://www.louvre.fr/en) - French Baroque painting and Versailles-era art. Access: Visit (Mixed: free site, paid entry).
 
 ## Gombrich 23: The Age of Reason
 
@@ -135,16 +135,16 @@ Overviews of art history following Gombrich's The Story of Art, image databases 
 ## Gombrich 24: The Break in Tradition
 
 - [Tate: Romanticism](https://www.tate.org.uk/art/art-terms/r/romanticism) - Turner, Constable and Romanticism. Access: Free.
-- [Museo del Prado](https://www.museodelprado.es/en) - Goya. Access: Mixed: free site, paid entry.
+- [Museo del Prado](https://www.museodelprado.es/en) - Goya. Access: Visit (Mixed: free site, paid entry).
 
 ## Gombrich 25: Permanent Revolution
 
 - [Khan Academy: Becoming modern](https://www.khanacademy.org/humanities/becoming-modern) - Realism, Impressionism and the 19th century. Access: Free.
-- [Musée d'Orsay](https://www.musee-orsay.fr/en) - French art 1848–1914. Access: Mixed: free site, paid entry.
+- [Musée d'Orsay](https://www.musee-orsay.fr/en) - French art 1848–1914. Access: Visit (Mixed: free site, paid entry).
 
 ## Gombrich 26: In Search of New Standards
 
-- [Van Gogh Museum](https://www.vangoghmuseum.nl/en) - Post-Impressionism. Access: Mixed: free site, paid entry.
+- [Van Gogh Museum](https://www.vangoghmuseum.nl/en) - Post-Impressionism. Access: Visit (Mixed: free site, paid entry).
 
 ## Gombrich 27: Experimental Art
 

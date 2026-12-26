@@ -17,22 +17,22 @@ Type in use, free typefaces and independent Cyrillic and Latin foundries.
 
 ## Free Cyrillic Typefaces (OFL)
 
-- [Golos Text](https://fonts.google.com/specimen/Golos+Text) - Alexandra Korolkova, Vitaly Kuzmin (Paratype). UI sans built for clear reading at small sizes. Licence: SIL Open Font License 1.1. Access: Free (OFL).
-- [Onest](https://fonts.google.com/specimen/Onest) - Dmitri Voloshin, Andrey Kudryavtsev. Neutral grotesque for interfaces and long texts. Licence: SIL Open Font License 1.1. Access: Free (OFL).
-- [Manrope](https://fonts.google.com/specimen/Manrope) - Mikhail Sharanda. Modern geometric-grotesque, popular for product UI. Licence: SIL Open Font License 1.1. Access: Free (OFL).
-- [Inter](https://fonts.google.com/specimen/Inter) - Rasmus Andersson. The default UI sans of many design systems, variable, with Cyrillic. Licence: SIL Open Font License 1.1. Access: Free (OFL).
-- [Unbounded](https://fonts.google.com/specimen/Unbounded) - NaN. Wide display face with a strong Cyrillic. Licence: SIL Open Font License 1.1. Access: Free (OFL).
-- [IBM Plex Sans](https://fonts.google.com/specimen/IBM+Plex+Sans) - Mike Abbink, Bold Monday. IBM's corporate sans with full Cyrillic. Licence: SIL Open Font License 1.1. Access: Free (OFL).
-- [Fira Sans](https://fonts.google.com/specimen/Fira+Sans) - Carrois Apostrophe. Humanist sans from Mozilla, good for long reading. Licence: SIL Open Font License 1.1. Access: Free (OFL).
-- [PT Sans](https://fonts.google.com/specimen/PT+Sans) - ParaType. Public Types of Russia, one of the first free Cyrillic families. Licence: SIL Open Font License 1.1. Access: Free (OFL).
-- [PT Serif](https://fonts.google.com/specimen/PT+Serif) - ParaType. Serif companion to PT Sans. Licence: SIL Open Font License 1.1. Access: Free (OFL).
-- [Literata](https://fonts.google.com/specimen/Literata) - TypeTogether. Book serif made for Google Play Books, variable. Licence: SIL Open Font License 1.1. Access: Free (OFL).
-- [Source Serif 4](https://fonts.google.com/specimen/Source+Serif+4) - Frank Grießhammer (Adobe). Text serif with optical sizes. Licence: SIL Open Font License 1.1. Access: Free (OFL).
-- [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) - JetBrains. Monospace for code with ligatures. Licence: SIL Open Font License 1.1. Access: Free (OFL).
-- [Geologica](https://fonts.google.com/specimen/Geologica) - Monokrom. Variable sans with a 'sharpness' axis from Monokrom (Oslo). Licence: SIL Open Font License 1.1. Access: Free (OFL).
-- [Spectral](https://fonts.google.com/specimen/Spectral) - Production Type. Screen-first text serif. Licence: SIL Open Font License 1.1. Access: Free (OFL).
-- [Cormorant](https://fonts.google.com/specimen/Cormorant) - Christian Thalmann. Garamond-style display serif with full Cyrillic. Licence: SIL Open Font License 1.1. Access: Free (OFL).
-- [Roboto Flex](https://fonts.google.com/specimen/Roboto+Flex) - Font Bureau, with Cyrillic by Ilya Ruderman and Yury Ostromentsky. Highly variable Roboto. Licence: SIL Open Font License 1.1. Access: Free (OFL).
+- [Golos Text](https://fonts.google.com/specimen/Golos+Text) - Alexandra Korolkova, Vitaly Kuzmin (Paratype). UI sans built for clear reading at small sizes. Licence: SIL Open Font License 1.1. Access: Open source (Free (OFL)).
+- [Onest](https://fonts.google.com/specimen/Onest) - Dmitri Voloshin, Andrey Kudryavtsev. Neutral grotesque for interfaces and long texts. Licence: SIL Open Font License 1.1. Access: Open source (Free (OFL)).
+- [Manrope](https://fonts.google.com/specimen/Manrope) - Mikhail Sharanda. Modern geometric-grotesque, popular for product UI. Licence: SIL Open Font License 1.1. Access: Open source (Free (OFL)).
+- [Inter](https://fonts.google.com/specimen/Inter) - Rasmus Andersson. The default UI sans of many design systems, variable, with Cyrillic. Licence: SIL Open Font License 1.1. Access: Open source (Free (OFL)).
+- [Unbounded](https://fonts.google.com/specimen/Unbounded) - NaN. Wide display face with a strong Cyrillic. Licence: SIL Open Font License 1.1. Access: Open source (Free (OFL)).
+- [IBM Plex Sans](https://fonts.google.com/specimen/IBM+Plex+Sans) - Mike Abbink, Bold Monday. IBM's corporate sans with full Cyrillic. Licence: SIL Open Font License 1.1. Access: Open source (Free (OFL)).
+- [Fira Sans](https://fonts.google.com/specimen/Fira+Sans) - Carrois Apostrophe. Humanist sans from Mozilla, good for long reading. Licence: SIL Open Font License 1.1. Access: Open source (Free (OFL)).
+- [PT Sans](https://fonts.google.com/specimen/PT+Sans) - ParaType. Public Types of Russia, one of the first free Cyrillic families. Licence: SIL Open Font License 1.1. Access: Open source (Free (OFL)).
+- [PT Serif](https://fonts.google.com/specimen/PT+Serif) - ParaType. Serif companion to PT Sans. Licence: SIL Open Font License 1.1. Access: Open source (Free (OFL)).
+- [Literata](https://fonts.google.com/specimen/Literata) - TypeTogether. Book serif made for Google Play Books, variable. Licence: SIL Open Font License 1.1. Access: Open source (Free (OFL)).
+- [Source Serif 4](https://fonts.google.com/specimen/Source+Serif+4) - Frank Grießhammer (Adobe). Text serif with optical sizes. Licence: SIL Open Font License 1.1. Access: Open source (Free (OFL)).
+- [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) - JetBrains. Monospace for code with ligatures. Licence: SIL Open Font License 1.1. Access: Open source (Free (OFL)).
+- [Geologica](https://fonts.google.com/specimen/Geologica) - Monokrom. Variable sans with a 'sharpness' axis from Monokrom (Oslo). Licence: SIL Open Font License 1.1. Access: Open source (Free (OFL)).
+- [Spectral](https://fonts.google.com/specimen/Spectral) - Production Type. Screen-first text serif. Licence: SIL Open Font License 1.1. Access: Open source (Free (OFL)).
+- [Cormorant](https://fonts.google.com/specimen/Cormorant) - Christian Thalmann. Garamond-style display serif with full Cyrillic. Licence: SIL Open Font License 1.1. Access: Open source (Free (OFL)).
+- [Roboto Flex](https://fonts.google.com/specimen/Roboto+Flex) - Font Bureau, with Cyrillic by Ilya Ruderman and Yury Ostromentsky. Highly variable Roboto. Licence: SIL Open Font License 1.1. Access: Open source (Free (OFL)).
 
 ## Cyrillic Foundries
 
@@ -51,7 +51,7 @@ Type in use, free typefaces and independent Cyrillic and Latin foundries.
 
 - [205TF](https://www.205.tf/) - French type foundry. Access: Paid.
 - [Grilli Type](https://www.grillitype.com/) - Swiss type foundry. Access: Paid.
-- [Pangram Pangram](https://pangrampangram.com/) - Type foundry with free trial fonts. Access: Free trials.
+- [Pangram Pangram](https://pangrampangram.com/) - Type foundry with free trial fonts. Access: Freemium (Free trials).
 - [Fonts From Folch](https://www.fontsfromfolch.com/) - Type foundry. Access: Paid.
 - [Klim](https://klim.co.nz/) - New Zealand type foundry. Access: Paid.
 - [ABC Dinamo](https://abcdinamo.com/) - Swiss type foundry. Access: Paid.

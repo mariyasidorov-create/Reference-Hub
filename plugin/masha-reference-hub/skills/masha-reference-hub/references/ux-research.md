@@ -6,8 +6,8 @@ Research institutes, guidelines and articles on user experience.
 
 - [Human-AI interaction and agent UX: a reading list (Reference Hub guide)](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/guides/human-ai-interaction.md) - NN/g studies, IxDF articles and O'Reilly pieces on how people work with AI and agents, each summarised, plus principles for trustworthy agent design. Access: Free.
 - [Nielsen Norman Group](https://www.nngroup.com/) - UX research, articles and guidelines. Access: Free.
-- [Baymard Institute](https://baymard.com/) - E-commerce usability research: forms, checkout. Access: Partly paid.
-- [Smart Interface Design Patterns](https://smart-interface-design-patterns.com/) - Vitaly Friedman's blog and courses on interface patterns. Access: Partly paid.
+- [Baymard Institute](https://baymard.com/) - E-commerce usability research: forms, checkout. Access: Freemium (Partly paid).
+- [Smart Interface Design Patterns](https://smart-interface-design-patterns.com/) - Vitaly Friedman's blog and courses on interface patterns. Access: Freemium (Partly paid).
 - [Laws of UX](https://lawsofux.com/) - Psychological principles behind UX. Access: Free.
 - [Growth.Design](https://growth.design/) - Product teardowns told as comics. Access: Free.
 - [UX Matters](https://www.uxmatters.com/) - Articles on UX practice. Access: Free.

@@ -8,7 +8,7 @@ Museums, primary sources and hieroglyph tools, from Turin's Museo Egizio to free
 - [Museo Egizio Collections Online](https://collezioni.museoegizio.it/en-GB) - Search objects and papyri of the Turin collection. Access: Free.
 - [Rivista del Museo Egizio (Museo Egizio Journal)](https://rivista.museoegizio.it/) - Open-access research journal of the Turin museum, mostly in English. Access: Free.
 - [Petrie Museum of Egyptian and Sudanese Archaeology](https://www.ucl.ac.uk/culture/petrie-museum) - UCL collection of everyday objects, textiles and early writing. Access: Free.
-- [Grand Egyptian Museum](https://visit-gem.com/en/home) - New museum at Giza with the full Tutankhamun collection; official site and tickets. Access: Paid entry.
+- [Grand Egyptian Museum](https://visit-gem.com/en/home) - New museum at Giza with the full Tutankhamun collection; official site and tickets. Access: Visit (Paid entry).
 
 ## Research and Primary Sources
 

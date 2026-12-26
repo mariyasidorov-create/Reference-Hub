@@ -11,8 +11,8 @@ WCAG guides, accessible patterns and Figma plugins.
 - [IxDF: Accessibility](https://ixdf.org/literature/topics/accessibility) - Articles on accessible design. Access: Free.
 - [APCA (Myndex)](http://www.myndex.com/APCA/) - Original APCA contrast calculator by its author. Access: Free.
 - [Практики доступности интерфейсов — МТС [MTS interface accessibility practices]](https://a11y.mts.ru/) - Russian telecom's public accessibility guide. Access: Free.
-- [WCAG in Plain English (AAArdvark)](https://aaardvarkaccessibility.com/wcag-plain-english/) - Plain-language guide to every WCAG success criterion. Access: Free.
-- [Accessibility For Everyone (Laura Kalbag)](https://accessibilityforeveryone.site/) - The A Book Apart book, free to read online. Access: Free.
+- [WCAG in Plain English (AAArdvark)](https://aaardvarkaccessibility.com/wcag-plain-english/) - Plain-language guide to every WCAG success criterion. Access: Free. New.
+- [Accessibility For Everyone (Laura Kalbag)](https://accessibilityforeveryone.site/) - The A Book Apart book, free to read online. Access: Free. New.
 
 ## Figma Plugins
 
@@ -36,6 +36,6 @@ WCAG guides, accessible patterns and Figma plugins.
 - [Get started with Accessibility Scanner](https://support.google.com/accessibility/android/answer/6376570) - How to install, run and read the results of Accessibility Scanner. Access: Free.
 - [Test your app's accessibility (Android Developers)](https://developer.android.com/guide/topics/ui/accessibility/testing) - Manual, analysis and automated testing on Android: TalkBack, Switch Access, Scanner, Espresso checks. Access: Free.
 - [Accessibility testing in Jetpack Compose](https://developer.android.com/develop/ui/compose/accessibility/testing) - Semantics-based tests and automated checks for Compose UIs. Access: Free.
-- [Accessibility Test Framework for Android (Google)](https://github.com/google/Accessibility-Test-Framework-for-Android) - The open-source rule engine behind Accessibility Scanner and Espresso accessibility checks. Access: Free, open source.
+- [Accessibility Test Framework for Android (Google)](https://github.com/google/Accessibility-Test-Framework-for-Android) - The open-source rule engine behind Accessibility Scanner and Espresso accessibility checks. Access: Open source (Free, open source).
 - [Get started with TalkBack](https://support.google.com/accessibility/android/answer/6283677) - Official TalkBack guide for manual screen-reader testing on Android. Access: Free.
 - [Material Design 3: Accessibility](https://m3.material.io/foundations/designing/overview) - Material's accessibility foundations: structure, flow, element sizing and colour for Android apps. Access: Free.

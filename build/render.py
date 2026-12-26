@@ -1,6 +1,18 @@
-import json, sys, os
+import json, sys, os, collections, urllib.parse
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from tags import TAGS, COLORS, tag, update_added, is_new, NEW_DAYS
 data = json.load(open(sys.argv[1]))['files']
 REPO = sys.argv[2]
+ADDED = update_added(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'added.json'),
+                     [x[1] for t in data.values() for s in t.values() for x in s])
+def shield(label, value, color, link=None):
+    q = lambda v: urllib.parse.quote(v.replace('-', '--').replace('_', '__'))
+    img = f'![{label}: {value}](https://img.shields.io/badge/{q(label)}-{q(value)}-{color})' if label else f'![{value}](https://img.shields.io/badge/-{q(value)}-{color})'
+    return f'[{img}]({link})' if link else img
+def entry_tags(url, acc):
+    t = [f'`{tag(acc)}`']
+    if is_new(ADDED, url): t.append('`New`')
+    return ' '.join(t)
 
 ALIASES = {'branding': ['брендинг', 'айдентика', 'фирменный стиль', 'brand identity', 'logo', 'логотип', 'брендинговые агентства'], 'product-management': ['product management', 'продакт-менеджмент', 'управление продуктом', 'юнит-экономика', 'unit economics', 'метрики', 'управление проектами', 'project management', 'OKR'], 'brazil': ['Бразилия', 'Brasil'], 'ui-patterns': ['UI-паттерны', 'паттерны интерфейсов'], 'web-galleries': ['галереи сайтов', 'веб-референсы'], 'images-and-moodboards': ['мудборды', 'картинки'], 'color': ['цвет', 'палитры'], 'typography': ['типографика', 'шрифты', 'fonts'], 'motion': ['моушн', 'анимация', 'animation'], 'ux-research': ['UX-исследования'], 'component-libraries': ['библиотеки компонентов', 'UI-киты'], 'photo-archives': ['фотоархивы', 'стоки', 'stock'], 'portugal': ['Португалия'], 'awesome-lists': ['скиллы', 'awesome-списки'], 'icons-and-graphics': ['иконки', 'иллюстрации', 'icons'], 'tools': ['инструменты'], 'off-topic': ['оффтоп'], 'learning': ['обучение', 'книги', 'books'], 'graphic-design-history': ['история графического дизайна'], 'rtl': ['справа налево', 'арабский', 'иврит'], 'architecture': ['архитектура'], 'web-history': ['история веба'], 'ux-curators': ['кураторы', 'LinkedIn'], 'museums-and-galleries': ['музеи', 'галереи'], 'design-schools': ['школы дизайна', 'образование'], 'art-history': ['история искусства', 'художники', 'Гомбрих'], 'egypt': ['Египет'], 'ux-process': ['дизайн-процесс', 'About Face'], 'awards': ['премии', 'награды'], 'cinema': ['кино', 'титры'], 'magazines': ['журналы', 'газеты'], 'publishers': ['издательства'], 'online-learning': ['онлайн-обучение', 'курсы'], 'regions': ['регионы', 'страны'], 'design-systems': ['дизайн-системы', 'киты Figma'], 'design-to-code': ['дизайн в код', 'Figma MCP', 'вайбкодинг'], 'handoff': ['хендофф', 'передача в разработку', 'dev handoff'], 'research-and-testing': ['тестирование', 'исследования'], 'metrics-and-growth': ['метрики', 'рост', 'growth'], 'benchmarks': ['бенчмарк', 'конкуренты', 'competitors'], 'ecommerce': ['e-commerce', 'магазины', 'интернет-магазины', 'электронная коммерция', 'ритейл'], 'forms': ['формы', 'поля ввода'], 'tables-and-dashboards': ['таблицы', 'дашборды', 'data tables'], 'data-visualization': ['визуализация данных', 'графики', 'dataviz'], 'email-design': ['письма', 'email', 'рассылки', 'newsletters'], 'writing': ['тексты', 'UX-writing', 'микрокопи', 'microcopy'], 'accessibility': ['доступность', 'инклюзивность', 'a11y', 'WCAG'], 'mobile-design': ['мобильный дизайн', 'iOS', 'Android'], 'ai-and-creative-tech': ['AI', 'ИИ', '3D', 'креативный код'], 'english-for-designers': ['английский']}
 T = {
@@ -74,7 +86,12 @@ def esc(s): return s.replace('|','\\|')
 for slug,(title,desc,tags,rel) in T.items():
     secs = data.get(slug, {})
     n = sum(len(v) for v in secs.values())
-    L = ['---', f'title: {title}', 'aliases: ['+', '.join(ALIASES.get(slug,[]))+']', 'tags: ['+', '.join(tags)+']', f'entries: {n}', '---', '', f'# {title}', '', desc, '']
+    L = ['---', f'title: {title}', 'aliases: ['+', '.join(ALIASES.get(slug,[]))+']', 'tags: ['+', '.join(tags)+']', f'entries: {n}', '---', '', f'# {title}', '']
+    cnt = collections.Counter(tag(x[3]) for v in secs.values() for x in v)
+    nnew = sum(is_new(ADDED, x[1]) for v in secs.values() for x in v)
+    row = [shield('links', str(n), '24292f')] + ([shield('', f'{nnew} new', COLORS['New'])] if nnew else [])
+    row += [shield(tg, str(cnt[tg]), COLORS[tg]) for tg in TAGS if cnt[tg]]
+    L += [' '.join(row), '', desc, '']
     rl = [f'[{T[r][0]}]({r}.md)' for r in rel if r in T]
     if rl: L += ['Related: ' + ' · '.join(rl), '']
     L += ['[Back to the index](../README.md)', '', '## Contents', '']
@@ -85,26 +102,64 @@ for slug,(title,desc,tags,rel) in T.items():
         for name,url,d,acc in items:
             d = d.strip()
             if not d.endswith('.'): d += '.'
-            L.append(f'- [{name}]({url}) - {d} *{acc}.*')
+            det = f' *{acc}.*' if acc.strip().lower() != tag(acc).lower() else ''
+            L.append(f'- [{name}]({url}) - {d}{det} {entry_tags(url, acc)}')
         L.append('')
     open(f'{REPO}/topics/{slug}.md','w').write('\n'.join(L))
 
 total = sum(sum(len(v) for v in s.values()) for s in data.values())
-R = ['# Awesome Design References [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)', '',
+allnew = [(ADDED[x[1]], sl, x) for sl, ss in data.items() for v in ss.values() for x in v if is_new(ADDED, x[1])]
+BADGES = ' '.join([shield('links', str(total), '24292f'), shield('topics', str(len(T)), '24292f'),
+    shield('new this month', str(len(allnew)), COLORS['New']), shield('licence', 'CC0', '555555', 'LICENSE'),
+    shield('Claude', 'plugin', 'd97757'), shield('Obsidian', 'vault', '7c3aed'),
+    shield('site', 'GitHub Pages', '0969da', 'https://mariyasidorov-create.github.io/Reference-Hub/')])
+R = ['# Awesome Design References [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)', '', BADGES, '',
  'Curated references and learning material for product and graphic designers: interface patterns, galleries, type, motion, design systems, design to code, UX research and writing, product management and metrics, art and graphic design history, archives, museums, design schools and regions.', '',
  f'The list holds {total} checked links in {len(T)} topic files. Every topic file links to related topics, so the folder also works as an Obsidian vault with a connected graph.', '',
  '## Contents', '']
 for g,_ in GROUPS: R.append(f'- [{g}](#{g.lower().replace(" ","-")})')
+R.append('- [Recently Added](#recently-added)')
+R.append('- [Tags](#tags)')
 R.append('- [Guides](#guides)')
 R.append('- [Claude Plugin](#claude-plugin)')
 R.append('')
 for g, slugs in GROUPS:
     R += [f'## {g}', '']
+    gi = [x for sl in slugs for v in data.get(sl, {}).values() for x in v]
+    gc = collections.Counter(tag(x[3]) for x in gi); gn = sum(is_new(ADDED, x[1]) for x in gi)
+    R += [' '.join([shield('topics', str(len(slugs)), '24292f'), shield('links', str(len(gi)), '24292f')] + ([shield('', f'{gn} new', COLORS['New'])] if gn else []) + [shield(tg, str(gc[tg]), COLORS[tg]) for tg in TAGS if gc[tg]]), '']
     for s in slugs:
         t,d,_,_ = T[s]
         n = sum(len(v) for v in data.get(s,{}).values())
-        R.append(f'- [{t}](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/{s}.md) - {d[:-1]} ({n} links).')
+        nn = sum(is_new(ADDED, x[1]) for v in data.get(s,{}).values() for x in v)
+        R.append(f'- [{t}](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/topics/{s}.md) - {d[:-1]}' + (f' ({n} links, `{nn} new`).' if nn else f' ({n} links).'))
     R.append('')
+allnew.sort(key=lambda r: (r[0], r[2][0].lower()), reverse=True)
+R += ['## Recently Added', '', f'Links added in the last {NEW_DAYS} days, newest first. The 15 latest are here; [recently-added.md](recently-added.md) has all {len(allnew)}.', '']
+for d0, sl, (nm, u, ds, acc) in allnew[:15]:
+    ds = ds.strip(); ds += '' if ds.endswith('.') else '.'
+    R.append(f'- [{nm}]({u}) - `{tag(acc)}` {ds}')
+R += ['', '## Tags', '', 'Every link carries one access tag, and links added in the last ' + str(NEW_DAYS) + ' days also carry `New`. The detailed note (for example the price or licence) stays next to the tag where it says more.', '']
+TAGDESC = {'Free': 'free to use, sometimes with an account', 'Freemium': 'free plan or free part, paid upgrade', 'Paid': 'paid product, course, tuition or shop',
+    'Open source': 'open code or fonts under an open licence', 'Public domain': 'public domain or CC0 material', 'Open licence': 'Creative Commons or mixed licences, check each item',
+    'Book': 'a book to buy or borrow', 'Visit': 'a place to visit, usually with paid entry', 'View only': 'free to look at, not to reuse'}
+allcnt = collections.Counter(tag(x[3]) for ss in data.values() for v in ss.values() for x in v)
+R.append(' '.join(shield(tg, str(allcnt[tg]), COLORS[tg]) for tg in TAGS) + ' ' + shield('', 'New', COLORS['New']))
+R.append('')
+rows = [('Tag', 'Meaning', 'Links')] + [(f'`{tg}`', TAGDESC[tg][0].upper() + TAGDESC[tg][1:], str(allcnt[tg])) for tg in TAGS] + [('`New`', f'Added in the last {NEW_DAYS} days', str(len(allnew)))]
+w = [max(len(r[i]) for r in rows) for i in range(3)]
+fmt = lambda r: '| ' + ' | '.join(c.ljust(w[i]) for i, c in enumerate(r)) + ' |'
+R += [fmt(rows[0]), '| ' + ' | '.join('-' * w[i] for i in range(3)) + ' |'] + [fmt(r) for r in rows[1:]]
+R.append('')
+RA = ['# Recently Added', '', f'Links added to the hub in the last {NEW_DAYS} days, newest first.', '', '[Back to the index](README.md)', '']
+cur = None
+for d0, sl, (nm, u, ds, acc) in allnew:
+    if d0 != cur:
+        RA += ['', f'## {d0}', '']; cur = d0
+    ds = ds.strip(); ds += '' if ds.endswith('.') else '.'
+    RA.append(f'- [{nm}]({u}) - {ds} `{tag(acc)}` In [{T[sl][0]}](topics/{sl}.md).')
+RA += ['', '[Back to the index](README.md)', '']
+open(f'{REPO}/recently-added.md', 'w').write('\n'.join(RA))
 R += ['## Guides', '',
  '- [Figma Summer School: Designer to Builder](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/guides/designer-to-builder.md) - Map of the three live sessions by Riccardo Erra that take one component from Figma to merged code, with what each material teaches.',
  '- [Human-AI Interaction and Agent UX](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/guides/human-ai-interaction.md) - Reading list from Nielsen Norman Group, the Interaction Design Foundation and O\'Reilly on designing AI agents people can trust.', '',
@@ -158,7 +213,7 @@ for g, slugs in GROUPS:
             for nm, u, ds, a in it:
                 ds = ds.strip()
                 if ds and ds[-1] not in '.!?': ds += '.'
-                P.append(f'- [{nm}]({u}) - {ds} Access: {a}.')
+                P.append(f'- [{nm}]({u}) - {ds} Access: {tag(a)}' + (f' ({a})' if a.lower() != tag(a).lower() else '') + '.' + (' New.' if is_new(ADDED, u) else ''))
             P.append('')
         open(f'{PREF}/{s}.md', 'w').write('\n'.join(P))
     I.append('')

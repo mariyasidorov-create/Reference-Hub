@@ -39,4 +39,4 @@ Icon sets, illustration generators and graphic effects.
 ## Logos
 
 - [LogoLounge](https://www.logolounge.com/) - Logo trend reports and searchable logo database. Access: Paid.
-- [symbools: Trademarks & Symbols Vol. 2](https://www.symbools.com) - All 1,504 marks from Yasaburo Kuwayama's 1973 book, with designer and company. Free SVG and PNG for noncommercial use. Access: Free, noncommercial.
+- [symbools: Trademarks & Symbols Vol. 2](https://www.symbools.com) - All 1,504 marks from Yasaburo Kuwayama's 1973 book, with designer and company. Free SVG and PNG for noncommercial use. Access: Free (Free, noncommercial). New.

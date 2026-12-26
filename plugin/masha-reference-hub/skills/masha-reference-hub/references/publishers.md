@@ -17,4 +17,4 @@ Art, design and typography publishers worth following.
 - [Thames & Hudson](https://thamesandhudson.com/) - London art publisher with the World of Art series. Access: Paid.
 - [Lars Müller Publishers](https://www.lars-mueller-publishers.com/) - Swiss publisher of design, typography and architecture. Access: Paid.
 - [Hyphen Press](https://hyphenpress.co.uk/) - London publisher of typography and design history. Access: Paid.
-- [The MIT Press](https://mitpress.mit.edu/) - Design, media and architecture titles, many open access. Access: Mixed: free site, paid entry.
+- [The MIT Press](https://mitpress.mit.edu/) - Design, media and architecture titles, many open access. Access: Visit (Mixed: free site, paid entry).

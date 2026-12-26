@@ -14,4 +14,4 @@ Chart inspiration, history and guidelines.
 
 - [Datawrapper Academy](https://academy.datawrapper.de/) - Practical guides to chart choice and colour. Access: Free.
 - [Carbon: Data Visualization](https://carbondesignsystem.com/data-visualization/getting-started/) - IBM's chart guidelines and palettes. Access: Free.
-- [ServiceNow Workspace → Data Visualizations](https://www.figma.com/community/file/1630642438912651772/workspace-data-visualizations) - Official chart components in Figma. Access: Free Figma Community file.
+- [ServiceNow Workspace → Data Visualizations](https://www.figma.com/community/file/1630642438912651772/workspace-data-visualizations) - Official chart components in Figma. Access: Free (Free Figma Community file).

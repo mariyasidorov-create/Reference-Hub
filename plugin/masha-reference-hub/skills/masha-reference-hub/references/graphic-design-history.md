@@ -8,21 +8,21 @@ Archives, books and museums for every major movement from medieval manuscripts t
 - [Digital Dada Library (University of Iowa)](https://dada.lib.uiowa.edu/) - Full scans of Dada magazines and related publications. Access: Free.
 - [Blue Mountain Project (Princeton)](https://bluemountain.princeton.edu/) - Full-text issues of European avant-garde magazines, 1848–1923. Access: Free.
 - [Letterform Archive Online](https://oa.letterformarchive.org/) - Online collection of lettering, posters, magazines and type specimens in high resolution. Access: Free.
-- [Design Reviewed](https://designreviewed.com/) - Scans of 20th-century graphic design magazines such as Gebrauchsgraphik, TM and Neue Grafik. Access: Free, some for members.
+- [Design Reviewed](https://designreviewed.com/) - Scans of 20th-century graphic design magazines such as Gebrauchsgraphik, TM and Neue Grafik. Access: Freemium (Free, some for members).
 - [People's Graphic Design Archive](https://peoplesgdarchive.org/) - Crowd-sourced archive of graphic design history. Access: Free.
 - [Museum für Gestaltung Zürich, eMuseum](https://www.emuseum.ch/) - Posters and graphic design, especially the Swiss school. Access: Free.
 - [Cooper Hewitt Collection](https://collection.cooperhewitt.org/) - Smithsonian design museum collection: graphics, posters, type. Access: Free.
 - [AIGA Design Archives](https://designarchives.aiga.org/) - Work from AIGA competitions since the 1920s. Access: Free.
-- [Internet Archive](https://archive.org/) - Books, magazines, films and type specimens; public domain scans and controlled lending. Access: Free, account for lending.
-- [Open Library](https://openlibrary.org/) - Legal digital lending of books, like a library. Access: Free, account.
+- [Internet Archive](https://archive.org/) - Books, magazines, films and type specimens; public domain scans and controlled lending. Access: Free (Free, account for lending).
+- [Open Library](https://openlibrary.org/) - Legal digital lending of books, like a library. Access: Free (Free, account).
 - [Getty Publications Virtual Library](https://www.getty.edu/publications/virtuallibrary/) - Hundreds of Getty books as free, legal PDFs. Access: Free.
-- [Eye Magazine archive](https://www.eyemagazine.com/) - Articles from Eye magazine on graphic design history and criticism. Access: Partly free.
+- [Eye Magazine archive](https://www.eyemagazine.com/) - Articles from Eye magazine on graphic design history and criticism. Access: Freemium (Partly free).
 - [Fonts In Use](https://fontsinuse.com/) - Archive of typefaces in real-world work, including many historical pieces. Access: Free.
 - [Deutsche Digitale Bibliothek](https://www.deutsche-digitale-bibliothek.de/) - Digitised German libraries, archives and museums, including Gebrauchsgraphik and type specimens. Access: Free.
 - [Heidelberg historic literature – digitized](https://digi.ub.uni-heidelberg.de/) - Digitised Ver Sacrum, Jugend, Deutsche Kunst und Dekoration and manuscripts. Access: Free.
-- [НЭБ — Национальная электронная библиотека (National Electronic Library of Russia)](https://rusneb.ru/) - Russian publications: Niva magazine, type specimens, avant-garde books. Access: Free, some in reading rooms.
-- [Annual Report Archive](https://annualreport.gallery) - 3,000+ corporate annual report covers from 1945 to 1991, searchable by decade, industry, color and what is on the cover; has an MCP server. Found via @haonmade on Instagram. Access: Free.
-- [Internet Archive: Magazine Rack](https://archive.org/details/magazine_rack) - Thousands of digitised magazines from every decade, browsable and downloadable. Access: Free.
+- [НЭБ — Национальная электронная библиотека (National Electronic Library of Russia)](https://rusneb.ru/) - Russian publications: Niva magazine, type specimens, avant-garde books. Access: Visit (Free, some in reading rooms).
+- [Annual Report Archive](https://annualreport.gallery) - 3,000+ corporate annual report covers from 1945 to 1991, searchable by decade, industry, color and what is on the cover; has an MCP server. Found via @haonmade on Instagram. Access: Free. New.
+- [Internet Archive: Magazine Rack](https://archive.org/details/magazine_rack) - Thousands of digitised magazines from every decade, browsable and downloadable. Access: Free. New.
 
 ## Medieval Manuscripts and Calligraphy
 
@@ -42,8 +42,8 @@ Archives, books and museums for every major movement from medieval manuscripts t
 - [Hamilton Wood Type & Printing Museum](https://woodtype.org/) - Wood type and 19th-century American printing. Access: Free.
 - [Cees W. de Jong — Type: A Visual History of Typefaces & Graphic Styles](https://openlibrary.org/works/OL17586585W) - Two volumes of type specimens from 1628 to 1938. Book page on Open Library (editions, library loans); publisher: taschen.com. Access: Book.
 - [U&lc Back Issues](https://fontsinuse.com/tags/1309/uandlc) - ITC's magazine art-directed by Herb Lubalin, 1973–1999; Monotype released the PDFs for free. Access: Free.
-- [Illuminated Initial Letters & Ancient and Modern Alphabets (Internet Archive)](https://archive.org/details/illuminatediniti00unse) - Scanned public domain book of illuminated initials and historic alphabets. Access: Free, public domain.
-- [The Book of Ornamental Alphabets, Ancient and Modern (F. Delamotte, 1859)](https://archive.org/details/bookornamentala00delagoog) - Freeman Delamotte's Victorian sourcebook of ornamental alphabets and initials, scanned on the Internet Archive. Access: Free, public domain.
+- [Illuminated Initial Letters & Ancient and Modern Alphabets (Internet Archive)](https://archive.org/details/illuminatediniti00unse) - Scanned public domain book of illuminated initials and historic alphabets. Access: Public domain (Free, public domain). New.
+- [The Book of Ornamental Alphabets, Ancient and Modern (F. Delamotte, 1859)](https://archive.org/details/bookornamentala00delagoog) - Freeman Delamotte's Victorian sourcebook of ornamental alphabets and initials, scanned on the Internet Archive. Access: Public domain (Free, public domain). New.
 
 ## Victorian Era and Arts and Crafts
 
@@ -114,7 +114,7 @@ Archives, books and museums for every major movement from medieval manuscripts t
 
 ## Swiss Style
 
-- [Typografische Monatsblätter on Design Reviewed](https://designreviewed.com/) - TM issues since the 1930s: Ruder, Weingart, Zimmermann. Access: Free, some for members.
+- [Typografische Monatsblätter on Design Reviewed](https://designreviewed.com/) - TM issues since the 1930s: Ruder, Weingart, Zimmermann. Access: Freemium (Free, some for members).
 - [Emil Ruder — Typography](https://openlibrary.org/works/OL4926592W) - Ruder's typography textbook. Book page on Open Library (editions, library loans); publisher: niggli.ch. Access: Book.
 - [Karl Gerstner — Designing Programmes](https://openlibrary.org/works/OL3554793W) - Programmatic design, reprint. Book page on Open Library (editions, library loans); publisher: lars-mueller-publishers.com. Access: Book.
 - [Richard Hollis — Swiss Graphic Design: The Origins and Growth of an International Style](https://openlibrary.org/works/OL13663192W) - History of Swiss Style, 1920–1965. Book page on Open Library (editions, library loans); publisher: yalebooks.yale.edu. Access: Book.
@@ -127,7 +127,7 @@ Archives, books and museums for every major movement from medieval manuscripts t
 
 ## American Modernism and the New York School
 
-- [Herb Lubalin Study Center (Cooper Union)](https://lubalincenter.cooper.edu/) - Lubalin's archive: Fact, Eros, Avant Garde, U&lc. Access: Free, visit by appointment.
+- [Herb Lubalin Study Center (Cooper Union)](https://lubalincenter.cooper.edu/) - Lubalin's archive: Fact, Eros, Avant Garde, U&lc. Access: Visit (Free, visit by appointment).
 - [Adrian Shaughnessy — Herb Lubalin: American Graphic Designer](https://openlibrary.org/works/OL32646589W) - Monograph on Herb Lubalin. Book page on Open Library (editions, library loans); publisher: uniteditions.com. Access: Book.
 - [Paul Rand — Thoughts on Design](https://openlibrary.org/works/OL10531504W) - Paul Rand's manifesto. Book page on Open Library (editions, library loans); publisher: chroniclebooks.com. Access: Book.
 - [Clive Challis — Helmut Krone. The Book.](https://www.amazon.com/s?k=Helmut+Krone+The+Book) - Krone's advertising for VW and Audi. Access: Paid.
@@ -181,6 +181,6 @@ Archives, books and museums for every major movement from medieval manuscripts t
 
 ## Vintage Advertising
 
-- [Ad*Access (Duke University Libraries)](https://repository.duke.edu/dc/adaccess) - Thousands of US and Canadian print ads from 1911 to 1955, searchable by brand and category. Access: Free.
-- [The Advertising Archives](https://www.advertisingarchives.co.uk) - British and US print ads and magazine covers, searchable by brand and decade. Access: View free, licence to use.
-- [Vintage Ad Browser](https://www.vintageadbrowser.com) - Vintage ads sorted by category and year. Access: Free.
+- [Ad*Access (Duke University Libraries)](https://repository.duke.edu/dc/adaccess) - Thousands of US and Canadian print ads from 1911 to 1955, searchable by brand and category. Access: Free. New.
+- [The Advertising Archives](https://www.advertisingarchives.co.uk) - British and US print ads and magazine covers, searchable by brand and decade. Access: View only (View free, licence to use). New.
+- [Vintage Ad Browser](https://www.vintageadbrowser.com) - Vintage ads sorted by category and year. Access: Free. New.

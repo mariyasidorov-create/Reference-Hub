@@ -17,7 +17,7 @@ Research, patterns and history of online shopping.
 
 - [Shopify Blog](https://www.shopify.com/blog) - Articles on running and designing online stores. Access: Free.
 - [Dawn theme (Shopify)](https://themes.shopify.com/themes/dawn) - Shopify's reference storefront theme. Access: Free.
-- [Polaris UI Kit (Shopify)](https://www.figma.com/community/file/1554895871000783188/polaris-ui-kit-community) - Official Shopify admin kit in Figma. Access: Free Figma Community file.
+- [Polaris UI Kit (Shopify)](https://www.figma.com/community/file/1554895871000783188/polaris-ui-kit-community) - Official Shopify admin kit in Figma. Access: Free (Free Figma Community file).
 - [Shopify POS](https://www.shopify.com/pos) - Shopify's point-of-sale for retail. Access: Free.
 
 ## Baymard Research

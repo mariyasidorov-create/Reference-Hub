@@ -4,13 +4,13 @@ Libraries of screens, flows and patterns from shipped products.
 
 ## Pattern Libraries and Real Products
 
-- [Mobbin](https://mobbin.com/) - Screens, flows and website sections from real products. Access: MCP server.
-- [Page Flows](https://pageflows.com/) - Full recorded flows: onboarding, checkout, upgrade, cancellation. Access: Login.
-- [Refero](https://refero.design/) - Web and iOS screens and flows, searchable by pattern. Access: Partly paid.
+- [Mobbin](https://mobbin.com/) - Screens, flows and website sections from real products. Access: Free (MCP server).
+- [Page Flows](https://pageflows.com/) - Full recorded flows: onboarding, checkout, upgrade, cancellation. Access: Free (Login).
+- [Refero](https://refero.design/) - Web and iOS screens and flows, searchable by pattern. Access: Freemium (Partly paid).
 - [UI Patterns](https://ui-patterns.com/) - Named UI patterns, including persuasive patterns. Access: Free.
 - [Screens Design](https://screensdesign.com/) - Mobile screens, paywalls and app store screenshots. Access: Free.
-- [SaaSFrame](https://www.saasframe.io/) - SaaS patterns: pricing, onboarding, dashboards. Access: Partly paid.
-- [Nicelydone](https://nicelydone.club/) - Flows from SaaS products. Access: Partly paid.
+- [SaaSFrame](https://www.saasframe.io/) - SaaS patterns: pricing, onboarding, dashboards. Access: Freemium (Partly paid).
+- [Nicelydone](https://nicelydone.club/) - Flows from SaaS products. Access: Freemium (Partly paid).
 - [UX Archive](https://uxarchive.com/) - Mobile flows organised by task. Access: Free.
 - [Paywall Screens](https://www.paywallscreens.com/) - Gallery of mobile app paywalls. Access: Free.
 - [SaaS Interface](https://saasinterface.com) - SaaS product screens organised by pattern. Access: Free.

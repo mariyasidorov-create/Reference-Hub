@@ -4,7 +4,7 @@ Thank you for suggesting a reference.
 
 The easiest way: open an issue with the **Suggest a resource** form (Issues → New issue). You do not need to edit any files. Spotted a dead link? Use **Report a broken or outdated link**.
 
-If you prefer a pull request, edit `build/data_en.json`, the single source of truth, not the generated files. `README.md`, `all-resources.md`, `knowledge-map.md`, `topics/*.md`, `references.json` and the plugin's reference files are rebuilt from it with the commands in [build/README.md](build/README.md). Please make sure the pull request meets these rules.
+If you prefer a pull request, edit `build/data_en.json`, the single source of truth, not the generated files. `README.md`, `all-resources.md`, `knowledge-map.md`, `topics/*.md`, `recently-added.md`, `references.json` and the plugin's reference files are rebuilt from it with the commands in [build/README.md](build/README.md). Please make sure the pull request meets these rules.
 
 - Add one link per pull request, and say in the description why it belongs here.
 - Check that the link opens and is not behind a paywall you cannot describe honestly.

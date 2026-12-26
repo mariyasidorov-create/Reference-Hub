@@ -10,4 +10,4 @@ Data table and dashboard design.
 
 ## Dashboards
 
-- [ServiceNow Workspace → Dashboard Templates](https://www.figma.com/community/file/1630640919585143272/workspace-dashboard-templates) - Official enterprise dashboard templates in Figma. Access: Free Figma Community file.
+- [ServiceNow Workspace → Dashboard Templates](https://www.figma.com/community/file/1630640919585143272/workspace-dashboard-templates) - Official enterprise dashboard templates in Figma. Access: Free (Free Figma Community file).

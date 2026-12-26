@@ -5,7 +5,7 @@ description: Find checked design references and learning material from a curated
 
 # Masha's Reference Hub
 
-The links live in `references/`, one Markdown file per topic, built from the public hub at https://github.com/mariyasidorov-create/Reference-Hub. Every link was opened and checked by hand before it was added. Each line reads `- [Name](url) - What it is. Access: Free / Paid / Freemium / ...`.
+The links live in `references/`, one Markdown file per topic, built from the public hub at https://github.com/mariyasidorov-create/Reference-Hub. Every link was opened and checked by hand before it was added. Each line reads `- [Name](url) - What it is. Access: Tag (detail).`, where Tag is one of Free, Freemium, Paid, Open source, Public domain, Open licence, Book, Visit, View only. Lines ending in `New.` were added in the last 30 days: offer them when the person asks what is new.
 
 ## How to answer
 

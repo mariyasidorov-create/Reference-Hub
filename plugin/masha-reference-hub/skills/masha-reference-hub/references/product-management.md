@@ -4,7 +4,7 @@ Strategy, metrics, unit economics, finance and delivery, structured after The Pr
 
 ## Overview
 
-- [The Product Map (productmap.io)](https://www.productmap.io/) - Makers of The Product Map 3.0 FigJam (strategy, metrics, unit economics, finance, delivery, people) and PM AI agents. Access: Free + paid.
+- [The Product Map (productmap.io)](https://www.productmap.io/) - Makers of The Product Map 3.0 FigJam (strategy, metrics, unit economics, finance, delivery, people) and PM AI agents. Access: Freemium (Free + paid).
 
 ## Strategy and Business Models
 
@@ -30,16 +30,16 @@ Strategy, metrics, unit economics, finance and delivery, structured after The Pr
 
 ## Metrics and North Star
 
-- [North Star Playbook (Amplitude)](https://amplitude.com/books/north-star) - How to choose a North Star metric and its input metrics. Access: Free, email.
+- [North Star Playbook (Amplitude)](https://amplitude.com/books/north-star) - How to choose a North Star metric and its input metrics. Access: Free (Free, email).
 - [Mixpanel Guide to Product Metrics](https://mixpanel.com/blog/product-metrics/) - Focus metric, level 1 and level 2 metrics. Access: Free.
 - [KPI Trees (Petra Wille)](https://www.petra-wille.com/blog/kpi-trees-how-to-bridge-the-gap-between-customer-behavior-product-metrics-and-company-goals) - From company goals to product metrics to customer behaviour. Access: Free.
 - [The Three True-North Metrics (Itamar Gilad)](https://itamargilad.com/the-three-true-north-metrics-that-your-product-and-business-need/) - North Star, top business metric, top value metric. Access: Free.
-- [Measuring the User Experience on a Large Scale (Google, HEART)](https://research.google/pubs/measuring-the-user-experience-on-a-large-scale-user-centered-metrics-for-web-applications/) - The original Google paper behind the HEART framework and goals-signals-metrics. Access: Free.
+- [Measuring the User Experience on a Large Scale (Google, HEART)](https://research.google/pubs/measuring-the-user-experience-on-a-large-scale-user-centered-metrics-for-web-applications/) - The original Google paper behind the HEART framework and goals-signals-metrics. Access: Free. New.
 - [Lean Analytics (Croll, Yoskovitz)](https://leananalyticsbook.com/) - One Metric That Matters and the stages of a startup. Access: Book.
 
 ## Analytics and Experiments
 
-- [GoPractice](https://gopractice.io/) - Product analytics simulator, SQL for PMs, articles on retention and unit economics. Access: Free + paid.
+- [GoPractice](https://gopractice.io/) - Product analytics simulator, SQL for PMs, articles on retention and unit economics. Access: Freemium (Free + paid).
 - [Google Analytics Academy (Skillshop)](https://skillshop.withgoogle.com/) - Free official analytics courses. Access: Free.
 - [Amplitude Guides and Resources](https://amplitude.com/resources) - Product analytics playbooks, funnels, cohorts. Access: Free.
 - [A/B test significance calculator (ABTestGuide)](https://abtestguide.com/calc/) - Statistical significance and test power. Access: Free.
@@ -72,5 +72,5 @@ Strategy, metrics, unit economics, finance and delivery, structured after The Pr
 - [Inspired (Marty Cagan, SVPG)](https://www.svpg.com/books/inspired-how-to-create-tech-products-customers-love-2nd-edition/) - Empowered product teams and discovery. Access: Book.
 - [Continuous Discovery Habits (Teresa Torres)](https://www.producttalk.org/continuous-discovery-habits/) - Opportunity solution trees and weekly interviews. Access: Book.
 - [Escaping the Build Trap (Melissa Perri)](https://melissaperri.com/book) - Outcome-driven product management. Access: Book.
-- [Lenny's Newsletter](https://www.lennysnewsletter.com/) - PM, growth and career essays and benchmarks. Access: Partly paywalled.
-- [The Product Compass (Paweł Huryn)](https://www.productcompass.pm/) - PM frameworks, pricing and AI for PMs. Access: Partly paywalled.
+- [Lenny's Newsletter](https://www.lennysnewsletter.com/) - PM, growth and career essays and benchmarks. Access: Freemium (Partly paywalled).
+- [The Product Compass (Paweł Huryn)](https://www.productcompass.pm/) - PM frameworks, pricing and AI for PMs. Access: Freemium (Partly paywalled).

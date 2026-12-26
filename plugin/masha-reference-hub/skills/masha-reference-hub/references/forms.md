@@ -11,9 +11,9 @@ Form design rules and tools.
 
 ## Books
 
-- [Web Form Design: Filling in the Blanks (Luke Wroblewski)](https://rosenfeldmedia.com/books/web-form-design/) - The classic book on form design. Access: Book to buy or borrow.
-- [Form Design Patterns (Adam Silver)](https://www.smashingmagazine.com/printed-books/form-design-patterns/) - Accessible, inclusive form patterns with code, Smashing Magazine. Access: Book to buy or borrow.
-- [Forms that Work (Caroline Jarrett, Gerry Gaffney)](https://openlibrary.org/search?q=forms+that+work+jarrett) - Designing web forms for usability. Access: Book to buy or borrow.
+- [Web Form Design: Filling in the Blanks (Luke Wroblewski)](https://rosenfeldmedia.com/books/web-form-design/) - The classic book on form design. Access: Book (Book to buy or borrow).
+- [Form Design Patterns (Adam Silver)](https://www.smashingmagazine.com/printed-books/form-design-patterns/) - Accessible, inclusive form patterns with code, Smashing Magazine. Access: Book (Book to buy or borrow).
+- [Forms that Work (Caroline Jarrett, Gerry Gaffney)](https://openlibrary.org/search?q=forms+that+work+jarrett) - Designing web forms for usability. Access: Book (Book to buy or borrow).
 
 ## Research and Guidelines
 

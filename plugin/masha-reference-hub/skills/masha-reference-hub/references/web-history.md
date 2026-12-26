@@ -10,7 +10,7 @@ Museums, archives and books on how the web looked from 1991 onwards.
 - [Version Museum](https://www.versionmuseum.com/) - Visual history of websites, operating systems and apps over time. Access: Free.
 - [GUIdebook](https://guidebookgallery.org/) - Gallery of historical graphical user interfaces. Access: Free.
 - [Toasty Tech GUI Gallery](http://toastytech.com/guis/) - Screenshots of historical operating systems and GUIs. Access: Free.
-- [Computer History Museum](https://www.computerhistory.org/) - Museum in Mountain View with online exhibitions on computing and the web. Access: Free online.
+- [Computer History Museum](https://www.computerhistory.org/) - Museum in Mountain View with online exhibitions on computing and the web. Access: Free (Free online).
 
 ## GeoCities and the Personal Web
 
