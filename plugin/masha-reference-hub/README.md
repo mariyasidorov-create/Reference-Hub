@@ -23,14 +23,14 @@ Ask in plain words, in English or Russian:
 
 ## What it contains and sends
 
-Text only: one skill and the topic files. It collects and stores no data and connects to nothing. Claude reads the bundled files and answers from them. Opening a link is up to the person who gets it. See the [privacy policy](PRIVACY.md).
+Text only: one skill and the topic files. It collects and stores no data and connects to nothing. Claude reads the topic files and answers from them. Opening a link is up to the person who gets it. See the [privacy policy](PRIVACY.md).
 
 ## Troubleshooting
 
 - **Claude answers without the hub:** name it in the request, for example "use Masha's Reference Hub", or check that the plugin is turned on in your Claude settings.
 - **A link is broken or has moved:** sites change. Report it with the [Suggest a resource form](https://github.com/mariyasidorov-create/Reference-Hub/issues/new?template=suggest-resource.yml) or an [issue](https://github.com/mariyasidorov-create/Reference-Hub/issues), and it is fixed in the next version.
 - **Nothing fits your request:** Claude says so and names the closest topic. You can suggest a resource with the same form.
-- **You want the newest links:** the plugin is a snapshot of the public hub at release time. The [hub on GitHub](https://github.com/mariyasidorov-create/Reference-Hub) always has the latest list, and a few developer-setup pages live only there.
+- **You want the newest links:** the plugin is a snapshot of the public hub at release time. The [hub on GitHub](https://github.com/mariyasidorov-create/Reference-Hub) always has the latest list, and a few developer pages live only there.
 
 ## Sources and rules
 

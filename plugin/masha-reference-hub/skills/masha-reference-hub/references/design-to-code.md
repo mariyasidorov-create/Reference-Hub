@@ -18,7 +18,7 @@ Figma Summer School Designer to Builder materials, Figma's official files, MCP a
 - [Session 2: Prompting with Figma MCP](https://developers.figma.com/docs/figma-mcp-server/write-effective-prompts/) - How to write effective prompts for the Figma MCP server. Access: Free.
 - [Session 3: Code Connect template files](https://developers.figma.com/docs/code-connect/template-files/) - Mapping components to code with template files, 5 to 10 minutes. Access: Free.
 - [Session 3: About Git](https://docs.github.com/en/get-started/using-git/about-git) - Git basics: what version control is and how it works, 6 minutes. Access: Free.
-- [Designer to Builder webinar recordings](https://www.figma.com/webinars/designer-to-builder-series/) - Official recordings of the three sessions: environment setup, building your first component with AI, connecting and shipping it via Code Connect. Access: Free.
+- [Designer to Builder webinar recordings](https://www.figma.com/webinars/designer-to-builder-series/) - Official recordings of the three sessions: building your first component with AI, connecting and shipping it via Code Connect. Access: Free.
 
 ## Figma Official
 
@@ -112,5 +112,4 @@ Figma Summer School Designer to Builder materials, Figma's official files, MCP a
 
 - [Figma Plugin Samples](https://github.com/figma/plugin-samples) - Figma's official sample plugins, a starting point for each part of the Plugin API. Access: Open source (Free, open source). New.
 - [Create Figma Plugin](https://yuanqing.github.io/create-figma-plugin/) - Toolkit for building Figma plugins and widgets: project scaffold, build tool and a UI component library that matches Figma. Access: Open source (Free, open source). New.
-- [Plugma](https://plugma.dev/) - All-in-one setup for developing and bundling Figma plugins with Vite. Access: Open source (Free, open source). New.
 - [Figma Kit](https://github.com/tigranpetrossian/figma-kit) - React components for Figma plugin interfaces that look and behave like Figma itself. Access: Open source (Free, open source). New.

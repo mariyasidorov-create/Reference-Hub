@@ -220,7 +220,6 @@ Corporate design systems, their motion guidelines, official Figma kits and tools
 - [O que são design tokens? [What are design tokens?]](https://brasil.uxdesign.cc/o-que-s%C3%A3o-design-tokens-cd408431727d) - Portuguese introduction to tokens. Access: Free.
 - [Global, Alias and Component Tokens, Part 1](https://medium.com/@yamini1020.yanamala/design-system-what-are-global-alias-and-component-tokens-part-1-78420a5827a1) - Token tiers explained. Access: Free.
 - [Global, Alias and Component Tokens, Part 2](https://medium.com/@yamini1020.yanamala/design-system-creating-global-alias-and-component-tokens-part-2-c350dab2d297) - Creating token tiers. Access: Free.
-- [Variables in Figma: Collections Setup](https://medium.com/@ghayyath/variables-in-figma-collections-setup-30040ab6790) - Structuring Figma variable collections. Access: Free.
 - [Create Your Own Design System: Color Tokens](https://uxplanet.org/create-your-own-design-system-chapter-color-tokens-d78055333241) - Color token chapter. Access: Free.
 - [Design Tokens 102](https://uxplanet.org/design-tokens-102-8ac8ede85cfe) - Next steps after token basics. Access: Free.
 - [The Future of Design Systems Is Semantic (Figma)](https://www.figma.com/blog/the-future-of-design-systems-is-semantic/) - Figma on semantic tokens and variables. Access: Free.

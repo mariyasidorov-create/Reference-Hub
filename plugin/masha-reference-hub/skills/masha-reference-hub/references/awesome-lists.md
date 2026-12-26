@@ -40,7 +40,7 @@ Skills for AI agents and other curated design lists on GitHub.
 - [Appllama Skills](https://github.com/Appllama/appllama-skills) - Agent skills that turn patterns from top-grossing apps into native-quality mobile screens. Access: Open source (Free, open source). New.
 - [Expo Skills](https://github.com/expo/skills) - Agent skills for building with Expo and Expo Application Services, from the Expo team. Access: Open source (Free, open source). New.
 - [UX/UI Agent Skills (plugin87)](https://plugin87.github.io/ux-ui-agent-skills/) - Design system skills for Claude Code, Codex, Cursor, DTCG tokens, WCAG 2.2 checks and component specs. Access: Open source (Free, open source). New.
-- [Craft (Diego Fernandes)](https://github.com/diego3g/craft) - Design skills for agents: /craft-setup writes your design brief, /craft designs screens with every state. Access: Open source (Free, open source). New.
+- [Craft (Diego Fernandes)](https://github.com/diego3g/craft) - Design skills for agents: /craft designs screens with every state. Access: Open source (Free, open source). New.
 - [Refero Skill](https://github.com/referodesign/refero_skill) - Research-first design skill: the agent looks at 150,000+ real app screens and flows through the Refero MCP before it designs. Access: Free (Free skill, Refero account). New.
 - [Sleek agent skill](https://sleek.design/agents) - Lets Claude Code, Cursor or Codex design mobile app screens in Sleek through its API. Access: Freemium. New.
 - [poster-type (Masha Sidorova)](https://github.com/mariyasidorov-create/Reference-Hub/tree/main/plugin/poster-type) - Four skills for Claude: choose and pair typefaces, compose a screen like a poster, measure the type on a live page and set type in motion. Access: Open source. New.
