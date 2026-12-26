@@ -21,6 +21,12 @@ Courses and free online books on design, UX and art.
 - [IBM SkillsBuild](https://skillsbuild.org/) - Free AI and tech courses with credentials. Access: Free.
 - [Figma for Edu: Prototyping with animations (workshop)](https://www.youtube.com/watch?v=y9lZ5GMXNyU) - Recorded monthly workshop led by Miggi. Access: Free.
 - [Figma for Edu: Working with typography systems (workshop)](https://youtu.be/rbxNV3_mb-A) - Recorded monthly workshop. Access: Free.
+- [Flawless Typography (Mario Šestak, Awwwards Academy)](https://www.awwwards.com/academy/course/flawless-typography-understanding-and-breaking-the-rules) - Two hours on classifying type by form, four pairing strategies and micro-typography. From 2021 and still mostly current. Access: Paid (Paid course). New.
+- [Creative Practices: From Idea to Final Layout (Viacheslav Olianishyn, Awwwards Academy)](https://www.awwwards.com/academy/course/creative-practices-from-idea-to-final-layout-using-figma) - The Obys method: idea before grid, strong contrast, visual rhymes and one full screen designed on camera. Access: Paid (Paid course). New.
+- [Design Meaningful Experiences Through an Animation System (Louis Ansa, Awwwards Academy)](https://www.awwwards.com/academy/course/design-meaningful-experiences-through-an-animation-system) - Treats motion like a design system: a few easings, distances and durations, reused everywhere. Access: Paid (Paid course). New.
+- [Using Motion Design to Animate with Purpose (Louis Paquet, Awwwards Academy)](https://www.awwwards.com/academy/course/using-motion-design-to-animate-with-purpose-and-create-delightful-experiences-online-course) - Why and when to animate a website: focus, feedback, visual continuity and timing. Access: Paid (Paid course). New.
+- [UI Design: Animated Is Better (Daniele Buffa, Awwwards Academy)](https://www.awwwards.com/academy/course/ui-design-animated-is-better) - Beginner course on timing, easing and offset. The practice uses Principle and After Effects. Access: Paid (Paid course). New.
+- [DES: Design Education Series (Obys)](https://des.obys.agency/) - Newer video seasons from Obys, 2024 to 2026: typography, colour, grids and motion in web design. Access: Paid (Paid course). New.
 
 ## Books Online
 

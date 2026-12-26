@@ -2,12 +2,12 @@
 title: Claude Skills and Awesome Lists
 aliases: [скиллы, awesome-списки]
 tags: [ai, skills, github]
-entries: 59
+entries: 60
 ---
 
 # Claude Skills and Awesome Lists
 
-![links: 59](https://img.shields.io/badge/links-59-24292f) ![11 new](https://img.shields.io/badge/-11%20new-c2410c) ![Free: 38](https://img.shields.io/badge/Free-38-2f6f5e) ![Freemium: 3](https://img.shields.io/badge/Freemium-3-3b6ea8) ![Open source: 18](https://img.shields.io/badge/Open%20source-18-5b4b8a)
+![links: 60](https://img.shields.io/badge/links-60-24292f) ![12 new](https://img.shields.io/badge/-12%20new-c2410c) ![Free: 38](https://img.shields.io/badge/Free-38-2f6f5e) ![Freemium: 3](https://img.shields.io/badge/Freemium-3-3b6ea8) ![Open source: 19](https://img.shields.io/badge/Open%20source-19-5b4b8a)
 
 Skills for AI agents and other curated design lists on GitHub.
 
@@ -61,6 +61,7 @@ Related: [Component Libraries](component-libraries.md) · [Tools](tools.md)
 - [Craft (Diego Fernandes)](https://github.com/diego3g/craft) - Design skills for agents: /craft-setup writes your design brief, /craft designs screens with every state. *Free, open source.* `Open source` `New`
 - [Refero Skill](https://github.com/referodesign/refero_skill) - Research-first design skill: the agent looks at 150,000+ real app screens and flows through the Refero MCP before it designs. *Free skill, Refero account.* `Free` `New`
 - [Sleek agent skill](https://sleek.design/agents) - Lets Claude Code, Cursor or Codex design mobile app screens in Sleek through its API. `Freemium` `New`
+- [poster-type (Masha Sidorova)](https://github.com/mariyasidorov-create/Reference-Hub/tree/main/plugin/poster-type) - Four skills for Claude: choose and pair typefaces, compose a screen like a poster, measure the type on a live page and set type in motion. `Open source` `New`
 
 ## Design Lists on GitHub
 

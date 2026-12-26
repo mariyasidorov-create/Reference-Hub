@@ -64,6 +64,7 @@ Type in use, free typefaces and independent Cyrillic and Latin foundries.
 - [Displaay](https://displaay.net/) - Czech type foundry. Access: Paid.
 - [Production Type](https://productiontype.com/) - French type foundry. Access: Paid.
 - [Schick Toikka](https://www.schick-toikka.com/) - Type foundry from Berlin. Access: Paid.
+- [Gradient](https://www.wearegradient.net/) - Type foundry. Recommended by Viacheslav Olianishyn of Obys. Access: Paid. New.
 
 ## Tools and Learning
 
@@ -75,3 +76,8 @@ Type in use, free typefaces and independent Cyrillic and Latin foundries.
 - [Typographic Posters](https://www.typographicposters.com/archive) - Archive of typographic posters. Access: Free.
 - [Typography in design (Figma)](https://www.figma.com/resource-library/typography-in-design/) - Type basics for interfaces. Access: Free.
 - [Type Scale](https://type-scale.com/) - Visual calculator for modular type scales. Access: Free.
+- [Typography Principles (Obys)](https://typographyprinciples.obys.agency/) - Interactive essay by the Ukrainian studio Obys on font pairs, alignment and size contrast, with small tests along the way. Access: Free. New.
+- [Grids (Obys)](https://grids.obys.agency/) - The same studio on the grids it uses every day, told as a scrolling story. Access: Free. New.
+- [Type.lol](https://type.lol/) - Index of 1,100+ independent type foundries and their typefaces. Access: Free. New.
+- [Type Foundry Directory](https://typefoundry.directory/) - Curated index of type foundries for finding independent makers. Access: Free. New.
+- [Typographica](https://typographica.org/) - Reviews of typefaces and books about type. Access: Free. New.

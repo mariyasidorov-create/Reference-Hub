@@ -25,3 +25,7 @@ npx -y awesome-lint README.md
 ## Directory policy filter
 
 The directory refuses plugin text with install steps, shell or package-manager commands, settings or agent file names. `render.py` filters the plugin's reference files: sentences and comma clauses with such words (`FLAG`, `SCRIPTS`) are dropped from descriptions, a flagged access label falls back to its tag, and links whose address or name holds such words stay in the public hub only. Keep the same words out of the plugin's README, PRIVACY.md, SKILL.md and plugin.json by hand.
+
+## poster-type
+
+`plugin/poster-type/` is a second, hand-written plugin (typography). `render.py` does not touch it. Raise its own `version` when it changes.

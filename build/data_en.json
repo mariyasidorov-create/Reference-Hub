@@ -767,6 +767,12 @@
      "https://webgradients.com/",
      "180 free linear gradients as CSS, Figma, Sketch and PSD files, plus a JSON dataset.",
      "Free"
+    ],
+    [
+     "Khroma",
+     "https://www.khroma.co/",
+     "Pick 50 colours you like and it suggests palettes, gradients and type pairings to match your taste.",
+     "Free"
     ]
    ],
    "Learning": [
@@ -1081,6 +1087,12 @@
      "https://www.schick-toikka.com/",
      "Type foundry from Berlin.",
      "Paid"
+    ],
+    [
+     "Gradient",
+     "https://www.wearegradient.net/",
+     "Type foundry. Recommended by Viacheslav Olianishyn of Obys.",
+     "Paid"
     ]
    ],
    "Tools and Learning": [
@@ -1130,6 +1142,36 @@
      "Type Scale",
      "https://type-scale.com/",
      "Visual calculator for modular type scales.",
+     "Free"
+    ],
+    [
+     "Typography Principles (Obys)",
+     "https://typographyprinciples.obys.agency/",
+     "Interactive essay by the Ukrainian studio Obys on font pairs, alignment and size contrast, with small tests along the way.",
+     "Free"
+    ],
+    [
+     "Grids (Obys)",
+     "https://grids.obys.agency/",
+     "The same studio on the grids it uses every day, told as a scrolling story.",
+     "Free"
+    ],
+    [
+     "Type.lol",
+     "https://type.lol/",
+     "Index of 1,100+ independent type foundries and their typefaces.",
+     "Free"
+    ],
+    [
+     "Type Foundry Directory",
+     "https://typefoundry.directory/",
+     "Curated index of type foundries for finding independent makers.",
+     "Free"
+    ],
+    [
+     "Typographica",
+     "https://typographica.org/",
+     "Reviews of typefaces and books about type.",
      "Free"
     ]
    ]
@@ -3293,6 +3335,12 @@
      "https://sleek.design/agents",
      "Lets Claude Code, Cursor or Codex design mobile app screens in Sleek through its API.",
      "Freemium"
+    ],
+    [
+     "poster-type (Masha Sidorova)",
+     "https://github.com/mariyasidorov-create/Reference-Hub/tree/main/plugin/poster-type",
+     "Four skills for Claude: choose and pair typefaces, compose a screen like a poster, measure the type on a live page and set type in motion.",
+     "Open source"
     ]
    ],
    "Design Lists on GitHub": [
@@ -4553,6 +4601,12 @@
      "https://www.oreilly.com/library/view/ux-for-ai/9781394345922/",
      "Wiley, 2025: a framework to research, plan, design and test AI products, with chapters on SaaS copilots and agentic AI",
      "Paid book or O'Reilly subscription"
+    ],
+    [
+     "The Geometry of Type (Stephen Coles)",
+     "https://openlibrary.org/works/OL27794884W",
+     "Typefaces taken apart letter by letter, which trains the eye for choosing and pairing. Book page on Open Library (editions, library loans).",
+     "Book to buy or borrow"
     ]
    ],
    "Courses by Masters": [
@@ -4913,6 +4967,12 @@
      "https://archive.org/details/bookornamentala00delagoog",
      "Freeman Delamotte's Victorian sourcebook of ornamental alphabets and initials, scanned on the Internet Archive.",
      "Free, public domain"
+    ],
+    [
+     "Type: A Visual History of Typefaces and Graphic Styles, 1628–1900",
+     "https://openlibrary.org/works/OL24142519W",
+     "Specimen pages collected by Jan Tholenaar, edited by Alston W. Purvis. Book page on Open Library (editions, library loans).",
+     "Book to buy or borrow"
     ]
    ],
    "Victorian Era and Arts and Crafts": [
@@ -5213,6 +5273,12 @@
      "https://openlibrary.org/works/OL13663192W",
      "History of Swiss Style, 1920–1965. Book page on Open Library (editions, library loans); publisher: yalebooks.yale.edu.",
      "Book"
+    ],
+    [
+     "Josef Müller-Brockmann — Grid Systems in Graphic Design",
+     "https://openlibrary.org/works/OL3106695W",
+     "The standard manual on building and using grids. Book page on Open Library (editions, library loans).",
+     "Book to buy or borrow"
     ]
    ],
    "Italian Modernism": [
@@ -8075,6 +8141,42 @@
      "https://youtu.be/rbxNV3_mb-A",
      "Recorded monthly workshop.",
      "Free"
+    ],
+    [
+     "Flawless Typography (Mario Šestak, Awwwards Academy)",
+     "https://www.awwwards.com/academy/course/flawless-typography-understanding-and-breaking-the-rules",
+     "Two hours on classifying type by form, four pairing strategies and micro-typography. From 2021 and still mostly current.",
+     "Paid course"
+    ],
+    [
+     "Creative Practices: From Idea to Final Layout (Viacheslav Olianishyn, Awwwards Academy)",
+     "https://www.awwwards.com/academy/course/creative-practices-from-idea-to-final-layout-using-figma",
+     "The Obys method: idea before grid, strong contrast, visual rhymes and one full screen designed on camera.",
+     "Paid course"
+    ],
+    [
+     "Design Meaningful Experiences Through an Animation System (Louis Ansa, Awwwards Academy)",
+     "https://www.awwwards.com/academy/course/design-meaningful-experiences-through-an-animation-system",
+     "Treats motion like a design system: a few easings, distances and durations, reused everywhere.",
+     "Paid course"
+    ],
+    [
+     "Using Motion Design to Animate with Purpose (Louis Paquet, Awwwards Academy)",
+     "https://www.awwwards.com/academy/course/using-motion-design-to-animate-with-purpose-and-create-delightful-experiences-online-course",
+     "Why and when to animate a website: focus, feedback, visual continuity and timing.",
+     "Paid course"
+    ],
+    [
+     "UI Design: Animated Is Better (Daniele Buffa, Awwwards Academy)",
+     "https://www.awwwards.com/academy/course/ui-design-animated-is-better",
+     "Beginner course on timing, easing and offset. The practice uses Principle and After Effects.",
+     "Paid course"
+    ],
+    [
+     "DES: Design Education Series (Obys)",
+     "https://des.obys.agency/",
+     "Newer video seasons from Obys, 2024 to 2026: typography, colour, grids and motion in web design.",
+     "Paid course"
     ]
    ],
    "Books Online": [

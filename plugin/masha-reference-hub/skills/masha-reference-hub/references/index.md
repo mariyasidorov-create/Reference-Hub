@@ -8,8 +8,8 @@ One line per topic file in this folder: file, title, what it covers, number of l
 - `ui-patterns.md`: UI Patterns and Real Products. Libraries of screens, flows and patterns from shipped products. 16 links. Also: UI-паттерны, паттерны интерфейсов.
 - `web-galleries.md`: Web Galleries. Curated galleries of websites, landing pages and single page sections. 77 links. Also: галереи сайтов, веб-референсы.
 - `images-and-moodboards.md`: Images and Moodboards. Moodboard tools, logo archives, shapes and backgrounds. 23 links. Also: мудборды, картинки.
-- `color.md`: Color. Palette generators and colour tools. 10 links. Also: цвет, палитры.
-- `typography.md`: Typography and Type Foundries. Type in use, free typefaces and independent Cyrillic and Latin foundries. 56 links. Also: типографика, шрифты, fonts.
+- `color.md`: Color. Palette generators and colour tools. 11 links. Also: цвет, палитры.
+- `typography.md`: Typography and Type Foundries. Type in use, free typefaces and independent Cyrillic and Latin foundries. 62 links. Also: типографика, шрифты, fonts.
 - `motion.md`: Motion and Micro-interactions. References for interface motion, delightful details and motion design tools. 56 links. Also: моушн, анимация, animation.
 - `icons-and-graphics.md`: Icons, Illustrations and Graphics. Icon sets, illustration generators and graphic effects. 37 links. Also: иконки, иллюстрации, icons.
 
@@ -21,7 +21,7 @@ One line per topic file in this folder: file, title, what it covers, number of l
 - `handoff.md`: Developer Handoff. Tools for handing designs to engineering. 24 links. Also: хендофф, передача в разработку, dev handoff.
 - `tools.md`: Tools. Mockups, inspiration and tools for branding, photo, AI and video. 50 links. Also: инструменты.
 - `ai-and-creative-tech.md`: AI and Creative Technology. AI tools, generative art, 3D and creative coding. 53 links. Also: AI, ИИ, 3D, креативный код.
-- `awesome-lists.md`: Claude Skills and Awesome Lists. Skills for AI agents and other curated design lists on GitHub. 59 links. Also: скиллы, awesome-списки.
+- `awesome-lists.md`: Claude Skills and Awesome Lists. Skills for AI agents and other curated design lists on GitHub. 60 links. Also: скиллы, awesome-списки.
 
 ## UX
 
@@ -48,7 +48,7 @@ One line per topic file in this folder: file, title, what it covers, number of l
 
 - `art-history.md`: Art History and Artists. Overviews of art history following Gombrich's The Story of Art, image databases and artists' official resources. 60 links. Also: история искусства, художники, Гомбрих.
 - `egypt.md`: Ancient Egypt. Museums, primary sources and hieroglyph tools, from Turin's Museo Egizio to free Egyptology PDFs. 12 links. Also: Египет.
-- `graphic-design-history.md`: Graphic Design History. Archives, books and museums for every major movement from medieval manuscripts to Emigre. 117 links. Also: история графического дизайна.
+- `graphic-design-history.md`: Graphic Design History. Archives, books and museums for every major movement from medieval manuscripts to Emigre. 119 links. Also: история графического дизайна.
 - `web-history.md`: Early Web History. Museums, archives and books on how the web looked from 1991 onwards. 13 links. Also: история веба.
 - `rtl.md`: Right-to-Left Writing. Arabic, Hebrew and Persian typography, RTL interface layout, calligraphy and museums. 34 links. Also: справа налево, арабский, иврит.
 - `photo-archives.md`: Photo and Image Archives. Stock photography, open access museums, libraries and specialist archives without AI-generated images. 74 links. Also: фотоархивы, стоки, stock.
@@ -71,7 +71,7 @@ One line per topic file in this folder: file, title, what it covers, number of l
 
 ## Learning
 
-- `learning.md`: Learning. YouTube channels and books worth owning. 44 links. Also: обучение, книги, books.
-- `online-learning.md`: Online Learning. Courses and free online books on design, UX and art. 39 links. Also: онлайн-обучение, курсы.
+- `learning.md`: Learning. YouTube channels and books worth owning. 45 links. Also: обучение, книги, books.
+- `online-learning.md`: Online Learning. Courses and free online books on design, UX and art. 45 links. Also: онлайн-обучение, курсы.
 - `english-for-designers.md`: English for Designers. Pronunciation, writing and speaking in English at work. 3 links. Also: английский.
 - `off-topic.md`: Off Topic. Learning, utilities, games, radio and small delights for when you are not designing. 74 links. Also: оффтоп.

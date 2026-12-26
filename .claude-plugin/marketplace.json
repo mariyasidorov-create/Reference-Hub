@@ -10,6 +10,11 @@
       "name": "masha-reference-hub",
       "source": "./plugin/masha-reference-hub",
       "description": "Checked design references for any brief, with direct links and a line on why each fits."
+    },
+    {
+      "name": "poster-type",
+      "source": "./plugin/poster-type",
+      "description": "Typography for the web: choose and pair typefaces, compose a screen like a poster, audit a live page, set type in motion."
     }
   ]
 }

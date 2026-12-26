@@ -43,6 +43,7 @@ Skills for AI agents and other curated design lists on GitHub.
 - [Craft (Diego Fernandes)](https://github.com/diego3g/craft) - Design skills for agents: /craft-setup writes your design brief, /craft designs screens with every state. Access: Open source (Free, open source). New.
 - [Refero Skill](https://github.com/referodesign/refero_skill) - Research-first design skill: the agent looks at 150,000+ real app screens and flows through the Refero MCP before it designs. Access: Free (Free skill, Refero account). New.
 - [Sleek agent skill](https://sleek.design/agents) - Lets Claude Code, Cursor or Codex design mobile app screens in Sleek through its API. Access: Freemium. New.
+- [poster-type (Masha Sidorova)](https://github.com/mariyasidorov-create/Reference-Hub/tree/main/plugin/poster-type) - Four skills for Claude: choose and pair typefaces, compose a screen like a poster, measure the type on a live page and set type in motion. Access: Open source. New.
 
 ## Design Lists on GitHub
 

@@ -44,6 +44,7 @@ Archives, books and museums for every major movement from medieval manuscripts t
 - [U&lc Back Issues](https://fontsinuse.com/tags/1309/uandlc) - ITC's magazine art-directed by Herb Lubalin, 1973–1999; Monotype released the PDFs for free. Access: Free.
 - [Illuminated Initial Letters & Ancient and Modern Alphabets (Internet Archive)](https://archive.org/details/illuminatediniti00unse) - Scanned public domain book of illuminated initials and historic alphabets. Access: Public domain (Free, public domain). New.
 - [The Book of Ornamental Alphabets, Ancient and Modern (F. Delamotte, 1859)](https://archive.org/details/bookornamentala00delagoog) - Freeman Delamotte's Victorian sourcebook of ornamental alphabets and initials, scanned on the Internet Archive. Access: Public domain (Free, public domain). New.
+- [Type: A Visual History of Typefaces and Graphic Styles, 1628–1900](https://openlibrary.org/works/OL24142519W) - Specimen pages collected by Jan Tholenaar, edited by Alston W. Purvis. Book page on Open Library (editions, library loans). Access: Book (Book to buy or borrow). New.
 
 ## Victorian Era and Arts and Crafts
 
@@ -118,6 +119,7 @@ Archives, books and museums for every major movement from medieval manuscripts t
 - [Emil Ruder — Typography](https://openlibrary.org/works/OL4926592W) - Ruder's typography textbook. Book page on Open Library (editions, library loans); publisher: niggli.ch. Access: Book.
 - [Karl Gerstner — Designing Programmes](https://openlibrary.org/works/OL3554793W) - Programmatic design, reprint. Book page on Open Library (editions, library loans); publisher: lars-mueller-publishers.com. Access: Book.
 - [Richard Hollis — Swiss Graphic Design: The Origins and Growth of an International Style](https://openlibrary.org/works/OL13663192W) - History of Swiss Style, 1920–1965. Book page on Open Library (editions, library loans); publisher: yalebooks.yale.edu. Access: Book.
+- [Josef Müller-Brockmann — Grid Systems in Graphic Design](https://openlibrary.org/works/OL3106695W) - The standard manual on building and using grids. Book page on Open Library (editions, library loans). Access: Book (Book to buy or borrow). New.
 
 ## Italian Modernism
 

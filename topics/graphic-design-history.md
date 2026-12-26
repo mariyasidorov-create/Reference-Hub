@@ -2,12 +2,12 @@
 title: Graphic Design History
 aliases: [история графического дизайна]
 tags: [history, graphic-design, avant-garde, modernism]
-entries: 117
+entries: 119
 ---
 
 # Graphic Design History
 
-![links: 117](https://img.shields.io/badge/links-117-24292f) ![7 new](https://img.shields.io/badge/-7%20new-c2410c) ![Free: 70](https://img.shields.io/badge/Free-70-2f6f5e) ![Freemium: 3](https://img.shields.io/badge/Freemium-3-3b6ea8) ![Paid: 5](https://img.shields.io/badge/Paid-5-8a5a2b) ![Public domain: 2](https://img.shields.io/badge/Public%20domain-2-4d7c0f) ![Book: 34](https://img.shields.io/badge/Book-34-7c3a5c) ![Visit: 2](https://img.shields.io/badge/Visit-2-a16207) ![View only: 1](https://img.shields.io/badge/View%20only-1-6b7280)
+![links: 119](https://img.shields.io/badge/links-119-24292f) ![9 new](https://img.shields.io/badge/-9%20new-c2410c) ![Free: 70](https://img.shields.io/badge/Free-70-2f6f5e) ![Freemium: 3](https://img.shields.io/badge/Freemium-3-3b6ea8) ![Paid: 5](https://img.shields.io/badge/Paid-5-8a5a2b) ![Public domain: 2](https://img.shields.io/badge/Public%20domain-2-4d7c0f) ![Book: 36](https://img.shields.io/badge/Book-36-7c3a5c) ![Visit: 2](https://img.shields.io/badge/Visit-2-a16207) ![View only: 1](https://img.shields.io/badge/View%20only-1-6b7280)
 
 Archives, books and museums for every major movement from medieval manuscripts to Emigre.
 
@@ -82,6 +82,7 @@ Related: [Typography and Type Foundries](typography.md) · [Right-to-Left Script
 - [U&lc Back Issues](https://fontsinuse.com/tags/1309/uandlc) - ITC's magazine art-directed by Herb Lubalin, 1973–1999; Monotype released the PDFs for free. `Free`
 - [Illuminated Initial Letters & Ancient and Modern Alphabets (Internet Archive)](https://archive.org/details/illuminatediniti00unse) - Scanned public domain book of illuminated initials and historic alphabets. *Free, public domain.* `Public domain` `New`
 - [The Book of Ornamental Alphabets, Ancient and Modern (F. Delamotte, 1859)](https://archive.org/details/bookornamentala00delagoog) - Freeman Delamotte's Victorian sourcebook of ornamental alphabets and initials, scanned on the Internet Archive. *Free, public domain.* `Public domain` `New`
+- [Type: A Visual History of Typefaces and Graphic Styles, 1628–1900](https://openlibrary.org/works/OL24142519W) - Specimen pages collected by Jan Tholenaar, edited by Alston W. Purvis. Book page on Open Library (editions, library loans). *Book to buy or borrow.* `Book` `New`
 
 ## Victorian Era and Arts and Crafts
 
@@ -156,6 +157,7 @@ Related: [Typography and Type Foundries](typography.md) · [Right-to-Left Script
 - [Emil Ruder — Typography](https://openlibrary.org/works/OL4926592W) - Ruder's typography textbook. Book page on Open Library (editions, library loans); publisher: niggli.ch. `Book`
 - [Karl Gerstner — Designing Programmes](https://openlibrary.org/works/OL3554793W) - Programmatic design, reprint. Book page on Open Library (editions, library loans); publisher: lars-mueller-publishers.com. `Book`
 - [Richard Hollis — Swiss Graphic Design: The Origins and Growth of an International Style](https://openlibrary.org/works/OL13663192W) - History of Swiss Style, 1920–1965. Book page on Open Library (editions, library loans); publisher: yalebooks.yale.edu. `Book`
+- [Josef Müller-Brockmann — Grid Systems in Graphic Design](https://openlibrary.org/works/OL3106695W) - The standard manual on building and using grids. Book page on Open Library (editions, library loans). *Book to buy or borrow.* `Book` `New`
 
 ## Italian Modernism
 

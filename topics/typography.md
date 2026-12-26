@@ -2,12 +2,12 @@
 title: Typography and Type Foundries
 aliases: [типографика, шрифты, fonts]
 tags: [typography, fonts, cyrillic]
-entries: 56
+entries: 62
 ---
 
 # Typography and Type Foundries
 
-![links: 56](https://img.shields.io/badge/links-56-24292f) ![Free: 15](https://img.shields.io/badge/Free-15-2f6f5e) ![Freemium: 1](https://img.shields.io/badge/Freemium-1-3b6ea8) ![Paid: 24](https://img.shields.io/badge/Paid-24-8a5a2b) ![Open source: 16](https://img.shields.io/badge/Open%20source-16-5b4b8a)
+![links: 62](https://img.shields.io/badge/links-62-24292f) ![6 new](https://img.shields.io/badge/-6%20new-c2410c) ![Free: 20](https://img.shields.io/badge/Free-20-2f6f5e) ![Freemium: 1](https://img.shields.io/badge/Freemium-1-3b6ea8) ![Paid: 25](https://img.shields.io/badge/Paid-25-8a5a2b) ![Open source: 16](https://img.shields.io/badge/Open%20source-16-5b4b8a)
 
 Type in use, free typefaces and independent Cyrillic and Latin foundries.
 
@@ -86,6 +86,7 @@ Related: [Graphic Design History](graphic-design-history.md) · [Right-to-Left S
 - [Displaay](https://displaay.net/) - Czech type foundry. `Paid`
 - [Production Type](https://productiontype.com/) - French type foundry. `Paid`
 - [Schick Toikka](https://www.schick-toikka.com/) - Type foundry from Berlin. `Paid`
+- [Gradient](https://www.wearegradient.net/) - Type foundry. Recommended by Viacheslav Olianishyn of Obys. `Paid` `New`
 
 ## Tools and Learning
 
@@ -97,3 +98,8 @@ Related: [Graphic Design History](graphic-design-history.md) · [Right-to-Left S
 - [Typographic Posters](https://www.typographicposters.com/archive) - Archive of typographic posters. `Free`
 - [Typography in design (Figma)](https://www.figma.com/resource-library/typography-in-design/) - Type basics for interfaces. `Free`
 - [Type Scale](https://type-scale.com/) - Visual calculator for modular type scales. `Free`
+- [Typography Principles (Obys)](https://typographyprinciples.obys.agency/) - Interactive essay by the Ukrainian studio Obys on font pairs, alignment and size contrast, with small tests along the way. `Free` `New`
+- [Grids (Obys)](https://grids.obys.agency/) - The same studio on the grids it uses every day, told as a scrolling story. `Free` `New`
+- [Type.lol](https://type.lol/) - Index of 1,100+ independent type foundries and their typefaces. `Free` `New`
+- [Type Foundry Directory](https://typefoundry.directory/) - Curated index of type foundries for finding independent makers. `Free` `New`
+- [Typographica](https://typographica.org/) - Reviews of typefaces and books about type. `Free` `New`

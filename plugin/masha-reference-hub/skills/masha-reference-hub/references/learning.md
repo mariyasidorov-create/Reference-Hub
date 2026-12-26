@@ -31,6 +31,7 @@ YouTube channels and books worth owning.
 - [Accelerando (Charles Stross)](https://www.antipope.org/charlie/blog-static/fiction/accelerando/accelerando-intro.html) - Sci-fi novel on accelerating technology, recommended by Boris Cherny. Free under Creative Commons from the author. Access: Free.
 - [Designing AI Interfaces (Louise Macfadyen)](https://www.oreilly.com/library/view/designing-ai-interfaces/9798341639812/) - O'Reilly, 2026: a design-first guide to interfaces for LLMs and autonomous AI systems, from outputs and canvases to designing for errors. Access: Paid (O'Reilly subscription).
 - [UX for AI (Greg Nudelman, Daria Kempka)](https://www.oreilly.com/library/view/ux-for-ai/9781394345922/) - Wiley, 2025: a framework to research, plan, design and test AI products, with chapters on SaaS copilots and agentic AI. Access: Book (Paid book or O'Reilly subscription).
+- [The Geometry of Type (Stephen Coles)](https://openlibrary.org/works/OL27794884W) - Typefaces taken apart letter by letter, which trains the eye for choosing and pairing. Book page on Open Library (editions, library loans). Access: Book (Book to buy or borrow). New.
 
 ## Courses by Masters
 

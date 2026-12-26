@@ -2,12 +2,12 @@
 title: Learning
 aliases: [обучение, книги, books]
 tags: [learning, books, youtube]
-entries: 44
+entries: 45
 ---
 
 # Learning
 
-![links: 44](https://img.shields.io/badge/links-44-24292f) ![5 new](https://img.shields.io/badge/-5%20new-c2410c) ![Free: 14](https://img.shields.io/badge/Free-14-2f6f5e) ![Freemium: 1](https://img.shields.io/badge/Freemium-1-3b6ea8) ![Paid: 4](https://img.shields.io/badge/Paid-4-8a5a2b) ![Book: 25](https://img.shields.io/badge/Book-25-7c3a5c)
+![links: 45](https://img.shields.io/badge/links-45-24292f) ![6 new](https://img.shields.io/badge/-6%20new-c2410c) ![Free: 14](https://img.shields.io/badge/Free-14-2f6f5e) ![Freemium: 1](https://img.shields.io/badge/Freemium-1-3b6ea8) ![Paid: 4](https://img.shields.io/badge/Paid-4-8a5a2b) ![Book: 26](https://img.shields.io/badge/Book-26-7c3a5c)
 
 YouTube channels and books worth owning.
 
@@ -55,6 +55,7 @@ Related: [Graphic Design History](graphic-design-history.md) · [UX Curators and
 - [Accelerando (Charles Stross)](https://www.antipope.org/charlie/blog-static/fiction/accelerando/accelerando-intro.html) - Sci-fi novel on accelerating technology, recommended by Boris Cherny. Free under Creative Commons from the author. `Free`
 - [Designing AI Interfaces (Louise Macfadyen)](https://www.oreilly.com/library/view/designing-ai-interfaces/9798341639812/) - O'Reilly, 2026: a design-first guide to interfaces for LLMs and autonomous AI systems, from outputs and canvases to designing for errors. *O'Reilly subscription.* `Paid`
 - [UX for AI (Greg Nudelman, Daria Kempka)](https://www.oreilly.com/library/view/ux-for-ai/9781394345922/) - Wiley, 2025: a framework to research, plan, design and test AI products, with chapters on SaaS copilots and agentic AI. *Paid book or O'Reilly subscription.* `Book`
+- [The Geometry of Type (Stephen Coles)](https://openlibrary.org/works/OL27794884W) - Typefaces taken apart letter by letter, which trains the eye for choosing and pairing. Book page on Open Library (editions, library loans). *Book to buy or borrow.* `Book` `New`
 
 ## Courses by Masters
 

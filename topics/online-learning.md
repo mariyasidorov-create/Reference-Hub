@@ -2,12 +2,12 @@
 title: Online Learning
 aliases: [онлайн-обучение, курсы]
 tags: [learning, courses]
-entries: 39
+entries: 45
 ---
 
 # Online Learning
 
-![links: 39](https://img.shields.io/badge/links-39-24292f) ![8 new](https://img.shields.io/badge/-8%20new-c2410c) ![Free: 21](https://img.shields.io/badge/Free-21-2f6f5e) ![Freemium: 5](https://img.shields.io/badge/Freemium-5-3b6ea8) ![Paid: 9](https://img.shields.io/badge/Paid-9-8a5a2b) ![Open source: 1](https://img.shields.io/badge/Open%20source-1-5b4b8a) ![Visit: 3](https://img.shields.io/badge/Visit-3-a16207)
+![links: 45](https://img.shields.io/badge/links-45-24292f) ![14 new](https://img.shields.io/badge/-14%20new-c2410c) ![Free: 21](https://img.shields.io/badge/Free-21-2f6f5e) ![Freemium: 5](https://img.shields.io/badge/Freemium-5-3b6ea8) ![Paid: 15](https://img.shields.io/badge/Paid-15-8a5a2b) ![Open source: 1](https://img.shields.io/badge/Open%20source-1-5b4b8a) ![Visit: 3](https://img.shields.io/badge/Visit-3-a16207)
 
 Courses and free online books on design, UX and art.
 
@@ -41,6 +41,12 @@ Related: [Learning](learning.md) · [UX Design Process](ux-process.md) · [Desig
 - [IBM SkillsBuild](https://skillsbuild.org/) - Free AI and tech courses with credentials. `Free`
 - [Figma for Edu: Prototyping with animations (workshop)](https://www.youtube.com/watch?v=y9lZ5GMXNyU) - Recorded monthly workshop led by Miggi. `Free`
 - [Figma for Edu: Working with typography systems (workshop)](https://youtu.be/rbxNV3_mb-A) - Recorded monthly workshop. `Free`
+- [Flawless Typography (Mario Šestak, Awwwards Academy)](https://www.awwwards.com/academy/course/flawless-typography-understanding-and-breaking-the-rules) - Two hours on classifying type by form, four pairing strategies and micro-typography. From 2021 and still mostly current. *Paid course.* `Paid` `New`
+- [Creative Practices: From Idea to Final Layout (Viacheslav Olianishyn, Awwwards Academy)](https://www.awwwards.com/academy/course/creative-practices-from-idea-to-final-layout-using-figma) - The Obys method: idea before grid, strong contrast, visual rhymes and one full screen designed on camera. *Paid course.* `Paid` `New`
+- [Design Meaningful Experiences Through an Animation System (Louis Ansa, Awwwards Academy)](https://www.awwwards.com/academy/course/design-meaningful-experiences-through-an-animation-system) - Treats motion like a design system: a few easings, distances and durations, reused everywhere. *Paid course.* `Paid` `New`
+- [Using Motion Design to Animate with Purpose (Louis Paquet, Awwwards Academy)](https://www.awwwards.com/academy/course/using-motion-design-to-animate-with-purpose-and-create-delightful-experiences-online-course) - Why and when to animate a website: focus, feedback, visual continuity and timing. *Paid course.* `Paid` `New`
+- [UI Design: Animated Is Better (Daniele Buffa, Awwwards Academy)](https://www.awwwards.com/academy/course/ui-design-animated-is-better) - Beginner course on timing, easing and offset. The practice uses Principle and After Effects. *Paid course.* `Paid` `New`
+- [DES: Design Education Series (Obys)](https://des.obys.agency/) - Newer video seasons from Obys, 2024 to 2026: typography, colour, grids and motion in web design. *Paid course.* `Paid` `New`
 
 ## Books Online
 
