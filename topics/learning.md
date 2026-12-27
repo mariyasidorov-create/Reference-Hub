@@ -7,7 +7,7 @@ entries: 45
 
 # Learning
 
-![links: 45](https://img.shields.io/badge/links-45-24292f) ![6 new](https://img.shields.io/badge/-6%20new-c2410c) ![Free: 14](https://img.shields.io/badge/Free-14-2f6f5e) ![Freemium: 1](https://img.shields.io/badge/Freemium-1-3b6ea8) ![Paid: 4](https://img.shields.io/badge/Paid-4-8a5a2b) ![Book: 26](https://img.shields.io/badge/Book-26-7c3a5c)
+![links: 45](https://img.shields.io/badge/links-45-24292f) ![2 new](https://img.shields.io/badge/-2%20new-c2410c) ![Free: 14](https://img.shields.io/badge/Free-14-2f6f5e) ![Freemium: 1](https://img.shields.io/badge/Freemium-1-3b6ea8) ![Paid: 4](https://img.shields.io/badge/Paid-4-8a5a2b) ![Book: 26](https://img.shields.io/badge/Book-26-7c3a5c)
 
 YouTube channels and books worth owning.
 
@@ -31,10 +31,10 @@ Related: [Graphic Design History](graphic-design-history.md) · [UX Curators and
 - [Школа дизайна Алексея Ромашина (Alexey Romashin Design School)](https://www.youtube.com/@Romashin) - Short lectures on grids, design logic, logos, pricing and the history of graphic design. In Russian. `Free`
 - [ARCHITIME.RU](https://www.youtube.com/@ArchitimeRu) - Long lectures on design history, Soviet avant-garde, architecture and urbanism. In Russian. `Free`
 - [3Blue1Brown](https://www.youtube.com/c/3blue1brown) - Visual explanations of maths, including neural networks. `Free`
-- [Iryna Lupan](https://www.youtube.com/@iryna_lupan) - Product designer and creative curator: whimsical web apps built with AI tools, inspiration lists and vibe-coding tutorials. `Free` `New`
-- [Agatha Richards (Designely)](https://www.youtube.com/@designely) - Product designer on skill stacking, pricing and a real end-to-end UI/UX process for 2026. `Free` `New`
-- [meshtimes (Marisa)](https://www.youtube.com/@meshtimes) - Product designer and creative technologist vlogging how she builds playful apps with Figma Make, v0 and Lovable. `Free` `New`
-- [meshtimes newsletter](https://meshtimes.beehiiv.com/) - Marisa's bi-weekly design newsletter on building as a designer. `Free` `New`
+- [Iryna Lupan](https://www.youtube.com/@iryna_lupan) - Product designer and creative curator: whimsical web apps built with AI tools, inspiration lists and vibe-coding tutorials. `Free`
+- [Agatha Richards (Designely)](https://www.youtube.com/@designely) - Product designer on skill stacking, pricing and a real end-to-end UI/UX process for 2026. `Free`
+- [meshtimes (Marisa)](https://www.youtube.com/@meshtimes) - Product designer and creative technologist vlogging how she builds playful apps with Figma Make, v0 and Lovable. `Free`
+- [meshtimes newsletter](https://meshtimes.beehiiv.com/) - Marisa's bi-weekly design newsletter on building as a designer. `Free`
 
 ## Books on the Shelf
 

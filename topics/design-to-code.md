@@ -7,7 +7,7 @@ entries: 94
 
 # Design to Code
 
-![links: 94](https://img.shields.io/badge/links-94-24292f) ![21 new](https://img.shields.io/badge/-21%20new-c2410c) ![Free: 40](https://img.shields.io/badge/Free-40-2f6f5e) ![Freemium: 29](https://img.shields.io/badge/Freemium-29-3b6ea8) ![Paid: 2](https://img.shields.io/badge/Paid-2-8a5a2b) ![Open source: 23](https://img.shields.io/badge/Open%20source-23-5b4b8a)
+![links: 94](https://img.shields.io/badge/links-94-24292f) ![19 new](https://img.shields.io/badge/-19%20new-c2410c) ![Free: 40](https://img.shields.io/badge/Free-40-2f6f5e) ![Freemium: 29](https://img.shields.io/badge/Freemium-29-3b6ea8) ![Paid: 2](https://img.shields.io/badge/Paid-2-8a5a2b) ![Open source: 23](https://img.shields.io/badge/Open%20source-23-5b4b8a)
 
 Figma Summer School Designer to Builder materials, Figma's official files, MCP and agent tools.
 
@@ -86,8 +86,8 @@ Related: [Design Systems](design-systems.md) · [Component Libraries](component-
 - [Builder.io](https://www.builder.io/) - Figma to code and visual editing for existing codebases. *Free + paid.* `Freemium`
 - [Thesys](https://www.thesys.dev/) - Generative UI API: LLM answers rendered as interface. *Free + paid.* `Freemium`
 - [html.to.design](https://html.to.design/) - Import any website into Figma as editable layers. *Free + paid.* `Freemium`
-- [Cursor](https://cursor.com/) - AI code editor with built-in agents, including cloud agents that keep working when your laptop is closed. *Free + paid.* `Freemium` `New`
-- [Runable](https://runable.com/) - AI agent that builds and hosts small websites and apps from a prompt. *Free + paid.* `Freemium` `New`
+- [Cursor](https://cursor.com/) - AI code editor with built-in agents, including cloud agents that keep working when your laptop is closed. *Free + paid.* `Freemium`
+- [Runable](https://runable.com/) - AI agent that builds and hosts small websites and apps from a prompt. *Free + paid.* `Freemium`
 - [Outclass](https://outclass.design/) - AI app designer: describe a mobile app and get every screen designed, editable and ready to copy to Figma as real layers. `Freemium` `New`
 - [Google AI Studio](https://aistudio.google.com/) - Google's playground for Gemini models: prototype, build and share apps from a prompt. `Free` `New`
 - [Claude Code](https://claude.com/product/claude-code) - Anthropic's agentic coding tool that turns a prompt into a working site or app in your terminal, IDE or browser. *Paid, with a Claude plan.* `Paid` `New`

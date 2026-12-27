@@ -7,10 +7,10 @@ YouTube channels and books worth owning.
 - [Школа дизайна Алексея Ромашина (Alexey Romashin Design School)](https://www.youtube.com/@Romashin) - Short lectures on grids, design logic, logos, pricing and the history of graphic design. In Russian. Access: Free.
 - [ARCHITIME.RU](https://www.youtube.com/@ArchitimeRu) - Long lectures on design history, Soviet avant-garde, architecture and urbanism. In Russian. Access: Free.
 - [3Blue1Brown](https://www.youtube.com/c/3blue1brown) - Visual explanations of maths, including neural networks. Access: Free.
-- [Iryna Lupan](https://www.youtube.com/@iryna_lupan) - Product designer and creative curator: whimsical web apps built with AI tools, inspiration lists and vibe-coding tutorials. Access: Free. New.
-- [Agatha Richards (Designely)](https://www.youtube.com/@designely) - Product designer on skill stacking, pricing and a real end-to-end UI/UX process for 2026. Access: Free. New.
-- [meshtimes (Marisa)](https://www.youtube.com/@meshtimes) - Product designer and creative technologist vlogging how she builds playful apps with Figma Make, v0 and Lovable. Access: Free. New.
-- [meshtimes newsletter](https://meshtimes.beehiiv.com/) - Marisa's bi-weekly design newsletter on building as a designer. Access: Free. New.
+- [Iryna Lupan](https://www.youtube.com/@iryna_lupan) - Product designer and creative curator: whimsical web apps built with AI tools, inspiration lists and vibe-coding tutorials. Access: Free.
+- [Agatha Richards (Designely)](https://www.youtube.com/@designely) - Product designer on stacking abilities, pricing and a real end-to-end UI/UX process for 2026. Access: Free.
+- [meshtimes (Marisa)](https://www.youtube.com/@meshtimes) - Product designer and creative technologist vlogging how she builds playful apps with Figma Make, v0 and Lovable. Access: Free.
+- [meshtimes newsletter](https://meshtimes.beehiiv.com/) - Marisa's bi-weekly design newsletter on building as a designer. Access: Free.
 
 ## Books on the Shelf
 
@@ -68,5 +68,5 @@ YouTube channels and books worth owning.
 ## Podcasts and Interviews
 
 - [Head of Claude Code: What happens after coding is solved (Lenny's Podcast)](https://www.lennysnewsletter.com/p/head-of-claude-code-what-happens) - Boris Cherny on building Claude Code, with book recommendations. Access: Freemium (Free audio, notes partly paywalled).
-- [Building Claude Code with Boris Cherny (The Pragmatic Engineer)](https://newsletter.pragmaticengineer.com/p/building-claude-code-with-boris-cherny) - Architecture, parallel agents, skills that still matter. Access: Free (Free audio).
+- [Building Claude Code with Boris Cherny (The Pragmatic Engineer)](https://newsletter.pragmaticengineer.com/p/building-claude-code-with-boris-cherny) - Architecture, parallel agents, workflows that still matter. Access: Free (Free audio).
 - [Boris Cherny on his career (Ryan Peterman, Developing Dev)](https://www.developing.dev/p/boris-cherny-creator-of-claude-code) - Meta to Anthropic, side projects, top technical book. Access: Free.

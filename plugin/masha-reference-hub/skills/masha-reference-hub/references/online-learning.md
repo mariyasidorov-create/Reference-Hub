@@ -12,13 +12,12 @@ Courses and free online books on design, UX and art.
 - [Domestika](https://www.domestika.org/) - Craft courses from illustration to type design. Access: Paid.
 - [Open Culture: Free Online Courses](https://www.openculture.com/freeonlinecourses) - Index of free university courses, including art history. Access: Free.
 - [02UI](https://www.02ui.com/) - Course on designing and shipping real digital products. Access: Paid.
-- [Uxcel](https://uxcel.com/) - Bite-size UX and UI courses with skill assessments. Access: Freemium (Free + paid).
+- [Uxcel](https://uxcel.com/) - Bite-size UX and UI courses with proficiency tests. Access: Freemium (Free + paid).
 - [Anthropic Academy: Learn](https://www.anthropic.com/learn) - Official courses on Claude, Claude Code, MCP and AI fluency. Access: Free.
 - [Elements of AI (University of Helsinki)](https://www.elementsofai.com/) - Free AI basics course with certificate. Access: Free.
 - [ChatGPT Prompt Engineering for Developers (DeepLearning.AI)](https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/) - Short prompting course with OpenAI. Access: Free.
 - [Google AI Essentials](https://grow.google/ai-essentials/) - Google's practical AI course with certificate. Access: Paid.
 - [GitHub Certifications](https://resources.github.com/learn/certifications/) - GitHub Foundations, Copilot and other certifications. Access: Paid (Paid exam).
-- [IBM SkillsBuild](https://skillsbuild.org/) - Free AI and tech courses with credentials. Access: Free.
 - [Figma for Edu: Prototyping with animations (workshop)](https://www.youtube.com/watch?v=y9lZ5GMXNyU) - Recorded monthly workshop led by Miggi. Access: Free.
 - [Figma for Edu: Working with typography systems (workshop)](https://youtu.be/rbxNV3_mb-A) - Recorded monthly workshop. Access: Free.
 - [Flawless Typography (Mario Šestak, Awwwards Academy)](https://www.awwwards.com/academy/course/flawless-typography-understanding-and-breaking-the-rules) - Two hours on classifying type by form, four pairing strategies and micro-typography. From 2021 and still mostly current. Access: Paid (Paid course). New.

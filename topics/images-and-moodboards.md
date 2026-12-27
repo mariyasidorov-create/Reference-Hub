@@ -7,7 +7,7 @@ entries: 23
 
 # Images and Moodboards
 
-![links: 23](https://img.shields.io/badge/links-23-24292f) ![9 new](https://img.shields.io/badge/-9%20new-c2410c) ![Free: 18](https://img.shields.io/badge/Free-18-2f6f5e) ![Freemium: 4](https://img.shields.io/badge/Freemium-4-3b6ea8) ![Paid: 1](https://img.shields.io/badge/Paid-1-8a5a2b)
+![links: 23](https://img.shields.io/badge/links-23-24292f) ![6 new](https://img.shields.io/badge/-6%20new-c2410c) ![Free: 18](https://img.shields.io/badge/Free-18-2f6f5e) ![Freemium: 4](https://img.shields.io/badge/Freemium-4-3b6ea8) ![Paid: 1](https://img.shields.io/badge/Paid-1-8a5a2b)
 
 Moodboard tools, logo archives, shapes and backgrounds.
 
@@ -43,9 +43,9 @@ Related: [Photo and Image Archives](photo-archives.md) · [Icons, Illustrations 
 
 ## Trend Reports
 
-- [10 Graphic Design Trends 2026 (Kittl)](https://www.kittl.com/blogs/graphic-design-trends-2026/) - Kittl's preview of the top graphic design styles for 2026. `Free` `New`
-- [Kid Core Design trend (Kittl)](https://www.kittl.com/blogs/kid-core-design-stl/) - Why playful kid-core graphics are returning in 2026. `Free` `New`
-- [Naive Design trend (Kittl)](https://www.kittl.com/blogs/naive-design-trend-stl/) - Naive design and the anti-perfection trend of 2026. `Free` `New`
+- [10 Graphic Design Trends 2026 (Kittl)](https://www.kittl.com/blogs/graphic-design-trends-2026/) - Kittl's preview of the top graphic design styles for 2026. `Free`
+- [Kid Core Design trend (Kittl)](https://www.kittl.com/blogs/kid-core-design-stl/) - Why playful kid-core graphics are returning in 2026. `Free`
+- [Naive Design trend (Kittl)](https://www.kittl.com/blogs/naive-design-trend-stl/) - Naive design and the anti-perfection trend of 2026. `Free`
 
 ## Materials and Textures
 

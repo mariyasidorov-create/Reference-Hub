@@ -23,8 +23,7 @@ Figma Summer School Designer to Builder materials, Figma's official files, MCP a
 ## Figma Official
 
 - [Figma MCP Catalog](https://www.figma.com/mcp-catalog/) - Tools that work with Figma's MCP server. Access: Free.
-- [Figma Skills: Code to Design Workflows](https://www.figma.com/community/skills) - Agent skills shared in Figma Community. Access: Free.
-- [Figma on Figma Community (@figma)](https://www.figma.com/@figma) - Figma's own files, shaders, generative plugins and skills. Access: Free (Free Figma Community file).
+- [Figma on Figma Community (@figma)](https://www.figma.com/@figma) - Figma's own files, shaders, generative plugins and workflows. Access: Free (Free Figma Community file).
 - [3D transforms playground (Figma)](https://www.figma.com/community/file/1697663412897353944/3d-transforms-playground) - Original file for exploring 3D transforms. Access: Free (Free Figma Community file).
 - [Figma motion updates (Figma)](https://www.figma.com/community/file/1682540379260940278/figma-motion-updates) - What's new in Figma motion. Access: Free (Free Figma Community file).
 - [Figma agent starter prompts (Figma)](https://www.figma.com/community/file/1688567778927453616/figma-agent-starter-prompts) - Prompts for working with the Figma agent. Access: Free (Free Figma Community file).
@@ -42,7 +41,7 @@ Figma Summer School Designer to Builder materials, Figma's official files, MCP a
 - [Memorisely AI Coding Bootcamp](https://www.memorisely.com/online-ai-design-bootcamps/ai-coding-bootcamp) - Course on AI coding for designers. Access: Paid.
 - [CodeSandbox](https://codesandbox.io/) - Online editor for coding and sharing front-end prototypes. Access: Freemium.
 - [Playwright MCP](https://playwright.dev/mcp/clients/claude-code) - Microsoft's MCP server that gives an agent a real browser: open the page, click, screenshot and check its own UI against the design. Access: Open source (Free, open source).
-- [Superdesign](https://superdesign.dev/) - Design agent and skill for Claude Code and Cursor: explores UI variations inside your repo; also in the official Claude plugin marketplace. Access: Freemium.
+- [Superdesign](https://superdesign.dev/) - Design agent and workflow for Claude Code and Cursor: explores UI variations inside your repo; also in the official Claude plugin marketplace. Access: Freemium.
 - [UI Journey Review (Mona Biasia)](https://ui-journey.bymona.dev/) - Ask your coding agent to show what it built as one pan-and-zoom user flow canvas: real light and dark screenshots, actions, decisions, errors and collapsible branches. No dependencies, no remote requests. Shared by Vitaly Friedman. Access: Free. New.
 - [21st](https://21st.dev/) - Inspiration library (13,000+ app screens, landing pages, launch videos, effects, icons, themes) plus 10,000+ React components. Save what you like as your Taste; your agent in Claude Code, Codex, Cursor or VS Code designs from it on a canvas, and Design Bug Bot checks changes against it. Access: Freemium (Free tier). New.
 
@@ -58,8 +57,8 @@ Figma Summer School Designer to Builder materials, Figma's official files, MCP a
 - [Builder.io](https://www.builder.io/) - Figma to code and visual editing for existing codebases. Access: Freemium (Free + paid).
 - [Thesys](https://www.thesys.dev/) - Generative UI API: LLM answers rendered as interface. Access: Freemium (Free + paid).
 - [html.to.design](https://html.to.design/) - Import any website into Figma as editable layers. Access: Freemium (Free + paid).
-- [Cursor](https://cursor.com/) - AI code editor with built-in agents, including cloud agents that keep working when your laptop is closed. Access: Freemium (Free + paid). New.
-- [Runable](https://runable.com/) - AI agent that builds and hosts small websites and apps from a prompt. Access: Freemium (Free + paid). New.
+- [Cursor](https://cursor.com/) - AI code editor with built-in agents, including cloud agents that keep working when your laptop is closed. Access: Freemium (Free + paid).
+- [Runable](https://runable.com/) - AI agent that builds and hosts small websites and apps from a prompt. Access: Freemium (Free + paid).
 - [Outclass](https://outclass.design/) - AI app designer: describe a mobile app and get every screen designed, editable and ready to copy to Figma as real layers. Access: Freemium. New.
 - [Google AI Studio](https://aistudio.google.com/) - Google's playground for Gemini models: prototype, build and share apps from a prompt. Access: Free. New.
 - [Claude Code](https://claude.com/product/claude-code) - IDE or browser. Access: Paid (Paid, with a Claude plan). New.
@@ -78,14 +77,8 @@ Figma Summer School Designer to Builder materials, Figma's official files, MCP a
 - [Tilda](https://tilda.cc/) - Website builder with Zero Block and an MCP server for AI agents. Access: Freemium (Free + paid).
 - [Zeroprompt](https://zeroprompt.ru/) - Animated Tilda sections by block ID or AI prompt, by Kris Anfalova (in Russian). Access: Freemium (Free + paid).
 
-## Figma Agent Skills (Miggi from Figgi)
+## Figma Agent Workflows (Miggi from Figgi)
 
-- [Figma Community: AI skills library](https://www.figma.com/community/ai-skills) - Official library of skills for the Figma agent. Access: Free.
-- [make-a-type-scale (skill)](https://www.figma.com/community/skill/62736/make-a-type-scale) - Figma agent skill by Miggi from Figgi: builds a type scale. Access: Free.
-- [image-audit (skill)](https://www.figma.com/community/skill/64144/image-audit) - Figma agent skill by Miggi: audits images in a file. Access: Free.
-- [shader-starter (skill)](https://www.figma.com/community/skill/64012/shader-starter) - Figma agent skill by Miggi: starts a Figma shader. Access: Free.
-- [camera-pan-and-zoom (skill)](https://www.figma.com/community/skill/65256/camera-pan-and-zoom) - Figma agent skill by Miggi for motion designers. Access: Free.
-- [persona-critique (skill)](https://www.figma.com/community/skill/126911/persona-critique) - Critique a design with simulated personas inside Figma. Access: Free.
 - [Workflow Lab: Staying in the flow with Figma's agent (Figma Blog)](https://www.figma.com/blog/workflow-lab-staying-in-the-flow-with-the-figma-agent/) - How Figma's team uses the agent day to day. Access: Free.
 - [Slack Emoji Exporter (generative plugin)](https://www.figma.com/community/generative-plugin/1676682040139933886/slack-emoji-exporter) - Turns Figma Motion work into Slack emoji. By Miggi. Access: Free.
 

@@ -24,9 +24,9 @@ Moodboard tools, logo archives, shapes and backgrounds.
 
 ## Trend Reports
 
-- [10 Graphic Design Trends 2026 (Kittl)](https://www.kittl.com/blogs/graphic-design-trends-2026/) - Kittl's preview of the top graphic design styles for 2026. Access: Free. New.
-- [Kid Core Design trend (Kittl)](https://www.kittl.com/blogs/kid-core-design-stl/) - Why playful kid-core graphics are returning in 2026. Access: Free. New.
-- [Naive Design trend (Kittl)](https://www.kittl.com/blogs/naive-design-trend-stl/) - Naive design and the anti-perfection trend of 2026. Access: Free. New.
+- [10 Graphic Design Trends 2026 (Kittl)](https://www.kittl.com/blogs/graphic-design-trends-2026/) - Kittl's preview of the top graphic design styles for 2026. Access: Free.
+- [Kid Core Design trend (Kittl)](https://www.kittl.com/blogs/kid-core-design-stl/) - Why playful kid-core graphics are returning in 2026. Access: Free.
+- [Naive Design trend (Kittl)](https://www.kittl.com/blogs/naive-design-trend-stl/) - Naive design and the anti-perfection trend of 2026. Access: Free.
 
 ## Materials and Textures
 

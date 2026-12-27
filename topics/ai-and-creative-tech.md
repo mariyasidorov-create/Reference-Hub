@@ -7,7 +7,7 @@ entries: 53
 
 # AI and Creative Technology
 
-![links: 53](https://img.shields.io/badge/links-53-24292f) ![5 new](https://img.shields.io/badge/-5%20new-c2410c) ![Free: 23](https://img.shields.io/badge/Free-23-2f6f5e) ![Freemium: 26](https://img.shields.io/badge/Freemium-26-3b6ea8) ![Paid: 4](https://img.shields.io/badge/Paid-4-8a5a2b)
+![links: 53](https://img.shields.io/badge/links-53-24292f) ![1 new](https://img.shields.io/badge/-1%20new-c2410c) ![Free: 23](https://img.shields.io/badge/Free-23-2f6f5e) ![Freemium: 26](https://img.shields.io/badge/Freemium-26-3b6ea8) ![Paid: 4](https://img.shields.io/badge/Paid-4-8a5a2b)
 
 AI tools, generative art, 3D and creative coding.
 
@@ -86,7 +86,7 @@ Related: [Design to Code](design-to-code.md) · [Motion and Micro-interactions](
 
 ## Playful Vibe-Coded Web Apps
 
-- [Touch Type](http://touch-type.runable.site/) - Type any word and turn it into grass, fur and other textures, then save it as an image for your designs. Built by Iryna Lupan (@iryna_lupan). Made with Runable. `Free` `New`
-- [ThinkOfYou](https://think-of-you.vercel.app/) - Make a custom digital postcard and send it to a friend. Built by Iryna Lupan (@iryna_lupan). Made with Cursor. `Free` `New`
-- [Cyanotype (Higgsfield Apps)](https://higgsfield.ai/supercomputer/apps/64f00b74-13df-4dd7-9622-a330d507abee/view) - Turn any photo into a blue cyanotype print. Built by Iryna Lupan (@iryna_lupan). Made with Higgsfield Apps. *Free, sign-in.* `Free` `New`
-- [DoodleBloom](https://doodlebloom.higgsfield.app/) - Sketch flowers and leaves, turn them into a paper bouquet and share it. Built by Iryna Lupan (@iryna_lupan). Made with Higgsfield Apps. `Free` `New`
+- [Touch Type](http://touch-type.runable.site/) - Type any word and turn it into grass, fur and other textures, then save it as an image for your designs. Built by Iryna Lupan (@iryna_lupan). Made with Runable. `Free`
+- [ThinkOfYou](https://think-of-you.vercel.app/) - Make a custom digital postcard and send it to a friend. Built by Iryna Lupan (@iryna_lupan). Made with Cursor. `Free`
+- [Cyanotype (Higgsfield Apps)](https://higgsfield.ai/supercomputer/apps/64f00b74-13df-4dd7-9622-a330d507abee/view) - Turn any photo into a blue cyanotype print. Built by Iryna Lupan (@iryna_lupan). Made with Higgsfield Apps. *Free, sign-in.* `Free`
+- [DoodleBloom](https://doodlebloom.higgsfield.app/) - Sketch flowers and leaves, turn them into a paper bouquet and share it. Built by Iryna Lupan (@iryna_lupan). Made with Higgsfield Apps. `Free`

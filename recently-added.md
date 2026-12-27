@@ -207,22 +207,4 @@ Links added to the hub in the last 30 days, newest first.
 - [Demystifying Evals for AI Agents (Anthropic)](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) - Practical intro to evaluating agents: tasks, graders, transcripts and how to build an eval suite. `Free` In [Online Learning](topics/online-learning.md).
 - [Building Effective AI Agents (Anthropic)](https://www.anthropic.com/engineering/building-effective-agents) - Anthropic's guide to agent patterns: workflows vs agents, prompt chaining, routing, orchestrator and evaluator loops, and when to keep it simple. `Free` In [Online Learning](topics/online-learning.md).
 
-## 2026-11-27
-
-- [Touch Type](http://touch-type.runable.site/) - Type any word and turn it into grass, fur and other textures, then save it as an image for your designs. Built by Iryna Lupan (@iryna_lupan). Made with Runable. `Free` In [AI and Creative Technology](topics/ai-and-creative-tech.md).
-- [ThinkOfYou](https://think-of-you.vercel.app/) - Make a custom digital postcard and send it to a friend. Built by Iryna Lupan (@iryna_lupan). Made with Cursor. `Free` In [AI and Creative Technology](topics/ai-and-creative-tech.md).
-- [SOOT](https://www.soot.com/) - Visual file organiser that lays your files out as an explorable canvas. `Freemium` In [Tools](topics/tools.md).
-- [Runable](https://runable.com/) - AI agent that builds and hosts small websites and apps from a prompt. `Freemium` In [Design to Code](topics/design-to-code.md).
-- [Naive Design trend (Kittl)](https://www.kittl.com/blogs/naive-design-trend-stl/) - Naive design and the anti-perfection trend of 2026. `Free` In [Images and Moodboards](topics/images-and-moodboards.md).
-- [meshtimes newsletter](https://meshtimes.beehiiv.com/) - Marisa's bi-weekly design newsletter on building as a designer. `Free` In [Learning](topics/learning.md).
-- [meshtimes (Marisa)](https://www.youtube.com/@meshtimes) - Product designer and creative technologist vlogging how she builds playful apps with Figma Make, v0 and Lovable. `Free` In [Learning](topics/learning.md).
-- [Kid Core Design trend (Kittl)](https://www.kittl.com/blogs/kid-core-design-stl/) - Why playful kid-core graphics are returning in 2026. `Free` In [Images and Moodboards](topics/images-and-moodboards.md).
-- [Iryna Lupan](https://www.youtube.com/@iryna_lupan) - Product designer and creative curator: whimsical web apps built with AI tools, inspiration lists and vibe-coding tutorials. `Free` In [Learning](topics/learning.md).
-- [Framer Shaders](https://www.framer.com/updates/shaders) - Framer's built-in shaders: gradients, particles and image effects without code. `Freemium` In [Tools](topics/tools.md).
-- [DoodleBloom](https://doodlebloom.higgsfield.app/) - Sketch flowers and leaves, turn them into a paper bouquet and share it. Built by Iryna Lupan (@iryna_lupan). Made with Higgsfield Apps. `Free` In [AI and Creative Technology](topics/ai-and-creative-tech.md).
-- [Cyanotype (Higgsfield Apps)](https://higgsfield.ai/supercomputer/apps/64f00b74-13df-4dd7-9622-a330d507abee/view) - Turn any photo into a blue cyanotype print. Built by Iryna Lupan (@iryna_lupan). Made with Higgsfield Apps. `Free` In [AI and Creative Technology](topics/ai-and-creative-tech.md).
-- [Cursor](https://cursor.com/) - AI code editor with built-in agents, including cloud agents that keep working when your laptop is closed. `Freemium` In [Design to Code](topics/design-to-code.md).
-- [Agatha Richards (Designely)](https://www.youtube.com/@designely) - Product designer on skill stacking, pricing and a real end-to-end UI/UX process for 2026. `Free` In [Learning](topics/learning.md).
-- [10 Graphic Design Trends 2026 (Kittl)](https://www.kittl.com/blogs/graphic-design-trends-2026/) - Kittl's preview of the top graphic design styles for 2026. `Free` In [Images and Moodboards](topics/images-and-moodboards.md).
-
 [Back to the index](README.md)

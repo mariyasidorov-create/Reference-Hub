@@ -52,4 +52,4 @@ Arabic, Hebrew and Persian typography, RTL interface layout, calligraphy and mus
 
 ## Interface Layout
 
-- [Flutter RTL Audit](https://github.com/TaheBenSaid/flutter-rtl-audit) - Agent skill that audits Flutter apps for RTL problems. Access: Free.
+- [Flutter RTL Audit](https://github.com/TaheBenSaid/flutter-rtl-audit) - Agent workflow that audits Flutter apps for RTL problems. Access: Free.

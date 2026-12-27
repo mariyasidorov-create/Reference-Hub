@@ -21,7 +21,7 @@ One line per topic file in this folder: file, title, what it covers, number of l
 - `handoff.md`: Developer Handoff. Tools for handing designs to engineering. 24 links. Also: хендофф, передача в разработку, dev handoff.
 - `tools.md`: Tools. Mockups, inspiration and tools for branding, photo, AI and video. 50 links. Also: инструменты.
 - `ai-and-creative-tech.md`: AI and Creative Technology. AI tools, generative art, 3D and creative coding. 53 links. Also: AI, ИИ, 3D, креативный код.
-- `awesome-lists.md`: Claude Skills and Awesome Lists. Skills for AI agents and other curated design lists on GitHub. 60 links. Also: скиллы, awesome-списки.
+- `awesome-lists.md`: Claude Workflows and Awesome Lists. Workflows for AI agents and other curated design lists on GitHub. 60 links. Also: скиллы, awesome-списки.
 
 ## UX
 

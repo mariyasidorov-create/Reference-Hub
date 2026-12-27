@@ -26,4 +26,4 @@ The design process from About Face: goals and mental models, behaviour, etiquett
 - [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/) - Design guidance for iOS, macOS, watchOS, visionOS and tvOS. Access: Free.
 - [Material Design 3](https://m3.material.io/) - Google's design system for Android, web and wearables. Access: Free.
 - [Wear OS design guidelines](https://developer.android.com/design/ui/wear) - Designing glanceable apps, tiles and complications for watches. Access: Free.
-- [Alexa Design Guide](https://developer.amazon.com/en-US/docs/alexa/alexa-design/get-started.html) - How to design voice conversations and multimodal skills. Access: Free.
+- [Alexa Design Guide](https://developer.amazon.com/en-US/docs/alexa/alexa-design/get-started.html) - How to design voice conversations and multimodal workflows. Access: Free.

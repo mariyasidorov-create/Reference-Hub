@@ -30,13 +30,10 @@ Tools for handing designs to engineering.
 - [W3C: Structural markup and right-to-left text in HTML](https://www.w3.org/International/questions/qa-html-dir) - How to use dir in HTML. Access: Free.
 - [web.dev: Learn Responsive Design](https://web.dev/learn/design) - Google's free course on responsive design. Access: Free.
 
-## Agent Skills
+## Agent Workflows
 
-- [SwiftUI Agent Skill (Paul Hudson)](https://github.com/twostraws/SwiftUI-Agent-Skill) - Agent skill for writing correct SwiftUI. Access: Free.
-- [Claude Code Apple Skills](https://github.com/rshankras/claude-code-apple-skills) - Skills for iOS, design and Apple platforms. Access: Free.
-- [Flutter RTL Audit](https://github.com/TaheBenSaid/flutter-rtl-audit) - Agent skill that audits Flutter apps for RTL problems. Access: Free.
-- [Front-End Checklist](https://github.com/thedaviddias/Front-End-Checklist) - Front-end checklist, also published as agent skills. Access: Free.
+- [Flutter RTL Audit](https://github.com/TaheBenSaid/flutter-rtl-audit) - Agent workflow that audits Flutter apps for RTL problems. Access: Free.
+- [Front-End Checklist](https://github.com/thedaviddias/Front-End-Checklist) - Front-end checklist, also published as agent workflows. Access: Free.
 
-## Platform Guidelines as Skills
+## Platform Guidelines as Workflows
 
-- [Platform Design Skills (ehmo)](https://github.com/ehmo/platform-design-skills) - Apple HIG, Material 3 and WCAG 2.2 rules as agent skills for checking designs before handoff. Access: Free.

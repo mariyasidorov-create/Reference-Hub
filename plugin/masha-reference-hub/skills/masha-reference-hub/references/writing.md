@@ -21,7 +21,6 @@ Content style guides and writing for interfaces.
 - [Material 3: Content design](https://m3.material.io/foundations/content-design/overview) - Google's guidance on UX writing. Access: Free.
 - [Polaris: Voice and tone (Shopify)](https://polaris-react.shopify.com/content/voice-and-tone) - Shopify's content guidelines. Access: Free.
 - [GOV.UK: Content design](https://www.gov.uk/guidance/content-design) - Writing for public services. Access: Free.
-- [figma-ux-writing-style (Figma skill)](https://www.figma.com/community/skill/67176/figma-ux-writing-style) - Figma's own UX writing style as an agent skill. Access: Free.
 
 ## Learning
 

@@ -17,8 +17,8 @@ Mockups, inspiration and tools for branding, photo, AI and video.
 - [UpLabs](https://www.uplabs.com/) - Marketplace of UI kits, icons and templates. Access: Freemium.
 - [The Brand Identity Store](https://the-brandidentity.com/store) - Curated paid assets from studios and type designers: mockups, presentation decks, motion templates, tools, websites, graphics. Access: Paid (Paid, from ~$19).
 - [The Brand Identity Store: Decks and templates](https://the-brandidentity.com/store/decks) - Client onboarding, competitor analysis and strategy presentation templates for branding projects. Access: Paid.
-- [Framer Shaders](https://www.framer.com/updates/shaders) - Framer's built-in shaders: gradients, particles and image effects without code. Access: Freemium (Free + paid). New.
-- [SOOT](https://www.soot.com/) - Visual file organiser that lays your files out as an explorable canvas. Access: Freemium (Free + paid). New.
+- [Framer Shaders](https://www.framer.com/updates/shaders) - Framer's built-in shaders: gradients, particles and image effects without code. Access: Freemium (Free + paid).
+- [SOOT](https://www.soot.com/) - Visual file organiser that lays your files out as an explorable canvas. Access: Freemium (Free + paid).
 - [Shipframe](https://getshipframe.com) - App Store and Google Play screenshot generator: pick a theme, drop in screenshots, export every required size. Access: Freemium (Free to try, $19 once). New.
 
 ## Branding, Photo, AI and Video

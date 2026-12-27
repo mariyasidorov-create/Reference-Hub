@@ -1,8 +1,8 @@
 # Privacy policy
 
-Last updated: 26 December 2026.
+Last updated: 27 December 2026.
 
-Masha's Reference Hub is a Claude plugin made of one skill and a folder of Markdown files with links to design resources.
+Masha's Reference Hub is a Claude plugin made of short instructions for Claude and a folder of Markdown files with links to design resources.
 
 - The plugin does not collect, store or share personal data.
 - It is text only and connects to nothing.

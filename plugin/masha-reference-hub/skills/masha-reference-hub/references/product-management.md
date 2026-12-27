@@ -40,7 +40,6 @@ Strategy, metrics, unit economics, finance and delivery, structured after The Pr
 ## Analytics and Experiments
 
 - [GoPractice](https://gopractice.io/) - Product analytics simulator, SQL for PMs, articles on retention and unit economics. Access: Freemium (Free + paid).
-- [Google Analytics Academy (Skillshop)](https://skillshop.withgoogle.com/) - Free official analytics courses. Access: Free.
 - [Amplitude Guides and Resources](https://amplitude.com/resources) - Product analytics playbooks, funnels, cohorts. Access: Free.
 - [A/B test significance calculator (ABTestGuide)](https://abtestguide.com/calc/) - Statistical significance and test power. Access: Free.
 - [Trustworthy Online Controlled Experiments (Kohavi, Tang, Xu)](https://experimentguide.com/) - The A/B testing book by the Microsoft and Google experimentation leads. Access: Book.

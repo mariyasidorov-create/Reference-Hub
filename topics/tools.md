@@ -7,7 +7,7 @@ entries: 50
 
 # Tools
 
-![links: 50](https://img.shields.io/badge/links-50-24292f) ![3 new](https://img.shields.io/badge/-3%20new-c2410c) ![Free: 26](https://img.shields.io/badge/Free-26-2f6f5e) ![Freemium: 19](https://img.shields.io/badge/Freemium-19-3b6ea8) ![Paid: 5](https://img.shields.io/badge/Paid-5-8a5a2b)
+![links: 50](https://img.shields.io/badge/links-50-24292f) ![1 new](https://img.shields.io/badge/-1%20new-c2410c) ![Free: 26](https://img.shields.io/badge/Free-26-2f6f5e) ![Freemium: 19](https://img.shields.io/badge/Freemium-19-3b6ea8) ![Paid: 5](https://img.shields.io/badge/Paid-5-8a5a2b)
 
 Mockups, inspiration and tools for branding, photo, AI and video.
 
@@ -37,8 +37,8 @@ Related: [Icons, Illustrations and Graphics](icons-and-graphics.md) · [Motion a
 - [UpLabs](https://www.uplabs.com/) - Marketplace of UI kits, icons and templates. `Freemium`
 - [The Brand Identity Store](https://the-brandidentity.com/store) - Curated paid assets from studios and type designers: mockups, presentation decks, motion templates, tools, websites, graphics, eBooks and bundles. *Paid, from ~$19.* `Paid`
 - [The Brand Identity Store: Decks and templates](https://the-brandidentity.com/store/decks) - Client onboarding, competitor analysis and strategy presentation templates for branding projects. `Paid`
-- [Framer Shaders](https://www.framer.com/updates/shaders) - Framer's built-in shaders: gradients, particles and image effects without code. *Free + paid.* `Freemium` `New`
-- [SOOT](https://www.soot.com/) - Visual file organiser that lays your files out as an explorable canvas. *Free + paid.* `Freemium` `New`
+- [Framer Shaders](https://www.framer.com/updates/shaders) - Framer's built-in shaders: gradients, particles and image effects without code. *Free + paid.* `Freemium`
+- [SOOT](https://www.soot.com/) - Visual file organiser that lays your files out as an explorable canvas. *Free + paid.* `Freemium`
 - [Shipframe](https://getshipframe.com) - App Store and Google Play screenshot generator: pick a theme, drop in screenshots, export every required size. *Free to try, $19 once.* `Freemium` `New`
 
 ## Branding, Photo, AI and Video

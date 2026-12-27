@@ -288,7 +288,7 @@ Corporate design systems, their motion guidelines, official Figma kits and tools
 - [Taming Chaos: Design System Governance at Scale (Société Générale)](https://medium.com/societe-generale-design/taming-design-system-chaos-66bcadbf43e1) - Bank's governance model. Access: Free.
 - [Building a Design System? Start with a Map (Workday)](https://medium.com/workday-design/building-a-design-system-start-with-a-map-77829b950f5a) - Mapping before building. Access: Free.
 - [How to Evangelize a Design System (UXPin)](https://www.uxpin.com/studio/blog/evangelize-design-system-guide/) - Getting buy-in. Access: Free.
-- [Why Design System Designers Need to Be Great Auditors](https://bootcamp.uxdesign.cc/why-design-system-designers-need-to-be-great-auditors-983faca1dda5) - Auditing as a core skill. Access: Free.
+- [Why Design System Designers Need to Be Great Auditors](https://bootcamp.uxdesign.cc/why-design-system-designers-need-to-be-great-auditors-983faca1dda5) - Auditing as a core ability. Access: Free.
 - [How to Build a Design System with a Small Team (freeCodeCamp)](https://www.freecodecamp.org/news/how-to-build-a-design-system-with-a-small-team-53a3276d44ac/) - Lean approach. Access: Free.
 - [The Design System Lifecycle: Push and Pull](https://uxdesign.cc/the-design-system-lifecycle-its-simply-push-and-pull-3ae273a4f3cf) - Contribution and adoption dynamics. Access: Free.
 - [Design System: How to Successfully Collaborate](https://bootcamp.uxdesign.cc/design-system-how-to-successfully-collaborate-3c767ed12bc6) - Collaboration between design and dev. Access: Free.
@@ -329,8 +329,8 @@ Corporate design systems, their motion guidelines, official Figma kits and tools
 - [BELLA (Elleta McDaniel)](https://elleta.design/design-system) - Open design system that runs its author's site, with how it is made, who decides, where AI helps and the gate that stops drift from shipping. Builds on TJ Pitre's context-based design systems. Recommended by Vitaly Friedman. Access: Free. New.
 - [Design System Tactics](https://www.designsystemtactics.com/tactics) - Actionable tactics for every stage of a design system, from alignment workshops and governance to tokens and AI. Access: Free. New.
 - [Building An AI-Ready Design System Library (Christine Vallaure)](https://christinevallaure.substack.com/p/building-an-ai-ready-design-system) - Hands-on guide to a design system that starts in code and syncs to Figma with MCP. Access: Free. New.
-- [Design System Ops (Murphy Trueman)](https://www.designsystemops.com/) - Claude Code skill pack for design systems work: token audits, component documentation, drift detection and governance. Access: Open source (Free, open source). New.
-- [DESIGN.md and skill file plugin (Bergside)](https://github.com/bergside/design-md-figma) - Figma plugin that reads local styles and writes DESIGN.md and skill file files for AI coding tools. Access: Open source (Free, open source). New.
+- [Design System Ops (Murphy Trueman)](https://www.designsystemops.com/) - Claude Code workflow pack for design systems work: token audits, component documentation, drift detection and governance. Access: Open source (Free, open source). New.
+- [DESIGN.md and.md plugin (Bergside)](https://github.com/bergside/design-md-figma) - Figma plugin that reads local styles and writes DESIGN.md and instruction file files for AI coding tools. Access: Open source (Free, open source). New.
 
 ## Surveys and Reports
 

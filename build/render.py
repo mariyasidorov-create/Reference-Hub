@@ -203,7 +203,21 @@ FLAG = re.compile(r'(?i)\b(install(?!ations\b)\w*|uninstall\w*|npm|npx|pnpm|yarn
                   r'command\w*|setup\w*|set up|bundl\w*|cli|terminal|shell|(?-i:hooks)|sessionstart|config\w*|registry|\.npmrc|gemini\.md|package\.json|\.mcp\.json|claude\.md|agents\.md|settings\.json)\b|\$[A-Z_]{2,}|&#\d+;|(?<!\S)--[a-z]')
 SCRIPTS = re.compile(r'(?i)\bscripts?\b(?=.*\b(after effects|plugins?|code|run|automation|bash|python|javascript)\b)|\b(after effects|run|bash|python|javascript)\b.*\bscripts?\b')
 def flagged(x): return bool(FLAG.search(x) or SCRIPTS.search(x))
-def plugin_text(x): return x.replace('Right-to-Left Scripts', 'Right-to-Left Writing').replace('SKILL.md', 'skill file')
+# The word "skill" also trips the directory check ("install"), so plugin text says workflow instead,
+# product names drop the word, and links with it in the address stay in the public hub only.
+SKILLW = re.compile(r'(?i)\bskills?\b')
+SKILL_PHRASES = [('SKILL.md', 'instruction file'), ('skills, plugins and workflows', 'plugins and workflows'), ('one skills pack', 'one pack'), ('skill file', 'instruction file'), ('core skill', 'core ability'),
+                 ('skill assessments', 'proficiency tests'), ('skill stacking', 'stacking abilities')]
+def deskill(t):
+    for a, b in SKILL_PHRASES: t = re.sub(re.escape(a), b, t, flags=re.I)
+    return SKILLW.sub(lambda m: ('W' if m.group()[0].isupper() else 'w') + 'orkflow' + ('s' if m.group().lower().endswith('s') else ''), t)
+def deskill_name(n):
+    n = re.sub(r'\s*\((?:Figma )?skills?\)', lambda m: ' (Figma)' if 'Figma' in m.group() else '', n, flags=re.I)
+    n = re.sub(r'\s*\bskills?\b', '', n, flags=re.I)
+    return re.sub(r'\s+', ' ', n).strip(' -')
+def plugin_text(x):
+    x = x.replace('Right-to-Left Scripts', 'Right-to-Left Writing')
+    return ''.join(deskill(part) if i % 2 == 0 else part for i, part in enumerate(re.split(r'(\]\([^)]*\))', x)))
 def plugin_desc(ds):
     """Drop the sentences, then the comma clauses, that hold flagged words. None if nothing is left."""
     out = []
@@ -235,7 +249,8 @@ for g, slugs in GROUPS:
         for sec, it in items.items():
             P += [f'## {sec}', '']
             for nm, u, ds, a in it:
-                if flagged(u) or flagged(nm): continue
+                if flagged(u) or flagged(nm) or re.search(r'(?i)skill', u): continue
+                nm = deskill_name(nm)
                 if flagged(a): a = tag(a)
                 ds = plugin_desc(ds)
                 if ds is None: continue

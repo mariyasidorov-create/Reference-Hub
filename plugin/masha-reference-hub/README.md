@@ -1,6 +1,6 @@
 # Masha's Reference Hub
 
-A Claude plugin that turns the [Awesome Design References](https://github.com/mariyasidorov-create/Reference-Hub) hub into a skill. Ask Claude for references for a brief, and it picks from about 2,000 hand-checked links in 50 topics, then answers with direct links, one line on why each fits, and whether the resource is free, paid or something in between.
+A Claude plugin that turns the [Awesome Design References](https://github.com/mariyasidorov-create/Reference-Hub) hub into a guide Claude can read. Ask Claude for references for a brief, and it picks from about 2,000 hand-checked links in 50 topics, then answers with direct links, one line on why each fits, and whether the resource is free, paid or something in between.
 
 ## What it covers
 
@@ -8,7 +8,7 @@ Web and mobile galleries, libraries of real product screens and flows, colour an
 
 ## How it works
 
-The plugin holds one skill and a folder of Markdown files, one per topic. When a request is about design references, Claude reads the topic index, opens the topics that fit, and answers only with links from those files. Each link carries one tag: Free, Freemium, Paid, Open source, Public domain, Open licence, Book, Visit or View only. Links added in the last 30 days are marked New.
+The plugin holds short instructions for Claude and a folder of Markdown files, one per topic. When a request is about design references, Claude reads the topic index, opens the topics that fit, and answers only with links from those files. Each link carries one tag: Free, Freemium, Paid, Open source, Public domain, Open licence, Book, Visit or View only. Links added in the last 30 days are marked New.
 
 ## Examples
 
@@ -23,7 +23,7 @@ Ask in plain words, in English or Russian:
 
 ## What it contains and sends
 
-Text only: one skill and the topic files. It collects and stores no data and connects to nothing. Claude reads the topic files and answers from them. Opening a link is up to the person who gets it. See the [privacy policy](PRIVACY.md).
+Text only: the instructions and the topic files. It collects and stores no data and connects to nothing. Claude reads the topic files and answers from them. Opening a link is up to the person who gets it. See the [privacy policy](PRIVACY.md).
 
 ## Troubleshooting
 

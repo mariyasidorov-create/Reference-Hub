@@ -9,7 +9,7 @@ People who publish carefully curated UX material, and Vitaly Friedman's resource
 - [Don Norman](https://www.linkedin.com/in/donnorman/) - Cognitive psychology and human-centred design; author of The Design of Everyday Things; see [jnd.org](https://jnd.org/). Access: Free.
 - [Jakob Nielsen](https://www.linkedin.com/in/jakobnielsen/) - Usability, heuristics, AI and UX; see [Nielsen Norman Group](https://www.nngroup.com/). Access: Free.
 - [Debbie Levitt](https://www.linkedin.com/in/debbielevitt/) - Customer experience, research and process maturity; see [Delta CX](https://deltacx.com/). Access: Free.
-- [Zander Whitehurst](https://www.linkedin.com/in/zanderwhitehurst/) - UI courses, AI prototyping and design skills for Claude and Cursor; see [Memorisely](https://www.memorisely.com/). Access: Free.
+- [Zander Whitehurst](https://www.linkedin.com/in/zanderwhitehurst/) - UI courses, AI prototyping and design workflows for Claude and Cursor; see [Memorisely](https://www.memorisely.com/). Access: Free.
 - [Luke Wroblewski](https://www.linkedin.com/in/lukew/) - Mobile, forms and AI interfaces; see [lukew.com](https://www.lukew.com/). Access: Free.
 - [Jared Spool](https://www.linkedin.com/in/jmspool/) - UX strategy and training UX teams; see [Center Centre](https://www.centercentre.com/). Access: Free.
 - [Indi Young](https://www.linkedin.com/in/indiyoung/) - Mental models and listening sessions; see [indiyoung.com](https://indiyoung.com/). Access: Free.
@@ -17,7 +17,7 @@ People who publish carefully curated UX material, and Vitaly Friedman's resource
 - [Erika Hall](https://www.linkedin.com/in/erikahall/) - Just enough research; see [Mule Design](https://www.muledesign.com/). Access: Free.
 - [Ioana Teleanu](https://www.linkedin.com/in/ioanateleanu/) - AI and UX, design careers. Access: Free.
 - [Andy Budd](https://www.linkedin.com/in/andybudd/) - Design leadership and design maturity. Access: Free.
-- [Miggi from Figgi](https://www.linkedin.com/in/miggi-from-figgi/) - Designer Advocate at Figma: Motion, 3D transforms, agent skills, Figma for Edu workshops. Access: Free.
+- [Miggi from Figgi](https://www.linkedin.com/in/miggi-from-figgi/) - Designer Advocate at Figma: Motion, 3D transforms, agent workflows, Figma for Edu workshops. Access: Free.
 - [Oleg Turbaba](https://www.linkedin.com/in/turbaba/) - Brand Design Director at Clay: type and identity commentary. Access: Free.
 
 ## Vitaly Friedman, Sorted by Topic: Research
@@ -84,7 +84,6 @@ People who publish carefully curated UX material, and Vitaly Friedman's resource
 - [NN/g — DesignOps 101](https://www.nngroup.com/articles/design-operations-101/) - Basics of DesignOps: people, process, tools. Access: Free.
 - [A UX Effort Framework For Better Capacity Planning](https://uxdesign.cc/a-ux-effort-framework-for-better-ux-capacity-planning-ce482a071d19) - How to estimate and prioritise UX work by research and design effort, light to heavy. Access: Free. New.
 - [The DesignOps Starter Kit](https://medium.com/@soysaucechin/the-designops-starter-kit-10-essentials-for-starting-a-designops-practice-cbb6e20b4b80) - Ten essentials for starting a DesignOps practice. Access: Free. New.
-- [Design Skills Matrix (Figma)](https://www.figma.com/community/file/1142203484282738794/design-skills-matrix) - UX skills self-assessment matrix in a Figma Community file. Access: Free. New.
 - [What We Want From Work (Hard Problems)](https://www.hardproblems.com/survey/2026) - Survey for designers, researchers, writers and product people on how they feel about their careers. Access: Free. New.
 - [Design Wellbeing Index](https://designwellbeingindex.com) - Independent annual study of the emotional and economic reality of design work, with 2026 findings from 3,055 designers. Access: Free. New.
 
@@ -95,11 +94,11 @@ People who publish carefully curated UX material, and Vitaly Friedman's resource
 - [The End Of Navel Gazing (Intercom)](https://www.intercom.com/blog/the-end-of-navel-gazing) - How most companies actually see UX, and why designers should not assume they sit at the centre. Access: Free. New.
 - [TARS: A Product Metric Game-Changer](https://uxdesign.cc/tars-a-product-metric-game-changer-c523f260306a) - How to measure the impact of product features with target audience, adoption, retention and satisfaction. Access: Free. New.
 
-## Vitaly Friedman, Sorted by Topic: AI Skills for Design
+## Vitaly Friedman, Sorted by Topic: AI Workflows for Design
 
-- [Design Engineering AI Skills](https://craft.gustavofior.com) - Skills for agents on typography, colour, layout, motion and data. Access: Free.
+- [Design Engineering AI](https://craft.gustavofior.com) - Workflows for agents on typography, colour, layout, motion and data. Access: Free.
 - [Good Practices](https://goodpractices.design/) - Design engineering practices for AI agents. Access: Free.
-- [Pocket City (April Zhu)](https://april-zhu.com/pocketcity) - Free AI skill that turns a city into a hand-drawn miniature to explore by season. Access: Free. New.
+- [Pocket City (April Zhu)](https://april-zhu.com/pocketcity) - Free AI workflow that turns a city into a hand-drawn miniature to explore by season. Access: Free. New.
 
 ## Vitaly Friedman, Sorted by Topic: Events
 
@@ -117,7 +116,7 @@ People who publish carefully curated UX material, and Vitaly Friedman's resource
 - [LukeW (Luke Wroblewski)](https://www.lukew.com/) - Mobile, forms and AI interfaces. Access: Free.
 - [Measure UX (Vitaly Friedman)](https://measure-ux.com/) - UX metrics and how to measure design impact. Access: Paid (Paid course).
 - [Design Patterns for AI (Vitaly Friedman)](https://ai-design-patterns.com/) - Patterns for AI interfaces. Access: Paid (Paid course).
-- [Memorisely (Zander Whitehurst)](https://www.memorisely.com/) - UI courses, AI prototyping, skills for Claude and Cursor. Access: Freemium (Free + paid).
+- [Memorisely (Zander Whitehurst)](https://www.memorisely.com/) - UI courses, AI prototyping, workflows for Claude and Cursor. Access: Freemium (Free + paid).
 - [Mule Design (Erika Hall)](https://www.muledesign.com/) - Just Enough Research and design strategy. Access: Free.
 - [Product Talk (Teresa Torres)](https://www.producttalk.org/) - Continuous discovery, interviewing, opportunity solution trees. Access: Freemium (Free + paid).
 - [Femke van Schoonhoven](https://femke.design/) - Product design videos, courses and Design Life podcast. Access: Freemium (Free + paid).
