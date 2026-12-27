@@ -40,8 +40,7 @@ Figma Summer School Designer to Builder materials, Figma's official files, MCP a
 - [Unicorn Studio](https://www.unicorn.studio/) - No-code WebGL effects exportable to the web. Access: Freemium.
 - [Memorisely AI Coding Bootcamp](https://www.memorisely.com/online-ai-design-bootcamps/ai-coding-bootcamp) - Course on AI coding for designers. Access: Paid.
 - [CodeSandbox](https://codesandbox.io/) - Online editor for coding and sharing front-end prototypes. Access: Freemium.
-- [Playwright MCP](https://playwright.dev/mcp/clients/claude-code) - Microsoft's MCP server that gives an agent a real browser: open the page, click, screenshot and check its own UI against the design. Access: Open source (Free, open source).
-- [Superdesign](https://superdesign.dev/) - Design agent and workflow for Claude Code and Cursor: explores UI variations inside your repo; also in the official Claude plugin marketplace. Access: Freemium.
+- [Superdesign](https://superdesign.dev/) - Design agent and workflow for Claude Code and Cursor: explores UI variations inside your repo. Access: Freemium.
 - [UI Journey Review (Mona Biasia)](https://ui-journey.bymona.dev/) - Ask your coding agent to show what it built as one pan-and-zoom user flow canvas: real light and dark screenshots, actions, decisions, errors and collapsible branches. No dependencies, no remote requests. Shared by Vitaly Friedman. Access: Free. New.
 - [21st](https://21st.dev/) - Inspiration library (13,000+ app screens, landing pages, launch videos, effects, icons, themes) plus 10,000+ React components. Save what you like as your Taste; your agent in Claude Code, Codex, Cursor or VS Code designs from it on a canvas, and Design Bug Bot checks changes against it. Access: Freemium (Free tier). New.
 
@@ -88,7 +87,6 @@ Figma Summer School Designer to Builder materials, Figma's official files, MCP a
 - [Storybook](https://storybook.js.org/) - Workshop for building, documenting and testing UI components in isolation. Access: Open source (Free, open source).
 - [Storybook MCP](https://storybook.js.org/docs/ai/mcp/overview) - Addon that lets an agent read your real components, props and stories instead of guessing. Access: Open source (Free, open source).
 - [shadcn/ui](https://ui.shadcn.com/) - Copy-in React components on Radix and Tailwind; patterns models already know well. Access: Open source (Free, open source).
-- [shadcn MCP](https://ui.shadcn.com/docs/mcp) - Official MCP to browse shadcn components and add them from Claude Code. Access: Open source (Free, open source).
 - [Radix UI](https://www.radix-ui.com/) - Unstyled, accessible React primitives under shadcn/ui; also Radix Themes and Colors. Access: Open source (Free, open source).
 - [ESLint](https://eslint.org/) - Linter: rules the agent cannot skip. Has a built-in MCP server. Access: Open source (Free, open source).
 - [ESLint MCP](https://eslint.org/docs/head/use/mcp) - Official guide to running ESLint as an MCP server for coding agents. Access: Open source (Free, open source).

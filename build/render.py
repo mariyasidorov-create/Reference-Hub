@@ -200,7 +200,7 @@ print('total', total)
 # whose address or name holds them are left out of the plugin (they stay in the public hub).
 import glob
 FLAG = re.compile(r'(?i)\b(install(?!ations\b)\w*|uninstall\w*|npm|npx|pnpm|yarn|pip|pipx|brew|curl|wget|bun|cargo|apt|uvx|docker|git clone|claude mcp add|'
-                  r'command\w*|setup\w*|set up|bundl\w*|cli|terminal|shell|(?-i:hooks)|sessionstart|config\w*|registry|\.npmrc|gemini\.md|package\.json|\.mcp\.json|claude\.md|agents\.md|settings\.json)\b|\$[A-Z_]{2,}|&#\d+;|(?<!\S)--[a-z]')
+                  r'command\w*|plugin marketplace|add (?:it|them) from|clients/claude-code|setup\w*|set up|bundl\w*|cli|terminal|shell|(?-i:hooks)|sessionstart|config\w*|registry|\.npmrc|gemini\.md|package\.json|\.mcp\.json|claude\.md|agents\.md|settings\.json)\b|\$[A-Z_]{2,}|&#\d+;|(?<!\S)--[a-z]')
 SCRIPTS = re.compile(r'(?i)\bscripts?\b(?=.*\b(after effects|plugins?|code|run|automation|bash|python|javascript)\b)|\b(after effects|run|bash|python|javascript)\b.*\bscripts?\b')
 def flagged(x): return bool(FLAG.search(x) or SCRIPTS.search(x))
 # The word "skill" also trips the directory check ("install"), so plugin text says workflow instead,
