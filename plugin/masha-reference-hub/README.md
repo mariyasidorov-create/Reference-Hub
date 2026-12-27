@@ -23,19 +23,19 @@ Ask in plain words, in English or Russian:
 
 ## What it contains
 
-Text only: the guide and the topic files. It collects and stores no data. See the [privacy policy](PRIVACY.md).
+Text only: the guide and the topic files. It collects and stores no data. See the [privacy policy](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/plugin/masha-reference-hub/PRIVACY.md).
 
 ## Troubleshooting
 
-- **Claude answers without the hub:** name it in the request, for example "use Masha's Reference Hub".
-- **A link is broken or has moved:** sites change. Report it with the [Suggest a resource form](https://github.com/mariyasidorov-create/Reference-Hub/issues/new/choose) or an [issue](https://github.com/mariyasidorov-create/Reference-Hub/issues), and it is fixed in the next version.
-- **Nothing fits your request:** Claude says so and names the closest topic. You can suggest a resource with the same form.
-- **You want the newest links:** the plugin is a snapshot of the public hub at release time. The [hub on GitHub](https://github.com/mariyasidorov-create/Reference-Hub) always has the latest list, and a few developer pages live only there.
+- **Claude answers without the hub:** mention Masha's Reference Hub by name in the request.
+- **A link is broken or has moved:** sites change. Report it on the [hub issues page](https://github.com/mariyasidorov-create/Reference-Hub/issues), and it is fixed in the next version.
+- **Nothing fits your request:** Claude says so and names the closest topic. You can suggest a resource on the same page.
+- **You want the newest links:** the plugin is a snapshot of the public hub at release time. The [hub on GitHub](https://github.com/mariyasidorov-create/Reference-Hub) always has the latest list.
 
 ## Sources and rules
 
-Every link was opened and checked before it was added. Only legal sources are listed: no pirated books. Original names are kept, with an English translation where needed. The plugin files are generated from the same source as the public hub, so the two match.
+Every link was checked by hand before it was added. Only legal sources are listed: no pirated books. Original names are kept, with an English translation where needed. The plugin files are generated from the same source as the public hub, so the two match.
 
 ## License
 
-[CC0 1.0](LICENSE). Curated by [Masha Sidorova](https://qua-design.com). Each listed site belongs to its owner.
+[CC0 1.0](https://github.com/mariyasidorov-create/Reference-Hub/blob/main/LICENSE). Curated by [Masha Sidorova](https://qua-design.com). Each listed site belongs to its owner.
